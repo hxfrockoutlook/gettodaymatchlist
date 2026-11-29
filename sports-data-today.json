@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-29 09:02:40",
+  "updateTime": "2026-11-29 09:32:41",
   "data": [
     {
       "mgdbId": "120000584443",
@@ -368,7 +368,7 @@
     },
     {
       "mgdbId": "120000588469",
-      "pID": "969870213",
+      "pID": "969871768",
       "title": "NBA常规赛",
       "keyword": "11月29日06:00",
       "sportItemId": "2",
@@ -384,6 +384,10 @@
         "time": "11月29日06:00"
       },
       "nodes": [
+        {
+          "pID": "969871768",
+          "name": "全场集锦"
+        },
         {
           "pID": "969870899",
           "name": "全场回放（罗森）"
@@ -439,7 +443,7 @@
       "matchStatus": "1",
       "matchField": "光谱中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMIA827H9K.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNGQ18ABS5.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "篮网VS黄蜂",
       "modifyTitle": "NBA常规赛",
@@ -479,30 +483,6 @@
         {
           "pID": "969703997",
           "name": "山系列·广州增城站"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602870",
-      "pID": "969845394",
-      "title": "国际自盟场地自行车世锦赛-2",
-      "keyword": "11月29日07:29",
-      "sportItemId": "8",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "国际自盟场地自行车世锦赛",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/10000000157210695b94.png",
-      "pkInfoTitle": "国际自盟场地自行车世锦赛-2",
-      "modifyTitle": "国际自盟场地自行车世锦赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "11月29日07:29"
-      },
-      "nodes": [
-        {
-          "pID": "969845394",
-          "name": "解说"
         }
       ]
     },
@@ -961,6 +941,14 @@
       },
       "nodes": [
         {
+          "pID": "969578613",
+          "name": "步行者vs公牛"
+        },
+        {
+          "pID": "969578689",
+          "name": "雷霆vs雄鹿"
+        },
+        {
           "pID": "969578800",
           "name": "杨健 丁彦雨航 苏群"
         },
@@ -1019,7 +1007,7 @@
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
       "pkInfoTitle": "国乒力争开门红 日本PK俄罗斯",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
-      "presenters": "朱子恒 徐晨皓 马特 张靖松 侯英超 王睿涓 赵曦",
+      "presenters": "朱子恒 徐晨皓 马特 张靖松 侯���超 王睿涓 赵曦",
       "matchInfo": {
         "time": "11月29日11:00"
       },
@@ -1953,7 +1941,7 @@
     {
       "mgdbId": "120000598314",
       "pID": "969760638",
-      "title": "男篮世预赛���洲赛区",
+      "title": "男篮世预赛亚洲赛区",
       "keyword": "11月29日21:00",
       "sportItemId": "2",
       "matchStatus": "0",
