@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 06:01:47",
+  "updateTime": "2026-11-30 06:31:43",
   "data": [
     {
       "mgdbId": "120000598315",
@@ -421,6 +421,14 @@
           "name": "全场回放（陈渤胄）"
         },
         {
+          "pID": "969905336",
+          "name": "全场回放（荣浩达）"
+        },
+        {
+          "pID": "969905436",
+          "name": "全场回放（洪荒）"
+        },
+        {
           "pID": "969901276",
           "name": "第一节"
         },
@@ -445,7 +453,7 @@
     {
       "mgdbId": "120000601733",
       "pID": "969810177",
-      "title": "斯诺克英锦赛32进16轮次：贾德·特鲁姆普vs侯赛因·瓦菲",
+      "title": "斯诺克英锦赛32进16轮次：贾德·特鲁姆普6-3侯赛因·瓦菲",
       "keyword": "11月30日03:00",
       "sportItemId": "8",
       "matchStatus": "1",
@@ -453,13 +461,21 @@
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNGTTV6LJ0.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "贾德·特鲁姆普vs侯赛因·瓦菲",
-      "modifyTitle": "斯诺克英锦赛32进16轮次：贾德·特鲁姆普vs侯赛因·瓦菲",
+      "pkInfoTitle": "贾德·特鲁姆普6-3侯赛因·瓦菲",
+      "modifyTitle": "斯诺克英锦赛32进16轮次：贾德·特鲁姆普6-3侯赛因·瓦菲",
       "presenters": "杨江浩",
       "matchInfo": {
         "time": "11月30日03:00"
       },
       "nodes": [
+        {
+          "pID": "969547949",
+          "name": "同播2号桌"
+        },
+        {
+          "pID": "969547932",
+          "name": "清流原声"
+        },
         {
           "pID": "969810177",
           "name": "解说：杨江浩"
@@ -467,14 +483,6 @@
         {
           "pID": "969810162",
           "name": "AI智慧观赛"
-        },
-        {
-          "pID": "969547932",
-          "name": "清流原声"
-        },
-        {
-          "pID": "969547949",
-          "name": "同播2号桌"
         }
       ]
     },
@@ -533,8 +541,12 @@
       },
       "nodes": [
         {
-          "pID": "969777844",
-          "name": "全场回放"
+          "pID": "969905675",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "969905635",
+          "name": "全场回放（鹿中原）"
         }
       ]
     },
@@ -557,16 +569,16 @@
       },
       "nodes": [
         {
-          "pID": "969785625",
-          "name": "孙雨轩 刘腾"
+          "pID": "969905384",
+          "name": "全场回放（孙雨轩、刘腾）"
         },
         {
-          "pID": "969785656",
-          "name": "赛场原声"
+          "pID": "969905422",
+          "name": "全场回放（AI智慧观赛）"
         },
         {
-          "pID": "969816510",
-          "name": "智能解说"
+          "pID": "969905536",
+          "name": "全场回放（智能解说）"
         }
       ]
     },
@@ -576,10 +588,10 @@
       "title": "西甲联赛",
       "keyword": "11月30日04:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "阿诺埃塔球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586110/443952_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586110/557020_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/04/21/779JJMOFB20H.png",
       "pkInfoTitle": "皇家社会 vs 塞维利亚",
       "modifyTitle": "西甲联赛",
@@ -589,16 +601,16 @@
       },
       "nodes": [
         {
-          "pID": "969778363",
-          "name": "李霄"
+          "pID": "969905800",
+          "name": "全场回放（李霄）"
         },
         {
-          "pID": "969778353",
-          "name": "赛场原声"
+          "pID": "969905909",
+          "name": "全场回放"
         },
         {
-          "pID": "969816527",
-          "name": "智能解说"
+          "pID": "969905912",
+          "name": "全场回放"
         }
       ]
     },
@@ -709,7 +721,7 @@
       "competitionName": "男篮世预赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMHV8Q0CPA.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg",
-      "pkInfoTitle": "阿根廷vs加拿大",
+      "pkInfoTitle": "阿根���vs加拿大",
       "modifyTitle": "男篮世预赛美洲赛区",
       "presenters": "",
       "matchInfo": {
@@ -840,7 +852,7 @@
       "title": "NBA常规赛",
       "keyword": "11月30日07:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "摩达中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNH76TV8FR.jpg",
