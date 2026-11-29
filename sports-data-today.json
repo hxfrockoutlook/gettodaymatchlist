@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 05:31:53",
+  "updateTime": "2026-11-30 06:01:47",
   "data": [
     {
       "mgdbId": "120000598315",
@@ -168,7 +168,7 @@
     },
     {
       "mgdbId": "120000598323",
-      "pID": "969757359",
+      "pID": "969903466",
       "title": "男篮世预赛欧洲赛区",
       "keyword": "11月30日00:30",
       "sportItemId": "2",
@@ -185,8 +185,12 @@
       },
       "nodes": [
         {
+          "pID": "969903466",
+          "name": "全场集锦"
+        },
+        {
           "pID": "969902670",
-          "name": "全场回放"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -237,16 +241,8 @@
       },
       "nodes": [
         {
-          "pID": "969757359",
-          "name": "上咪咕 看男篮世预赛！周琦王哲林领衔 中国男篮出战第五窗口期"
-        },
-        {
-          "pID": "969786831",
-          "name": "徐秦威"
-        },
-        {
-          "pID": "969761055",
-          "name": "赛场原声"
+          "pID": "969904770",
+          "name": "全场回放（徐秦威）"
         }
       ]
     },
@@ -307,6 +303,10 @@
         {
           "pID": "969903841",
           "name": "全场回放（周楚雄）"
+        },
+        {
+          "pID": "969904645",
+          "name": "全场回放"
         }
       ]
     },
@@ -329,12 +329,12 @@
       },
       "nodes": [
         {
-          "pID": "969904330",
-          "name": "全场回放"
-        },
-        {
           "pID": "969903179",
           "name": "全场集锦"
+        },
+        {
+          "pID": "969904330",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -356,6 +356,10 @@
         "time": "11月30日02:30"
       },
       "nodes": [
+        {
+          "pID": "969903687",
+          "name": "全场集锦"
+        },
         {
           "pID": "969903873",
           "name": "全场回放（沈云怡、鲁靖明、秦游夏）"
@@ -379,7 +383,7 @@
       "matchStatus": "2",
       "matchField": "Nouhad Nawfal Sports Complex",
       "competitionName": "男篮世预赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMJOIHBNLH.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOCQ4D137V.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg",
       "pkInfoTitle": "黎巴嫩vs中国",
       "modifyTitle": "男篮世预赛亚洲赛区",
@@ -395,6 +399,26 @@
         {
           "pID": "969904113",
           "name": "超长版集锦"
+        },
+        {
+          "pID": "969904804",
+          "name": "全场回放（杨健、杨鸣、杨毅、佳依）"
+        },
+        {
+          "pID": "969904781",
+          "name": "全场回放（周鹏）"
+        },
+        {
+          "pID": "969905181",
+          "name": "全场回放（哈秋）"
+        },
+        {
+          "pID": "969905145",
+          "name": "全场回放（莫俊祺）"
+        },
+        {
+          "pID": "969905147",
+          "name": "全场回放（陈渤胄）"
         },
         {
           "pID": "969901276",
@@ -496,10 +520,10 @@
       "title": "法甲联赛",
       "keyword": "11月30日03:45",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Groupama Stadium",
       "competitionName": "法甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584439/234161_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584439/718518_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png",
       "pkInfoTitle": "里昂 vs 摩纳哥",
       "modifyTitle": "法甲联赛",
@@ -510,11 +534,7 @@
       "nodes": [
         {
           "pID": "969777844",
-          "name": "鹿中原"
-        },
-        {
-          "pID": "969777831",
-          "name": "赛场原声"
+          "name": "全场回放"
         }
       ]
     },
@@ -524,10 +544,10 @@
       "title": "意甲联赛",
       "keyword": "11月30日03:45",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "朱塞佩·西尼加利亚体育场",
       "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584780/257778_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584780/816684_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "科莫 vs 尤文图斯",
       "modifyTitle": "意甲联赛",
@@ -601,10 +621,6 @@
       },
       "nodes": [
         {
-          "pID": "969760560",
-          "name": "黎巴嫩vs中国"
-        },
-        {
           "pID": "969810204",
           "name": "姜帆"
         },
@@ -635,6 +651,14 @@
         {
           "pID": "969809757",
           "name": "连睿 邢晨"
+        },
+        {
+          "pID": "969809925",
+          "name": "同看凯尔特人vs马刺"
+        },
+        {
+          "pID": "969810204",
+          "name": "同看热火vs骑士"
         },
         {
           "pID": "969809813",
@@ -704,7 +728,7 @@
       "title": "NBA常规赛",
       "keyword": "11月30日06:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "达美中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNHPP4OIVU.jpg",
