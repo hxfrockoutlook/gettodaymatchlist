@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 07:02:00",
+  "updateTime": "2026-11-30 07:32:04",
   "data": [
     {
       "mgdbId": "120000598315",
@@ -157,12 +157,12 @@
       },
       "nodes": [
         {
-          "pID": "969900321",
-          "name": "全场回放（赵宇）"
-        },
-        {
           "pID": "969900203",
           "name": "全场集锦"
+        },
+        {
+          "pID": "969900321",
+          "name": "全场回放（赵宇）"
         }
       ]
     },
@@ -247,6 +247,10 @@
         {
           "pID": "969904770",
           "name": "全场回放（徐秦威）"
+        },
+        {
+          "pID": "969761055",
+          "name": "西班牙vs希腊（赛场原声）"
         }
       ]
     },
@@ -307,10 +311,6 @@
         {
           "pID": "969903841",
           "name": "全场回放（周楚雄）"
-        },
-        {
-          "pID": "969904645",
-          "name": "全场回放"
         }
       ]
     },
@@ -573,6 +573,14 @@
       },
       "nodes": [
         {
+          "pID": "969907302",
+          "name": "超长版集锦"
+        },
+        {
+          "pID": "969907238",
+          "name": "全场集锦"
+        },
+        {
           "pID": "969905384",
           "name": "全场回放（孙雨轩、刘腾）"
         },
@@ -605,29 +613,33 @@
       },
       "nodes": [
         {
+          "pID": "969907001",
+          "name": "全场集锦"
+        },
+        {
           "pID": "969905800",
           "name": "全场回放（李霄）"
         },
         {
           "pID": "969905909",
-          "name": "全场回放"
+          "name": "全场回放（AI智慧观赛）"
         },
         {
           "pID": "969905912",
-          "name": "全场回放"
+          "name": "全场回放（智能解说）"
         }
       ]
     },
     {
       "mgdbId": "120000588479",
-      "pID": "969810204",
+      "pID": "969906497",
       "title": "NBA常规赛",
       "keyword": "11月30日04:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "火箭信贷球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNF23UFOGK.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOD9OKNSOO.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "热火VS骑士",
       "modifyTitle": "NBA常规赛",
@@ -637,22 +649,26 @@
       },
       "nodes": [
         {
-          "pID": "969810204",
-          "name": "姜帆"
+          "pID": "969905442",
+          "name": "第一节"
         },
         {
-          "pID": "969810228",
-          "name": "英文原声"
+          "pID": "969905454",
+          "name": "第二节"
+        },
+        {
+          "pID": "969907566",
+          "name": "第三节"
         }
       ]
     },
     {
       "mgdbId": "120000588474",
-      "pID": "969809757",
+      "pID": "969905907",
       "title": "NBA常规赛",
       "keyword": "11月30日05:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "联邦快递球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOD54152C0.jpg",
@@ -665,33 +681,25 @@
       },
       "nodes": [
         {
-          "pID": "969809757",
-          "name": "连睿 邢晨"
+          "pID": "969906283",
+          "name": "第一节"
         },
         {
-          "pID": "969809925",
-          "name": "同看凯尔特人vs马刺"
-        },
-        {
-          "pID": "969810204",
-          "name": "同看热火vs骑士"
-        },
-        {
-          "pID": "969809813",
-          "name": "英文原声"
+          "pID": "969907120",
+          "name": "第二节"
         }
       ]
     },
     {
       "mgdbId": "120000588475",
-      "pID": "969809925",
+      "pID": "969907153",
       "title": "NBA常规赛",
       "keyword": "11月30日05:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "冰霜银行中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNF29GE5VL.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TODBL76UQ6.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "凯尔特人VS马刺",
       "modifyTitle": "NBA常规赛",
@@ -701,16 +709,16 @@
       },
       "nodes": [
         {
-          "pID": "969809925",
-          "name": "蔡凯臣 季孟年"
+          "pID": "969905664",
+          "name": "第一节"
         },
         {
-          "pID": "969810075",
-          "name": "王晓晨"
+          "pID": "969906200",
+          "name": "第二节"
         },
         {
-          "pID": "969810182",
-          "name": "英文原声"
+          "pID": "969907075",
+          "name": "第三节"
         }
       ]
     },
@@ -720,10 +728,10 @@
       "title": "男篮世预赛美洲赛区",
       "keyword": "11月30日05:10",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Espacio DAM",
       "competitionName": "男篮世预赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMHV8Q0CPA.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TODADHBVDK.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/11/26/10000000019110696ecb.jpg",
       "pkInfoTitle": "阿根廷vs加拿大",
       "modifyTitle": "男篮世预赛美洲赛区",
@@ -779,11 +787,19 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "魔术VS活塞",
       "modifyTitle": "NBA常规赛",
-      "presenters": "张泽欣 孙博 周赫 刘圳展",
+      "presenters": "张泽欣",
       "matchInfo": {
         "time": "11月30日07:00"
       },
       "nodes": [
+        {
+          "pID": "969810322",
+          "name": "张泽欣"
+        },
+        {
+          "pID": "969810288",
+          "name": "英文原声"
+        },
         {
           "pID": "969810515",
           "name": "鹈鹕vs开拓者"
@@ -795,14 +811,6 @@
         {
           "pID": "969810529",
           "name": "掘金vs猛龙"
-        },
-        {
-          "pID": "969810322",
-          "name": "张泽欣"
-        },
-        {
-          "pID": "969810288",
-          "name": "英文原声"
         }
       ]
     },
@@ -819,11 +827,19 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "掘金VS猛龙",
       "modifyTitle": "NBA常规赛",
-      "presenters": "刘圳展 孙博 周赫 张泽欣",
+      "presenters": "刘圳展",
       "matchInfo": {
         "time": "11月30日07:00"
       },
       "nodes": [
+        {
+          "pID": "969810529",
+          "name": "刘圳展"
+        },
+        {
+          "pID": "969810423",
+          "name": "英文原声"
+        },
         {
           "pID": "969810515",
           "name": "鹈鹕vs开拓者"
@@ -835,14 +851,6 @@
         {
           "pID": "969810322",
           "name": "魔术vs活塞"
-        },
-        {
-          "pID": "969810529",
-          "name": "刘圳展"
-        },
-        {
-          "pID": "969810423",
-          "name": "英文原声"
         }
       ]
     },
@@ -871,6 +879,18 @@
         {
           "pID": "969810344",
           "name": "英文原声"
+        },
+        {
+          "pID": "969810515",
+          "name": "鹈鹕vs开拓者"
+        },
+        {
+          "pID": "969810322",
+          "name": "魔术vs活塞"
+        },
+        {
+          "pID": "969810529",
+          "name": "掘金vs猛龙"
         }
       ]
     },
@@ -883,19 +903,15 @@
       "matchStatus": "1",
       "matchField": "摩达中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNH76TV8FR.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOD9U9EKBU.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "鹈鹕VS开拓者",
       "modifyTitle": "NBA常规赛",
-      "presenters": "孙博 闫宇峰 秋童 周赫 张泽欣 刘圳展",
+      "presenters": "孙博 闫宇峰 秋童",
       "matchInfo": {
         "time": "11月30日07:00"
       },
       "nodes": [
-        {
-          "pID": "969810529",
-          "name": "掘金vs猛龙"
-        },
         {
           "pID": "969810515",
           "name": "孙博 闫宇峰 秋童"
@@ -915,6 +931,10 @@
         {
           "pID": "969810322",
           "name": "魔术vs活塞"
+        },
+        {
+          "pID": "969810529",
+          "name": "掘金vs猛龙"
         }
       ]
     },
