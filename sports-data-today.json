@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-29 11:32:48",
+  "updateTime": "2026-11-29 12:02:59",
   "data": [
     {
       "mgdbId": "120000584443",
@@ -71,7 +71,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "伊普斯维奇 vs 阿斯顿维拉",
       "modifyTitle": "英超联赛",
-      "presenters": "刘焕",
+      "presenters": "���焕",
       "matchInfo": {
         "time": "11月29日01:30"
       },
@@ -708,7 +708,7 @@
       "title": "黄山马拉松",
       "keyword": "11月29日08:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "马拉松系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/27/77TLKRONM4AP.jpg",
@@ -732,7 +732,7 @@
       "title": "高百接力赛总决赛",
       "keyword": "11月29日08:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "马拉松系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/27/77TLKS17ACPS.png",
@@ -756,7 +756,7 @@
       "title": "中国人寿广安马拉松",
       "keyword": "11月29日08:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "马拉松系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/27/77TLKRLLF2SI.png",
@@ -852,11 +852,11 @@
     },
     {
       "mgdbId": "120000588471",
-      "pID": "969578613",
+      "pID": "969875623",
       "title": "NBA常规赛",
       "keyword": "11月29日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "联合中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNH696NOBF.jpg",
@@ -869,26 +869,34 @@
       },
       "nodes": [
         {
-          "pID": "969578689",
-          "name": "同看雷霆vs雄鹿"
+          "pID": "969877169",
+          "name": "全场回放（王冠证、郭维盛、刘潇涵）"
         },
         {
-          "pID": "969578613",
-          "name": "王冠证 郭维盛 刘潇涵"
+          "pID": "969872782",
+          "name": "第一节"
         },
         {
-          "pID": "969578649",
-          "name": "英文原声"
+          "pID": "969873711",
+          "name": "第二节"
+        },
+        {
+          "pID": "969875329",
+          "name": "第三节"
+        },
+        {
+          "pID": "969876502",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588472",
-      "pID": "969578689",
+      "pID": "969873146",
       "title": "NBA常规赛",
       "keyword": "11月29日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "费哲论坛球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNHD31KU5I.jpg",
@@ -901,20 +909,20 @@
       },
       "nodes": [
         {
-          "pID": "969578613",
-          "name": "同看步行者vs公牛"
+          "pID": "969872637",
+          "name": "第一节"
         },
         {
-          "pID": "969578689",
-          "name": "邵化谦 闫宇峰 季孟年"
+          "pID": "969873472",
+          "name": "第二节"
         },
         {
-          "pID": "969578736",
-          "name": "英文原声"
+          "pID": "969874831",
+          "name": "第三节"
         },
         {
-          "pID": "969609593",
-          "name": "智能字幕"
+          "pID": "969876181",
+          "name": "第四节"
         }
       ]
     },
@@ -944,14 +952,14 @@
     },
     {
       "mgdbId": "120000588473",
-      "pID": "969578800",
+      "pID": "969874147",
       "title": "NBA常规赛",
       "keyword": "11月29日09:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "丰田中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMIAQTUJ7H.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNHDUPCO8D.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "76人VS火箭",
       "modifyTitle": "NBA常规赛",
@@ -961,32 +969,20 @@
       },
       "nodes": [
         {
-          "pID": "969578613",
-          "name": "步行者vs公牛"
+          "pID": "969873730",
+          "name": "第一节"
         },
         {
-          "pID": "969578689",
-          "name": "雷霆vs雄鹿"
+          "pID": "969874434",
+          "name": "第二节"
         },
         {
-          "pID": "969578800",
-          "name": "杨健 丁彦雨航 苏群"
+          "pID": "969876233",
+          "name": "第三节"
         },
         {
-          "pID": "969578908",
-          "name": "周鹏"
-        },
-        {
-          "pID": "969579047",
-          "name": "洪荒"
-        },
-        {
-          "pID": "969578849",
-          "name": "英文原声"
-        },
-        {
-          "pID": "969609622",
-          "name": "智能字幕"
+          "pID": "969876866",
+          "name": "第四节"
         }
       ]
     },
@@ -1010,10 +1006,6 @@
       "nodes": [
         {
           "pID": "969849794",
-          "name": "热身��"
-        },
-        {
-          "pID": "969849794",
           "name": "热身区"
         }
       ]
@@ -1021,24 +1013,24 @@
     {
       "mgdbId": "120000602249",
       "pID": "969849554",
-      "title": "动漫组合亮相 王楚钦、孙颖莎出战",
+      "title": "王楚钦、孙颖莎出战 动漫组合夺两分",
       "keyword": "11月29日11:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNH5HTI8B3.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNHF8RQSUH.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
-      "pkInfoTitle": "动漫组合亮相 王楚钦、孙颖莎出战",
+      "pkInfoTitle": "王楚钦、孙颖莎出战 动漫组合夺两分",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
-      "presenters": "朱子恒 徐晨皓 马特 张靖�� 侯英超 王睿涓 赵曦",
+      "presenters": "周冠达 程靖淇 张靖松 侯英超 王睿涓 赵曦",
       "matchInfo": {
         "time": "11月29日11:00"
       },
       "nodes": [
         {
           "pID": "969849554",
-          "name": "朱子恒 徐晨皓 马特"
+          "name": "周冠达 程靖淇"
         },
         {
           "pID": "969849622",
@@ -1046,7 +1038,7 @@
         },
         {
           "pID": "969849794",
-          "name": "王曼昱上训啦"
+          "name": "热身区"
         },
         {
           "pID": "969802130",
@@ -1088,7 +1080,7 @@
       "title": "精彩回顾：佩古拉 vs 安德列娃",
       "keyword": "11月29日12:00",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WTA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMJLS8GFLF.jpg",
@@ -1651,6 +1643,30 @@
         {
           "pID": "969872457",
           "name": "清流播出"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000601820",
+      "pID": "969583061",
+      "title": "NBA精彩重播：76人vs火箭",
+      "keyword": "11月29日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNHFHJLKNA.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：76人vs火箭",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "杨健 苏群 佳依",
+      "matchInfo": {
+        "time": "11月29日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "969583061",
+          "name": "杨健 苏群 佳依"
         }
       ]
     },
