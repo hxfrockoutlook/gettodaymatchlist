@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-29 22:33:05",
+  "updateTime": "2026-11-29 23:02:56",
   "data": [
     {
       "mgdbId": "120000584443",
@@ -1693,6 +1693,10 @@
           "name": "【全场回放】中国8-1印度（徐晨皓、马特、周冠达、程靖淇、朱子恒）"
         },
         {
+          "pID": "969890512",
+          "name": "【全场回放】中国8-1印度"
+        },
+        {
           "pID": "969889697",
           "name": "【全场回放】日本8-3罗马尼亚（李柯鑫）"
         },
@@ -1717,12 +1721,8 @@
           "name": "【全场回放】埃及5-8澳大利亚"
         },
         {
-          "pID": "969890512",
-          "name": "2026成都国际乒联混合团体世界杯Day1全场回放：中国8-1印度（赛场原声）"
-        },
-        {
           "pID": "969890604",
-          "name": "2026成都国际乒联混合团体世界杯Day1全场回放：俄罗斯8-3斯洛伐克（赛场原声）"
+          "name": "【全场回放】俄罗斯8-3斯洛伐克"
         }
       ]
     },
@@ -1876,7 +1876,7 @@
     },
     {
       "mgdbId": "120000599214",
-      "pID": "969095044",
+      "pID": "967164429",
       "title": "中国篮球放映室：中国vs黎巴嫩",
       "keyword": "11月29日19:30",
       "sportItemId": "2",
@@ -1893,8 +1893,8 @@
       },
       "nodes": [
         {
-          "pID": "969095044",
-          "name": "庄宁宇 杨鸣 陈正昊"
+          "pID": "967164429",
+          "name": "全场回放（庄宁宇、杨鸣、陈正昊）"
         }
       ]
     },
@@ -2025,8 +2025,8 @@
       },
       "nodes": [
         {
-          "pID": "969696100",
-          "name": "赛场原声"
+          "pID": "969891569",
+          "name": "2026浙江省城市篮球联赛小组赛第13轮全场回放：丽水vs临海（赛场原声）"
         }
       ]
     },
@@ -2191,7 +2191,7 @@
       "matchStatus": "1",
       "matchField": "梅斯塔利亚球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586109/332592_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586109/411478_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/04/21/779JJMOFB20H.png",
       "pkInfoTitle": "瓦伦西亚 vs 奥萨苏纳",
       "modifyTitle": "西甲联赛",
@@ -2212,11 +2212,11 @@
     },
     {
       "mgdbId": "120000598314",
-      "pID": "969760638",
+      "pID": "969890798",
       "title": "男篮世预赛亚洲赛区",
       "keyword": "11月29日21:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Al Janoub Stadium",
       "competitionName": "男篮世预赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMHUMKDJ8E.jpg",
@@ -2228,6 +2228,10 @@
         "time": "11月29日21:00"
       },
       "nodes": [
+        {
+          "pID": "969890798",
+          "name": "仅差2分！富永启生面对防守三分直接命中"
+        },
         {
           "pID": "969760638",
           "name": "季孟年"
@@ -2379,7 +2383,7 @@
       "matchStatus": "1",
       "matchField": "三色旗市政球场",
       "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584775/202607231657_750586_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584775/202611292246_284215_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "萨索洛 vs 那不勒斯",
       "modifyTitle": "意甲联赛",
@@ -2589,7 +2593,7 @@
       "title": "西甲联赛",
       "keyword": "11月29日23:15",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "Estadio Abanca-Riazor",
       "competitionName": "西甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586328/920286_H169_sc.jpg",
@@ -2602,16 +2606,16 @@
       },
       "nodes": [
         {
-          "pID": "969778215",
-          "name": "智能字幕"
-        },
-        {
           "pID": "969778257",
           "name": "梁祥宇 李欣"
         },
         {
           "pID": "969778223",
           "name": "赛场原声"
+        },
+        {
+          "pID": "969778215",
+          "name": "智能字幕"
         }
       ]
     },
