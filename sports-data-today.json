@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-29 08:02:43",
+  "updateTime": "2026-11-29 08:32:43",
   "data": [
     {
       "mgdbId": "120000584443",
@@ -108,6 +108,10 @@
         "time": "11月29日01:30"
       },
       "nodes": [
+        {
+          "pID": "969865917",
+          "name": "全场集锦"
+        },
         {
           "pID": "969865550",
           "name": "全场集锦"
@@ -364,14 +368,14 @@
     },
     {
       "mgdbId": "120000588469",
-      "pID": "969578294",
+      "pID": "969870213",
       "title": "NBA常规赛",
       "keyword": "11月29日06:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "第一资本体育馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNFT4FUKA1.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNGGE85BLL.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "魔术VS奇才",
       "modifyTitle": "NBA常规赛",
@@ -381,12 +385,20 @@
       },
       "nodes": [
         {
-          "pID": "969578294",
-          "name": "罗森"
+          "pID": "969869226",
+          "name": "第一节"
         },
         {
-          "pID": "969578325",
-          "name": "英文原声"
+          "pID": "969869399",
+          "name": "第二节"
+        },
+        {
+          "pID": "969869788",
+          "name": "第三节"
+        },
+        {
+          "pID": "969870547",
+          "name": "第四节"
         }
       ]
     },
@@ -472,7 +484,7 @@
       "title": "国际自盟场地自行车世锦赛-2",
       "keyword": "11月29日07:29",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "国际自盟场地自行车世锦赛",
       "padImg": "",
@@ -784,7 +796,7 @@
       "title": "RAF第15期：宋亚东VS赛胡多",
       "keyword": "11月29日08:30",
       "sportItemId": "5",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "RAF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMHLSNOCQR.png",
@@ -840,7 +852,7 @@
       "title": "NBA常规赛",
       "keyword": "11月29日09:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "联合中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMIAN8DIV8.jpg",
@@ -868,7 +880,7 @@
       "title": "NBA常规赛",
       "keyword": "11月29日09:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "费哲论坛球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMIAH8SPE4.jpg",
@@ -1956,8 +1968,8 @@
     },
     {
       "mgdbId": "120000601731",
-      "pID": "969547873",
-      "title": "斯诺克英锦赛",
+      "pID": "969810108",
+      "title": "斯诺克英锦赛32进16轮次：罗尼·奥沙利文vs杰克·利索夫斯基",
       "keyword": "11月29日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1966,7 +1978,7 @@
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "罗尼·奥沙利文vs杰克·利索夫斯基",
-      "modifyTitle": "斯诺克英锦赛",
+      "modifyTitle": "斯诺克英锦赛32进16轮次：罗尼·奥沙利文vs杰克·利索夫斯基",
       "presenters": "乔迁 麦特威",
       "matchInfo": {
         "time": "11月29日21:00"
@@ -1979,13 +1991,25 @@
         {
           "pID": "969810118",
           "name": "麦特威"
+        },
+        {
+          "pID": "969810077",
+          "name": "AI智慧观赛"
+        },
+        {
+          "pID": "969547873",
+          "name": "奥沙利文vs利索夫斯基"
+        },
+        {
+          "pID": "969547911",
+          "name": "罗伯逊vs海菲尔德"
         }
       ]
     },
     {
       "mgdbId": "120000601732",
-      "pID": "969547911",
-      "title": "斯诺克英锦赛",
+      "pID": "969810138",
+      "title": "斯诺克英锦赛32进16轮次：尼尔·罗伯逊vs利亚姆·海菲尔德",
       "keyword": "11月29日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1994,7 +2018,7 @@
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "尼尔·罗伯逊vs利亚姆·海菲尔德",
-      "modifyTitle": "斯诺克英锦赛",
+      "modifyTitle": "斯诺克英锦赛32进16轮次：尼尔·罗伯逊vs利亚姆·海菲尔德",
       "presenters": "卢正浩",
       "matchInfo": {
         "time": "11月29日21:00"
@@ -2007,6 +2031,14 @@
         {
           "pID": "969835723",
           "name": "AI智慧观赛"
+        },
+        {
+          "pID": "969547911",
+          "name": "罗伯逊vs海菲尔德"
+        },
+        {
+          "pID": "969547873",
+          "name": "奥沙利文vs利索夫斯基"
         }
       ]
     },
