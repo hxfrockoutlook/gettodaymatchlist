@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-29 17:03:13",
+  "updateTime": "2026-11-29 17:32:53",
   "data": [
     {
       "mgdbId": "120000584443",
@@ -170,7 +170,7 @@
       "nodes": [
         {
           "pID": "969871187",
-          "name": "【回放】常冰玉6-5��跃龙（罗明阳）"
+          "name": "【回放】常冰玉6-5周跃龙（罗明阳）"
         },
         {
           "pID": "969873464",
@@ -719,6 +719,10 @@
         {
           "pID": "969881760",
           "name": "2026高百接力赛总决赛全场回放（赛场原声）（二）"
+        },
+        {
+          "pID": "969882720",
+          "name": "2026高百接力赛总决赛全场回放（赛场原声）（一）"
         }
       ]
     },
@@ -1113,6 +1117,10 @@
           "name": "【全场回放】日本8-2俄罗斯（王睿涓）"
         },
         {
+          "pID": "969883170",
+          "name": "【全场回放】日本8-2俄罗斯"
+        },
+        {
           "pID": "969880516",
           "name": "【全场回放】法国8-1新加坡（侯英超）"
         },
@@ -1127,6 +1135,10 @@
         {
           "pID": "969882362",
           "name": "【全场回放】韩国8-6克罗地亚"
+        },
+        {
+          "pID": "969882791",
+          "name": "【全场回放】中国香港8-6瑞典"
         },
         {
           "pID": "969881828",
@@ -1236,7 +1248,7 @@
       "title": "1.50M级别浪琴表世界杯赛",
       "keyword": "11月29日13:30",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "国际马联场地障碍世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/24/77TITAAR34FS.png",
@@ -1408,7 +1420,7 @@
     },
     {
       "mgdbId": "120000601834",
-      "pID": "969846833",
+      "pID": "969882835",
       "title": "亚洲大学生篮球联赛东区小组赛",
       "keyword": "11月29日15:00",
       "sportItemId": "2",
@@ -1425,20 +1437,12 @@
       },
       "nodes": [
         {
-          "pID": "965919126",
-          "name": "《中国榜样》篮球季巴特尔：寄语中国男篮 盼为中国篮球培养更多人才"
+          "pID": "969882835",
+          "name": "全场集锦"
         },
         {
-          "pID": "969846833",
-          "name": "孔德昕"
-        },
-        {
-          "pID": "969587718",
-          "name": "英文解说"
-        },
-        {
-          "pID": "969587731",
-          "name": "赛场原声"
+          "pID": "969882669",
+          "name": "全场回放（孔德昕）"
         }
       ]
     },
@@ -1477,7 +1481,7 @@
       "competitionName": "全国青少年篮球联赛",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/8/14/10000000152410623116.png",
-      "pkInfoTitle": "重��队105-96贵州队",
+      "pkInfoTitle": "重庆队105-96贵州队",
       "modifyTitle": "全国青少年篮球联赛",
       "presenters": "",
       "matchInfo": {
@@ -1496,7 +1500,7 @@
       "title": "琼超",
       "keyword": "11月29日15:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "琼超",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000602112/202611231040_181408_H169_1080.webp",
@@ -1544,7 +1548,7 @@
       "title": "琼超",
       "keyword": "11月29日15:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "琼超",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000602114/202611231045_171559_H169_1080.webp",
@@ -1671,26 +1675,14 @@
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
       "pkInfoTitle": "国乒迎战印度 日本vs罗马尼亚",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
-      "presenters": "徐晨皓 马特 朱子恒 张靖松 李柯鑫",
+      "presenters": "张靖松 徐晨皓 马特 朱子恒 李柯鑫",
       "matchInfo": {
         "time": "11月29日17:30"
       },
       "nodes": [
         {
-          "pID": "969849794",
-          "name": "热身区"
-        },
-        {
-          "pID": "969849914",
-          "name": "徐晨皓 马特 朱子恒"
-        },
-        {
           "pID": "969849935",
           "name": "张靖松"
-        },
-        {
-          "pID": "969849986",
-          "name": "李柯鑫"
         },
         {
           "pID": "969802210",
@@ -1701,12 +1693,24 @@
           "name": "2号桌"
         },
         {
+          "pID": "969802249",
+          "name": "4号桌"
+        },
+        {
           "pID": "969802237",
           "name": "3号桌"
         },
         {
-          "pID": "969802249",
-          "name": "4号桌"
+          "pID": "969849794",
+          "name": "热身区"
+        },
+        {
+          "pID": "969849914",
+          "name": "徐晨皓 马特 朱子恒"
+        },
+        {
+          "pID": "969849986",
+          "name": "李柯鑫"
         },
         {
           "pID": "969801988",
@@ -1720,10 +1724,10 @@
       "title": "南渝中学vs淄博体校",
       "keyword": "11月29日17:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年篮球联赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNFESQJ7N9.jpg",
+      "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/8/14/10000000152410623116.png",
       "pkInfoTitle": "南渝中学vs淄博体校",
       "modifyTitle": "全国青少年篮球联赛",
