@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 05:02:10",
+  "updateTime": "2026-11-30 05:31:53",
   "data": [
     {
       "mgdbId": "120000598315",
@@ -303,6 +303,10 @@
         {
           "pID": "969902269",
           "name": "全场集锦"
+        },
+        {
+          "pID": "969903841",
+          "name": "全场回放（周楚雄）"
         }
       ]
     },
@@ -324,6 +328,10 @@
         "time": "11月30日02:00"
       },
       "nodes": [
+        {
+          "pID": "969904330",
+          "name": "全场回放"
+        },
         {
           "pID": "969903179",
           "name": "全场集锦"
@@ -349,26 +357,26 @@
       },
       "nodes": [
         {
-          "pID": "969778627",
-          "name": "沈云怡 鲁靖明 秦游夏"
+          "pID": "969903873",
+          "name": "全场回放（沈云怡、鲁靖明、秦游夏）"
         },
         {
-          "pID": "969776884",
-          "name": "赛场原声"
+          "pID": "969903835",
+          "name": "全场回放（AI智慧观赛）"
         },
         {
-          "pID": "969816473",
-          "name": "智能解说"
+          "pID": "969903880",
+          "name": "全场回放（智能解说）"
         }
       ]
     },
     {
       "mgdbId": "120000598316",
-      "pID": "969760560",
+      "pID": "969901987",
       "title": "男篮世预赛亚洲赛区",
       "keyword": "11月30日03:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Nouhad Nawfal Sports Complex",
       "competitionName": "男篮世预赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMJOIHBNLH.jpg",
@@ -381,36 +389,32 @@
       },
       "nodes": [
         {
-          "pID": "969760560",
-          "name": "杨健 杨鸣 杨毅"
+          "pID": "969901987",
+          "name": "全场集锦"
         },
         {
-          "pID": "969760537",
-          "name": "河南话直播间"
+          "pID": "969904113",
+          "name": "超长版集锦"
         },
         {
-          "pID": "969760526",
-          "name": "东北话直播间"
+          "pID": "969901276",
+          "name": "第一节"
         },
         {
-          "pID": "969760489",
-          "name": "粤语直播间"
+          "pID": "969901688",
+          "name": "第二节"
         },
         {
-          "pID": "969760466",
-          "name": "沪语直播间"
+          "pID": "969902989",
+          "name": "第三节"
         },
         {
-          "pID": "969760427",
-          "name": "天津话直播间"
+          "pID": "969903568",
+          "name": "第四节"
         },
         {
-          "pID": "969872640",
-          "name": "闽南语直播间"
-        },
-        {
-          "pID": "969760400",
-          "name": "赛场原声"
+          "pID": "969904020",
+          "name": "加时"
         }
       ]
     },
@@ -974,7 +978,7 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNH6OHSG7E.png",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
       "pkInfoTitle": "第二日热身区",
-      "modifyTitle": "成都��际乒联混合团体世界杯第二日热身区",
+      "modifyTitle": "成都国际乒联混合团体世界杯第二日热身区",
       "presenters": "",
       "matchInfo": {
         "time": "11月30日09:00"
