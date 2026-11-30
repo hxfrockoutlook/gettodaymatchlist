@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-01 05:02:07",
+  "updateTime": "2026-12-01 05:31:57",
   "data": [
     {
       "mgdbId": "120000603020",
@@ -232,8 +232,8 @@
     },
     {
       "mgdbId": "120000601738",
-      "pID": "969810313",
-      "title": "斯诺克英锦赛32进16轮次：巴里·霍金斯vs汤姆·福德",
+      "pID": "969548012",
+      "title": "斯诺克英锦赛32进16轮次：巴里·霍金斯6-0汤姆·福德",
       "keyword": "12月01日03:00",
       "sportItemId": "8",
       "matchStatus": "1",
@@ -241,13 +241,17 @@
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOE7321MT7.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "巴里·霍金斯vs汤姆·福德",
-      "modifyTitle": "斯诺克英锦赛32进16轮次：巴里·霍金斯vs汤姆·福德",
+      "pkInfoTitle": "巴里·霍金斯6-0汤姆·福德",
+      "modifyTitle": "斯诺克英锦赛32进16轮次：巴里·霍金斯6-0汤姆·福德",
       "presenters": "陶哲铭",
       "matchInfo": {
         "time": "12月01日03:00"
       },
       "nodes": [
+        {
+          "pID": "969548012",
+          "name": "同播1号桌"
+        },
         {
           "pID": "969810313",
           "name": "陶哲铭"
@@ -259,10 +263,6 @@
         {
           "pID": "969548041",
           "name": "现场原声"
-        },
-        {
-          "pID": "969548012",
-          "name": "同播1号桌"
         }
       ]
     },
