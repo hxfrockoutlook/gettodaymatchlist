@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 11:02:01",
+  "updateTime": "2026-11-30 11:32:29",
   "data": [
     {
       "mgdbId": "120000598315",
@@ -1005,6 +1005,10 @@
           "name": "全场集锦"
         },
         {
+          "pID": "969915939",
+          "name": "全场回放（孙博、闫宇峰、秋童）"
+        },
+        {
           "pID": "969914749",
           "name": "全场回放（智能字幕）"
         },
@@ -1252,29 +1256,33 @@
     },
     {
       "mgdbId": "120000602251",
-      "pID": "969882477",
+      "pID": "969882507",
       "title": "申裕斌率韩国出战 小弗带队冲胜",
       "keyword": "11月30日10:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOEA5TTLED.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOEGPAGGQ5.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
       "pkInfoTitle": "申裕斌率韩国出战 小弗带队冲胜",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
-      "presenters": "高文清 张靖松 侯英超 马特",
+      "presenters": "张靖松 侯英超 马特 高文清",
       "matchInfo": {
         "time": "11月30日10:00"
       },
       "nodes": [
         {
-          "pID": "969882477",
-          "name": "高文清"
+          "pID": "969882523",
+          "name": "侯英超"
         },
         {
-          "pID": "969882507",
-          "name": "张靖松"
+          "pID": "969882566",
+          "name": "马特"
+        },
+        {
+          "pID": "969802005",
+          "name": "混采区"
         },
         {
           "pID": "969802522",
@@ -1297,16 +1305,12 @@
           "name": "热身区"
         },
         {
-          "pID": "969802005",
-          "name": "混采区"
+          "pID": "969882477",
+          "name": "高文清"
         },
         {
-          "pID": "969882523",
-          "name": "侯英超"
-        },
-        {
-          "pID": "969882566",
-          "name": "马特"
+          "pID": "969882507",
+          "name": "张靖松"
         }
       ]
     },
@@ -1597,21 +1601,21 @@
     {
       "mgdbId": "300000002632",
       "pID": "969912773",
-      "title": "《球你别说了》中国男篮兵败黎巴嫩",
+      "title": "《球你别说了》大咖复盘中国男篮兵败黎巴嫩",
       "sportItemId": "2",
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/10/30/77QTDOK0QB8R.png",
-      "pkInfoTitle": "《球你别说了》中国男篮兵败黎巴嫩",
-      "modifyTitle": "《球你别说了》中国男篮兵败黎巴嫩",
-      "presenters": "庄宁宇 郭维盛 张兆旭",
+      "pkInfoTitle": "《球你别说了》大咖复盘中国男篮兵败黎巴嫩",
+      "modifyTitle": "《球你别说了》大咖复盘中国男篮兵败黎巴嫩",
+      "presenters": "郭维盛 张兆旭 苏群",
       "matchInfo": {},
       "nodes": [
         {
           "pID": "969912773",
-          "name": "庄宁宇 郭维盛 张兆旭"
+          "name": "庄宁宇 郭维盛 张兆旭 苏群"
         }
       ]
     }
