@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-01 05:31:57",
+  "updateTime": "2026-12-01 06:02:04",
   "data": [
     {
       "mgdbId": "120000603020",
@@ -79,6 +79,10 @@
         {
           "pID": "969938107",
           "name": "全场回放（姜帆）"
+        },
+        {
+          "pID": "969940259",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -139,12 +143,20 @@
         {
           "pID": "969938618",
           "name": "全场集锦"
+        },
+        {
+          "pID": "969940584",
+          "name": "全场回放（连睿）"
+        },
+        {
+          "pID": "969940432",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
     {
       "mgdbId": "120000598332",
-      "pID": "969757359",
+      "pID": "969940119",
       "title": "男篮世预赛欧洲赛区",
       "keyword": "12月01日02:30",
       "sportItemId": "2",
@@ -161,18 +173,14 @@
       },
       "nodes": [
         {
-          "pID": "969757359",
-          "name": "上咪咕 看男篮世预赛！周琦王哲林领衔 中国男篮出战第五窗口期"
-        },
-        {
-          "pID": "969761208",
-          "name": "赛场原声"
+          "pID": "969940119",
+          "name": "全场集锦"
         }
       ]
     },
     {
       "mgdbId": "120000598334",
-      "pID": "969757359",
+      "pID": "969940376",
       "title": "男篮世预赛欧洲赛区",
       "keyword": "12月01日03:00",
       "sportItemId": "2",
@@ -189,28 +197,24 @@
       },
       "nodes": [
         {
-          "pID": "969757359",
-          "name": "上咪咕 看男篮世预赛！周琦王哲林领衔 中国男篮出战第五窗口期"
-        },
-        {
-          "pID": "969761228",
-          "name": "赛场原声"
+          "pID": "969940376",
+          "name": "全场集锦"
         }
       ]
     },
     {
       "mgdbId": "120000601737",
       "pID": "969810291",
-      "title": "斯诺克英锦赛32进16轮次：肖恩·墨菲vs塔猜亚·乌努",
+      "title": "斯诺克英锦赛32进16轮次：肖恩·墨菲6-3塔猜亚·乌努",
       "keyword": "12月01日03:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOE6O0R6B1.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "肖恩·墨菲vs塔猜亚·乌努",
-      "modifyTitle": "斯诺克英锦赛32进16轮次：肖恩·墨菲vs塔猜亚·乌努",
+      "pkInfoTitle": "肖恩·墨菲6-3塔猜亚·乌努",
+      "modifyTitle": "斯诺克英锦赛32进16轮次：肖恩·墨菲6-3塔猜亚·乌努",
       "presenters": "朱峰立",
       "matchInfo": {
         "time": "12月01日03:00"
@@ -236,7 +240,7 @@
       "title": "斯诺克英锦赛32进16轮次：巴里·霍金斯6-0汤姆·福德",
       "keyword": "12月01日03:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOE7321MT7.jpg",
@@ -296,10 +300,10 @@
       "title": "意甲联赛",
       "keyword": "12月01日03:45",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "撒丁岛竞技场",
       "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584781/117138_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584781/642303_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "卡利亚里 vs AC米兰",
       "modifyTitle": "意甲联赛",
@@ -331,7 +335,7 @@
       "matchStatus": "1",
       "matchField": "科内利亚球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586113/721429_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586113/489785_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/04/21/779JJMOFB20H.png",
       "pkInfoTitle": "西班牙人 vs 赫塔费",
       "modifyTitle": "西甲联赛",
@@ -1118,7 +1122,7 @@
       "keyword": "12月01日18:00",
       "sportItemId": "1",
       "matchStatus": "0",
-      "matchField": "御崎公園球技場",
+      "matchField": "御���公園球技場",
       "competitionName": "亚冠精英",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000590392/180566_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/1000000012261060873b.png",
