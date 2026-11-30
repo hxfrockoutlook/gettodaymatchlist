@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 07:32:04",
+  "updateTime": "2026-11-30 08:01:55",
   "data": [
     {
       "mgdbId": "120000598315",
@@ -632,7 +632,7 @@
     },
     {
       "mgdbId": "120000588479",
-      "pID": "969906497",
+      "pID": "969907474",
       "title": "NBA常规赛",
       "keyword": "11月30日04:30",
       "sportItemId": "2",
@@ -659,6 +659,10 @@
         {
           "pID": "969907566",
           "name": "第三节"
+        },
+        {
+          "pID": "969907791",
+          "name": "第四节"
         }
       ]
     },
@@ -687,12 +691,16 @@
         {
           "pID": "969907120",
           "name": "第二节"
+        },
+        {
+          "pID": "969907736",
+          "name": "第三节"
         }
       ]
     },
     {
       "mgdbId": "120000588475",
-      "pID": "969907153",
+      "pID": "969908679",
       "title": "NBA常规赛",
       "keyword": "11月30日05:00",
       "sportItemId": "2",
@@ -709,6 +717,10 @@
       },
       "nodes": [
         {
+          "pID": "969908679",
+          "name": "全场集锦"
+        },
+        {
           "pID": "969905664",
           "name": "第一节"
         },
@@ -719,6 +731,10 @@
         {
           "pID": "969907075",
           "name": "第三节"
+        },
+        {
+          "pID": "969908704",
+          "name": "第四节"
         }
       ]
     },
@@ -968,7 +984,7 @@
       "title": "解锁播时任务 赢万份会员+限量周边",
       "keyword": "11月30日08:00",
       "sportItemId": "5",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "UFC格斗马拉松",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/21/77TG87GENM48.jpg",
@@ -995,7 +1011,7 @@
       "pID": "968817511",
       "title": "咪咕体育日报 第257期",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "咪咕体育日报",
       "padImg": "",
@@ -1016,7 +1032,7 @@
       "title": "男篮世预赛美洲赛区",
       "keyword": "11月30日08:10",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "Coliseo Rubén Rodíiguez",
       "competitionName": "男篮世预赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/28/77TMHVHPBKD2.png",
@@ -1211,6 +1227,30 @@
       ]
     },
     {
+      "mgdbId": "120000602899",
+      "pID": "969892014",
+      "title": "中国篮球放映室：黎巴嫩vs中国",
+      "keyword": "11月30日10:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA经典赛事",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png",
+      "pkInfoTitle": "中国篮球放映室：黎巴嫩vs中国",
+      "modifyTitle": "CBA经典赛事",
+      "presenters": "杨健 杨鸣 杨毅",
+      "matchInfo": {
+        "time": "11月30日10:00"
+      },
+      "nodes": [
+        {
+          "pID": "969892014",
+          "name": "杨健 杨鸣 杨毅"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000602607",
       "pID": "969815460",
       "title": "精彩回顾：黄泽林 vs 默勒",
@@ -1397,7 +1437,7 @@
     {
       "mgdbId": "120000601735",
       "pID": "969547978",
-      "title": "斯诺克英锦赛",
+      "title": "斯诺��英锦赛",
       "keyword": "11月30日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
