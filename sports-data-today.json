@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 10:31:43",
+  "updateTime": "2026-11-30 11:02:01",
   "data": [
     {
       "mgdbId": "120000598315",
@@ -697,6 +697,10 @@
           "name": "全场回放（连睿、邢晨）"
         },
         {
+          "pID": "969914909",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "969906283",
           "name": "第一节"
         },
@@ -785,6 +789,10 @@
       },
       "nodes": [
         {
+          "pID": "969914639",
+          "name": "全场回放"
+        },
+        {
           "pID": "969910283",
           "name": "全场集锦"
         },
@@ -819,6 +827,10 @@
         {
           "pID": "969910261",
           "name": "全场回放（殷文玉）"
+        },
+        {
+          "pID": "969914439",
+          "name": "全场回放（英文原声）"
         },
         {
           "pID": "969906385",
@@ -884,7 +896,7 @@
     },
     {
       "mgdbId": "120000588478",
-      "pID": "969910945",
+      "pID": "969912876",
       "title": "NBA常规赛",
       "keyword": "11月30日07:00",
       "sportItemId": "2",
@@ -900,6 +912,14 @@
         "time": "11月30日07:00"
       },
       "nodes": [
+        {
+          "pID": "969912876",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "969913195",
+          "name": "全场回放（刘圳展）"
+        },
         {
           "pID": "969908229",
           "name": "第一节"
@@ -983,6 +1003,10 @@
         {
           "pID": "969913835",
           "name": "全场集锦"
+        },
+        {
+          "pID": "969914749",
+          "name": "全场回放（智能字幕）"
         },
         {
           "pID": "969908303",
@@ -1080,11 +1104,11 @@
     },
     {
       "mgdbId": "120000598346",
-      "pID": "969761595",
+      "pID": "969914558",
       "title": "男篮世预赛美洲赛区",
       "keyword": "11月30日08:10",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Coliseo Rubén Rodíiguez",
       "competitionName": "男篮世预赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOE7FEKE3O.png",
@@ -1097,8 +1121,8 @@
       },
       "nodes": [
         {
-          "pID": "969761595",
-          "name": "赛场原声"
+          "pID": "969914558",
+          "name": "全场集锦"
         }
       ]
     },
@@ -1235,7 +1259,7 @@
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOE0MIVBBC.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOEA5TTLED.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
       "pkInfoTitle": "申裕斌率韩国出战 小弗带队冲胜",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
@@ -1567,6 +1591,27 @@
         {
           "pID": "969547978",
           "name": "同播1号桌"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002632",
+      "pID": "969912773",
+      "title": "《球你别说了》中国男篮兵败黎巴嫩",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/10/30/77QTDOK0QB8R.png",
+      "pkInfoTitle": "《球你别说了》中国男篮兵败黎巴嫩",
+      "modifyTitle": "《球你别说了》中国男篮兵败黎巴嫩",
+      "presenters": "庄宁宇 郭维盛 张兆旭",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "969912773",
+          "name": "庄宁宇 郭维盛 张兆旭"
         }
       ]
     }
