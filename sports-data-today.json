@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 08:31:42",
+  "updateTime": "2026-11-30 09:01:56",
   "data": [
     {
       "mgdbId": "120000598315",
@@ -249,6 +249,10 @@
           "name": "全场回放（徐秦威）"
         },
         {
+          "pID": "969910489",
+          "name": "全场回放"
+        },
+        {
           "pID": "969761055",
           "name": "西班牙vs希腊（赛场原声）"
         }
@@ -474,7 +478,7 @@
       "nodes": [
         {
           "pID": "969907987",
-          "name": "26/27赛季斯诺克英锦赛资格赛第1轮回放：贾德·特鲁姆普6-3侯赛因·瓦菲（朱峰立）"
+          "name": "【回放】贾德·特鲁姆普6-3侯赛因·瓦菲（朱峰立）"
         }
       ]
     },
@@ -497,20 +501,8 @@
       },
       "nodes": [
         {
-          "pID": "969810194",
-          "name": "解说：杨江源"
-        },
-        {
-          "pID": "969835741",
-          "name": "AI智慧观赛"
-        },
-        {
-          "pID": "969547949",
-          "name": "清流原声"
-        },
-        {
-          "pID": "969547932",
-          "name": "同播1号桌"
+          "pID": "969910449",
+          "name": "26/27赛季斯诺克英锦赛资格赛第1轮回放：克里斯·韦克林5-6乔·奥康纳（杨江源）"
         }
       ]
     },
@@ -651,12 +643,16 @@
         {
           "pID": "969907791",
           "name": "第四节"
+        },
+        {
+          "pID": "969910503",
+          "name": "全场回放（姜帆）"
         }
       ]
     },
     {
       "mgdbId": "120000588474",
-      "pID": "969905907",
+      "pID": "969909418",
       "title": "NBA常规赛",
       "keyword": "11月30日05:00",
       "sportItemId": "2",
@@ -673,6 +669,10 @@
       },
       "nodes": [
         {
+          "pID": "969909418",
+          "name": "全场集锦"
+        },
+        {
           "pID": "969906283",
           "name": "第一节"
         },
@@ -683,6 +683,10 @@
         {
           "pID": "969907736",
           "name": "第三节"
+        },
+        {
+          "pID": "969909598",
+          "name": "第四节"
         }
       ]
     },
@@ -760,7 +764,7 @@
     },
     {
       "mgdbId": "120000588476",
-      "pID": "969909582",
+      "pID": "969910197",
       "title": "NBA常规赛",
       "keyword": "11月30日06:00",
       "sportItemId": "2",
@@ -777,6 +781,10 @@
       },
       "nodes": [
         {
+          "pID": "969910197",
+          "name": "全场集锦"
+        },
+        {
           "pID": "969906385",
           "name": "第一节"
         },
@@ -787,6 +795,14 @@
         {
           "pID": "969908570",
           "name": "第三节"
+        },
+        {
+          "pID": "969909943",
+          "name": "第四节"
+        },
+        {
+          "pID": "969910261",
+          "name": "全场回放（殷文玉）"
         }
       ]
     },
@@ -1011,7 +1027,7 @@
       "pID": "968817511",
       "title": "咪咕体育日报 第257期",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "咪咕体育日报",
       "padImg": "",
@@ -1056,7 +1072,7 @@
       "title": "全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动",
       "keyword": "11月30日08:55",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "中国体育舞蹈联合会系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNH2ORK5QH.png",
@@ -1084,7 +1100,7 @@
       "title": "第二日热身区",
       "keyword": "11月30日09:00",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNH6OHSG7E.png",
@@ -1108,7 +1124,7 @@
       "title": "NBA常规赛",
       "keyword": "11月30日09:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "大通中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNH29D8N60.jpg",
@@ -1172,7 +1188,7 @@
       "title": "日本PK埃及 勒布伦兄弟率法国出战",
       "keyword": "11月30日10:00",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNH5L9B4FN.jpg",
@@ -1185,20 +1201,16 @@
       },
       "nodes": [
         {
+          "pID": "969876589",
+          "name": "热身区"
+        },
+        {
           "pID": "969882477",
           "name": "高文清"
         },
         {
           "pID": "969882507",
           "name": "张靖松"
-        },
-        {
-          "pID": "969882523",
-          "name": "侯英超"
-        },
-        {
-          "pID": "969882566",
-          "name": "马特"
         },
         {
           "pID": "969802287",
@@ -1217,12 +1229,16 @@
           "name": "4号桌"
         },
         {
-          "pID": "969876589",
-          "name": "热身区"
-        },
-        {
           "pID": "969802005",
           "name": "混采区"
+        },
+        {
+          "pID": "969882523",
+          "name": "侯英超"
+        },
+        {
+          "pID": "969882566",
+          "name": "马特"
         }
       ]
     },
@@ -1235,7 +1251,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "CBA经典赛事",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TODMC56EP3.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png",
       "pkInfoTitle": "中国篮球放映室：黎巴嫩vs中国",
       "modifyTitle": "CBA经典赛事",
@@ -1427,10 +1443,6 @@
         {
           "pID": "969095133",
           "name": "杨健 杨鸣 杨毅"
-        },
-        {
-          "pID": "969892124",
-          "name": "赛场原声不播出"
         }
       ]
     },
