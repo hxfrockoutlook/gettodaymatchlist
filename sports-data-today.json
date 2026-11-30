@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 08:01:55",
+  "updateTime": "2026-11-30 08:31:42",
   "data": [
     {
       "mgdbId": "120000598315",
@@ -460,7 +460,7 @@
       "title": "斯诺克英锦赛32进16轮次：贾德·特鲁姆普6-3侯赛因·瓦菲",
       "keyword": "11月30日03:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNGTTV6LJ0.jpg",
@@ -473,36 +473,24 @@
       },
       "nodes": [
         {
-          "pID": "969547949",
-          "name": "同播2号桌"
-        },
-        {
-          "pID": "969810177",
-          "name": "解说：杨江浩"
-        },
-        {
-          "pID": "969810162",
-          "name": "AI智慧观赛"
-        },
-        {
-          "pID": "969547932",
-          "name": "清流原声"
+          "pID": "969907987",
+          "name": "26/27赛季斯诺克英锦赛资格赛第1轮回放：贾德·特鲁姆普6-3侯赛因·瓦菲（朱峰立）"
         }
       ]
     },
     {
       "mgdbId": "120000601734",
       "pID": "969810194",
-      "title": "斯诺克英锦赛32进16轮次：克里斯·韦克林vs乔·奥康纳",
+      "title": "斯诺克英锦赛32进16轮次：克里斯·韦克林5-6乔·奥康纳",
       "keyword": "11月30日03:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNH2JGCGBB.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "克里斯·韦克林vs乔·奥康纳",
-      "modifyTitle": "斯诺克英锦赛32进16轮次：克里斯·韦克林vs乔·奥康纳",
+      "pkInfoTitle": "克里斯·韦克林5-6乔·奥康纳",
+      "modifyTitle": "斯诺克英锦赛32进16轮次：克里斯·韦克林5-6乔·奥康纳",
       "presenters": "杨江源",
       "matchInfo": {
         "time": "11月30日03:00"
@@ -721,6 +709,14 @@
           "name": "全场集锦"
         },
         {
+          "pID": "969908970",
+          "name": "全场回放（蔡凯臣、季孟年）"
+        },
+        {
+          "pID": "969909016",
+          "name": "全场回放（王晓晨）"
+        },
+        {
           "pID": "969905664",
           "name": "第一节"
         },
@@ -764,11 +760,11 @@
     },
     {
       "mgdbId": "120000588476",
-      "pID": "969810169",
+      "pID": "969909582",
       "title": "NBA常规赛",
       "keyword": "11月30日06:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "达美中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNHPP4OIVU.jpg",
@@ -781,12 +777,16 @@
       },
       "nodes": [
         {
-          "pID": "969810169",
-          "name": "殷文玉"
+          "pID": "969906385",
+          "name": "第一节"
         },
         {
-          "pID": "969810107",
-          "name": "英文原声"
+          "pID": "969907161",
+          "name": "第二节"
+        },
+        {
+          "pID": "969908570",
+          "name": "第三节"
         }
       ]
     },
@@ -1436,8 +1436,8 @@
     },
     {
       "mgdbId": "120000601735",
-      "pID": "969547978",
-      "title": "斯诺��英锦赛",
+      "pID": "969810221",
+      "title": "斯诺克英锦赛32进16轮次：吴宜泽vs迈克尔·霍尔特",
       "keyword": "11月30日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1446,7 +1446,7 @@
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "吴宜泽vs迈克尔·霍尔特",
-      "modifyTitle": "斯诺克英锦赛",
+      "modifyTitle": "斯诺克英锦赛32进16轮次：吴宜泽vs迈克尔·霍尔特",
       "presenters": "小罗",
       "matchInfo": {
         "time": "11月30日21:00"
@@ -1454,22 +1454,26 @@
       "nodes": [
         {
           "pID": "969810221",
-          "name": "小罗"
-        },
-        {
-          "pID": "969547978",
-          "name": "1号桌"
+          "name": "解说：小罗"
         },
         {
           "pID": "969810210",
           "name": "AI智慧观赛"
+        },
+        {
+          "pID": "969547978",
+          "name": "现场原声"
+        },
+        {
+          "pID": "969547994",
+          "name": "同播2号桌"
         }
       ]
     },
     {
       "mgdbId": "120000601736",
-      "pID": "969547994",
-      "title": "斯诺克英锦赛",
+      "pID": "969836001",
+      "title": "斯诺克英锦赛32进16轮次：阿里·卡特vs丁俊晖",
       "keyword": "11月30日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1478,27 +1482,35 @@
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "阿里·卡特vs丁俊晖",
-      "modifyTitle": "斯诺克英锦赛",
-      "presenters": "卢正浩 麦特威 秦正 蔡剑忠",
+      "modifyTitle": "斯诺克英锦赛32进16轮次：阿里·卡特vs丁俊晖",
+      "presenters": "秦正 蔡剑忠 卢正浩 麦特威",
       "matchInfo": {
         "time": "11月30日21:00"
       },
       "nodes": [
         {
+          "pID": "969836001",
+          "name": "演播室：秦正 蔡剑忠"
+        },
+        {
           "pID": "969810233",
-          "name": "卢正浩"
+          "name": "解说：卢正浩"
         },
         {
           "pID": "969810254",
-          "name": "麦特威"
+          "name": "粤语解说：麦特威"
         },
         {
           "pID": "969835756",
           "name": "AI智慧观赛"
         },
         {
-          "pID": "969836001",
-          "name": "秦正 蔡剑忠"
+          "pID": "969547994",
+          "name": "现场原声"
+        },
+        {
+          "pID": "969547978",
+          "name": "同播1号桌"
         }
       ]
     }
