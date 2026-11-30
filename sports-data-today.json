@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-11-30 14:32:01",
+  "updateTime": "2026-11-30 15:02:01",
   "data": [
     {
       "mgdbId": "120000598315",
@@ -1261,6 +1261,10 @@
           "name": "全场回放（李嘉伟）"
         },
         {
+          "pID": "969923030",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "969914791",
           "name": "第一节"
         },
@@ -1324,7 +1328,7 @@
       "title": "精彩回顾：黄泽林 vs 默勒",
       "keyword": "11月30日12:00",
       "sportItemId": "9",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNGROK0NHR.jpg",
@@ -1344,11 +1348,11 @@
     },
     {
       "mgdbId": "120000602899",
-      "pID": "969892014",
+      "pID": "969904804",
       "title": "中国篮球放映室：黎巴嫩vs中国",
       "keyword": "11月30日12:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TODMC56EP3.jpg",
@@ -1361,8 +1365,8 @@
       },
       "nodes": [
         {
-          "pID": "969892014",
-          "name": "杨健 杨鸣 杨毅"
+          "pID": "969904804",
+          "name": "全场回放（杨健、杨鸣、杨毅、佳依）"
         }
       ]
     },
@@ -1400,7 +1404,7 @@
       "title": "精彩回顾：黄泽林 vs 诺伊迈尔",
       "keyword": "11月30日15:00",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNGS2HOJ5K.jpg",
@@ -1523,6 +1527,30 @@
         {
           "pID": "969802005",
           "name": "混采区"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000601821",
+      "pID": "969583074",
+      "title": "NBA精彩重播：湖人vs灰熊",
+      "keyword": "11月30日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOBV7IRR57.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：湖人vs灰熊",
+      "modifyTitle": "NBA精彩重播：湖人vs灰熊",
+      "presenters": "连睿 邢晨",
+      "matchInfo": {
+        "time": "11月30日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "969583074",
+          "name": "连睿 邢晨"
         }
       ]
     },
