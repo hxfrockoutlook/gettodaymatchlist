@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-01 12:02:12",
+  "updateTime": "2026-12-01 12:32:01",
   "data": [
     {
       "mgdbId": "120000598339",
@@ -653,6 +653,14 @@
           "name": "全场集锦"
         },
         {
+          "pID": "969948488",
+          "name": "全场回放（孙博、马健、季孟年、李雨桐）"
+        },
+        {
+          "pID": "969948662",
+          "name": "全场回放（AI字幕）"
+        },
+        {
           "pID": "969943545",
           "name": "第一节"
         },
@@ -672,7 +680,7 @@
     },
     {
       "mgdbId": "120000588489",
-      "pID": "969947307",
+      "pID": "969947910",
       "title": "NBA常规赛",
       "keyword": "12月01日09:00",
       "sportItemId": "2",
@@ -689,12 +697,20 @@
       },
       "nodes": [
         {
+          "pID": "969947910",
+          "name": "全场集锦"
+        },
+        {
           "pID": "969948462",
           "name": "全场回放（庄宁宇、郭维盛、陈正昊、刘潇涵）"
         },
         {
           "pID": "969948228",
           "name": "全场回放（英文原声）"
+        },
+        {
+          "pID": "969948885",
+          "name": "全场回放（王晓晨）"
         },
         {
           "pID": "969943485",
@@ -772,7 +788,7 @@
     },
     {
       "mgdbId": "120000602253",
-      "pID": "969882757",
+      "pID": "969882746",
       "title": "中韩强强对话 莎头组合率先登场",
       "keyword": "12月01日10:00",
       "sportItemId": "7",
@@ -783,18 +799,14 @@
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
       "pkInfoTitle": "中韩强强对话 莎头组合率先登场",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
-      "presenters": "侯英超 徐晨皓 小马哥 高文清 肖扬 李真 郭健",
+      "presenters": "周冠达 程靖淇 高文清 肖扬 李真 郭健",
       "matchInfo": {
         "time": "12月01日10:00"
       },
       "nodes": [
         {
           "pID": "969882746",
-          "name": "侯英超 徐晨皓 小马哥"
-        },
-        {
-          "pID": "969882757",
-          "name": "高文清"
+          "name": "周冠达 程靖淇"
         },
         {
           "pID": "969882767",
@@ -817,16 +829,20 @@
           "name": "3号桌"
         },
         {
-          "pID": "969802982",
-          "name": "4号桌"
-        },
-        {
           "pID": "969802888",
           "name": "1号桌"
         },
         {
+          "pID": "969802982",
+          "name": "4号桌"
+        },
+        {
           "pID": "969802001",
           "name": "混采区"
+        },
+        {
+          "pID": "969882757",
+          "name": "高文清"
         }
       ]
     },
@@ -839,7 +855,7 @@
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VP0M6LRATR.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VP15I4J1K5.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
       "pkInfoTitle": "石宇奇伤退 凤凰出战混双德比",
       "modifyTitle": "经典回顾-2026马来西亚公开赛决赛：石宇奇伤退 凤凰出战混双德比",
@@ -974,7 +990,7 @@
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI05TB63NC.png",
       "pkInfoTitle": "球迷需求vs赛事规则：乒乓办赛如何平衡？",
       "modifyTitle": "《乒乓狂想》第2期",
-      "presenters": "李真 郭健",
+      "presenters": "李真 郭健 周冠达 程靖淇",
       "matchInfo": {},
       "nodes": [
         {
