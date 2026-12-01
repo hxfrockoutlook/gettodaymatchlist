@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-01 13:32:05",
+  "updateTime": "2026-12-01 14:02:12",
   "data": [
     {
       "mgdbId": "120000598339",
@@ -403,6 +403,10 @@
         {
           "pID": "969943251",
           "name": "全场回放（董倡硕）"
+        },
+        {
+          "pID": "969950777",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -795,7 +799,7 @@
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOTT7PLE1C.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOU0FFOKT6.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
       "pkInfoTitle": "中韩强强对话 莎头组合横扫对手",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
@@ -807,14 +811,6 @@
         {
           "pID": "969882746",
           "name": "周冠达 程靖淇"
-        },
-        {
-          "pID": "969882767",
-          "name": "肖扬"
-        },
-        {
-          "pID": "969787169",
-          "name": "乒乓狂想"
         },
         {
           "pID": "969876618",
@@ -829,10 +825,6 @@
           "name": "1号桌"
         },
         {
-          "pID": "969802982",
-          "name": "4号桌"
-        },
-        {
           "pID": "969802001",
           "name": "混采区"
         },
@@ -841,8 +833,20 @@
           "name": "高文清"
         },
         {
+          "pID": "969882767",
+          "name": "肖扬"
+        },
+        {
+          "pID": "969787169",
+          "name": "乒乓狂想"
+        },
+        {
           "pID": "969802960",
           "name": "3号桌"
+        },
+        {
+          "pID": "969802982",
+          "name": "4号桌"
         }
       ]
     },
@@ -880,7 +884,7 @@
       "title": "女子400米自由泳预赛等",
       "keyword": "12月01日10:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "游泳世锦赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOD3JMN71E.png",
@@ -900,14 +904,14 @@
     },
     {
       "mgdbId": "120000588490",
-      "pID": "969810814",
+      "pID": "969950168",
       "title": "NBA常规赛",
       "keyword": "12月01日11:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "金色一号中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VP0TO2A9C3.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOU1213IJ8.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "鹈鹕VS国王",
       "modifyTitle": "NBA常规赛",
@@ -917,12 +921,24 @@
       },
       "nodes": [
         {
-          "pID": "969810814",
-          "name": "王凯"
+          "pID": "969951349",
+          "name": "全场回放（英文原声）"
         },
         {
-          "pID": "969810833",
-          "name": "英文原声"
+          "pID": "969948137",
+          "name": "第一节"
+        },
+        {
+          "pID": "969949106",
+          "name": "第二节"
+        },
+        {
+          "pID": "969949913",
+          "name": "第三节"
+        },
+        {
+          "pID": "969951061",
+          "name": "第四节"
         }
       ]
     },
@@ -983,23 +999,19 @@
       "pID": "969787169",
       "title": "球迷需求vs赛事规则：乒乓办赛如何平衡？",
       "sportItemId": "7",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "乒乓狂想",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOC95BMDEI.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI05TB63NC.png",
       "pkInfoTitle": "球迷需求vs赛事规则：乒乓办赛如何平衡？",
       "modifyTitle": "《乒乓狂想》第2期",
-      "presenters": "李真 郭健 周冠达 程靖淇",
+      "presenters": "李真 郭健",
       "matchInfo": {},
       "nodes": [
         {
           "pID": "969787169",
           "name": "李真 郭健"
-        },
-        {
-          "pID": "969882746",
-          "name": "中国vs韩国"
         }
       ]
     },
@@ -1033,7 +1045,7 @@
       "title": "中国篮球放映室：辽宁vs广州",
       "keyword": "12月01日14:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOC6QRS9PA.jpg",
