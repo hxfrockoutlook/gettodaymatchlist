@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-01 07:31:50",
+  "updateTime": "2026-12-01 08:02:06",
   "data": [
     {
       "mgdbId": "120000603020",
@@ -277,6 +277,10 @@
       },
       "nodes": [
         {
+          "pID": "969941706",
+          "name": "全场回放"
+        },
+        {
           "pID": "969941151",
           "name": "全场集锦"
         }
@@ -301,16 +305,20 @@
       },
       "nodes": [
         {
+          "pID": "969940934",
+          "name": "全场集锦"
+        },
+        {
           "pID": "969940927",
           "name": "全场回放（石庆圣、李彦）"
         },
         {
           "pID": "969940999",
-          "name": "全场回放"
+          "name": "全场回放（AI观赛）"
         },
         {
           "pID": "969941134",
-          "name": "全场回放"
+          "name": "全场回放（智能解说）"
         }
       ]
     },
@@ -342,11 +350,11 @@
         },
         {
           "pID": "969941038",
-          "name": "全场回放"
+          "name": "全场回放（智能解说）"
         },
         {
           "pID": "969941014",
-          "name": "全场回放"
+          "name": "全场回放（AI观赛）"
         }
       ]
     },
@@ -408,7 +416,7 @@
       "title": "NBA常规赛",
       "keyword": "12月01日08:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "光谱中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOBLAPBOLK.jpg",
@@ -436,7 +444,7 @@
       "title": "NBA常规赛",
       "keyword": "12月01日08:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "小凯撒球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOBMOL4VNP.jpg",
@@ -464,7 +472,7 @@
       "title": "解锁播时任务 赢万份会员+限量周边",
       "keyword": "12月01日08:00",
       "sportItemId": "5",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "UFC格斗马拉松",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/21/77TG87GENM48.jpg",
@@ -491,7 +499,7 @@
       "pID": "969920925",
       "title": "咪咕体育日报 第258期",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "咪咕体育日报",
       "padImg": "",
@@ -512,7 +520,7 @@
       "title": "NBA常规赛",
       "keyword": "12月01日08:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "丰田中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOBQQ7A5B9.jpg",
@@ -567,6 +575,10 @@
         {
           "pID": "969810209",
           "name": "盛哲"
+        },
+        {
+          "pID": "969810324",
+          "name": "同看湖人vs火箭"
         },
         {
           "pID": "969810224",
