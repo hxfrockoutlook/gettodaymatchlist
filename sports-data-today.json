@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-02 07:01:50",
+  "updateTime": "2026-12-02 07:31:32",
   "data": [
     {
       "mgdbId": "120000601741",
@@ -40,8 +40,8 @@
     },
     {
       "mgdbId": "120000601742",
-      "pID": "969810429",
-      "title": "斯诺克英锦赛32进16轮次：肖国栋vs张安达",
+      "pID": "969548107",
+      "title": "斯诺克英锦赛32进16轮次：肖国栋3-6张安达",
       "keyword": "12月02日03:00",
       "sportItemId": "8",
       "matchStatus": "1",
@@ -49,13 +49,17 @@
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VP0HA6TQAE.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "肖国栋vs张安达",
-      "modifyTitle": "斯诺克英锦赛32进16轮次：肖国栋vs张安达",
+      "pkInfoTitle": "肖国栋3-6张安达",
+      "modifyTitle": "斯诺克英锦赛32进16轮次：肖国栋3-6张安达",
       "presenters": "小罗",
       "matchInfo": {
         "time": "12月02日03:00"
       },
       "nodes": [
+        {
+          "pID": "969548107",
+          "name": "同播1号桌"
+        },
         {
           "pID": "969810429",
           "name": "解说：小罗"
@@ -67,10 +71,6 @@
         {
           "pID": "969548131",
           "name": "现场原声"
-        },
-        {
-          "pID": "969548107",
-          "name": "同播1号桌"
         }
       ]
     },
@@ -102,11 +102,11 @@
         },
         {
           "pID": "969968180",
-          "name": "全场回放"
+          "name": "全场回放（AI智慧观赛）"
         },
         {
           "pID": "969968206",
-          "name": "全场回放"
+          "name": "全场回放（智能解说）"
         }
       ]
     },
@@ -129,12 +129,12 @@
       },
       "nodes": [
         {
-          "pID": "969968096",
-          "name": "全场回放（刘腾）"
+          "pID": "969968031",
+          "name": "全场集锦"
         },
         {
-          "pID": "969968113",
-          "name": "全场回放"
+          "pID": "969968096",
+          "name": "全场回放（刘腾）"
         }
       ]
     },
@@ -161,6 +161,10 @@
           "name": "邵化谦 罗森"
         },
         {
+          "pID": "969810161",
+          "name": "同看灰熊vs76人"
+        },
+        {
           "pID": "969809969",
           "name": "英文原声"
         }
@@ -172,7 +176,7 @@
       "title": "NBA常规赛",
       "keyword": "12月02日08:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "康卡斯特移动球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOU7GDICFK.png",
@@ -187,6 +191,10 @@
         {
           "pID": "969810161",
           "name": "连睿 马健 霍楠"
+        },
+        {
+          "pID": "969809843",
+          "name": "同看步行者vs骑士"
         },
         {
           "pID": "969810197",
@@ -1057,7 +1065,7 @@
     {
       "mgdbId": "120000602584",
       "pID": "969809701",
-      "title": "斯诺克英锦赛",
+      "title": "斯诺克英锦赛16进8轮次：马克·塞尔比vs常冰玉",
       "keyword": "12月02日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1066,7 +1074,7 @@
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "马克·塞尔比vs常冰玉",
-      "modifyTitle": "斯诺克英锦赛",
+      "modifyTitle": "斯诺克英锦赛16进8轮次：马克·塞尔比vs常冰玉",
       "presenters": "麦特威 乔迁 朱峰立 杨江源",
       "matchInfo": {
         "time": "12月02日21:00"
@@ -1093,7 +1101,7 @@
     {
       "mgdbId": "120000602587",
       "pID": "969809808",
-      "title": "斯诺克英锦赛",
+      "title": "斯诺克英锦赛16进8轮次：马克·威廉姆斯vs凯伦·威尔逊",
       "keyword": "12月02日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1102,7 +1110,7 @@
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "马克·威廉姆斯vs凯伦·威尔逊",
-      "modifyTitle": "斯诺克英锦赛",
+      "modifyTitle": "斯诺克英锦赛16进8轮次：马克·威廉姆斯vs凯伦·威尔逊",
       "presenters": "小罗",
       "matchInfo": {
         "time": "12月02日21:00"
