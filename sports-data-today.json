@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-01 16:02:02",
+  "updateTime": "2026-12-01 16:32:02",
   "data": [
     {
       "mgdbId": "120000598339",
@@ -981,7 +981,7 @@
       "title": "中国篮球放映室：辽宁vs广州",
       "keyword": "12月01日14:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TOC6QRS9PA.jpg",
@@ -1077,11 +1077,11 @@
     },
     {
       "mgdbId": "120000602254",
-      "pID": "969883262",
+      "pID": "969876618",
       "title": "中国对决英国 中国香港争胜",
       "keyword": "12月01日17:30",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/30/77TODVM2Q458.png",
@@ -1093,6 +1093,10 @@
         "time": "12月01日17:30"
       },
       "nodes": [
+        {
+          "pID": "969876618",
+          "name": "热身区"
+        },
         {
           "pID": "969883262",
           "name": "侯英超 徐晨皓 小马哥"
@@ -1124,10 +1128,6 @@
         {
           "pID": "969803361",
           "name": "4号桌"
-        },
-        {
-          "pID": "969876618",
-          "name": "热身区"
         },
         {
           "pID": "969802001",
@@ -1239,11 +1239,11 @@
       "nodes": [
         {
           "pID": "969921396",
-          "name": "伪直播"
+          "name": "赛事重映"
         },
         {
           "pID": "969921202",
-          "name": "伪直播"
+          "name": "赛事重映"
         }
       ]
     },
@@ -1612,6 +1612,26 @@
         {
           "pID": "969943095",
           "name": "CCTV5"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002652",
+      "title": "《球你别说了》大咖探讨中国男篮失利对CBA影响",
+      "sportItemId": "2",
+      "matchStatus": "2",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
+      "pkInfoTitle": "《球你别说了》大咖探讨中国男篮失利对CBA影响",
+      "modifyTitle": "《球你别说了》大咖探讨中国男篮失利对CBA影响",
+      "presenters": "",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "969912841",
+          "name": "连睿 季孟年 马健"
         }
       ]
     }
