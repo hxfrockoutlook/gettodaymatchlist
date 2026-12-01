@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-01 09:02:02",
+  "updateTime": "2026-12-01 09:31:57",
   "data": [
     {
       "mgdbId": "120000603020",
@@ -266,7 +266,7 @@
         },
         {
           "pID": "969941285",
-          "name": "26/27赛季斯诺克英锦赛第1轮回放：巴里·霍金斯6-0汤姆·福德（赛场原声）"
+          "name": "【回放】巴里·霍金斯6-0汤姆·福德（赛场原声）"
         }
       ]
     },
@@ -318,7 +318,7 @@
       "nodes": [
         {
           "pID": "969940923",
-          "name": "全场集锦"
+          "name": "超长版集锦"
         },
         {
           "pID": "969940934",
@@ -380,7 +380,7 @@
       "title": "男篮世预赛美洲赛区",
       "keyword": "12月01日06:40",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Coliseo Ismenia Pauchard Demierre",
       "competitionName": "男篮世预赛",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000598344/202610291047_287640_H169_1080.webp",
@@ -404,7 +404,7 @@
       "title": "男篮世预赛美洲赛区",
       "keyword": "12月01日07:10",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Ginásio do Ibirapuera",
       "competitionName": "男篮世预赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/29/77TNEHR4N6EK.jpg",
@@ -417,12 +417,8 @@
       },
       "nodes": [
         {
-          "pID": "969786701",
-          "name": "董倡硕"
-        },
-        {
-          "pID": "969761627",
-          "name": "赛场原声"
+          "pID": "969943251",
+          "name": "全场回放（董倡硕）"
         }
       ]
     },
@@ -633,12 +629,12 @@
       },
       "nodes": [
         {
-          "pID": "969810698",
-          "name": "马刺vs雄鹿"
-        },
-        {
           "pID": "969810499",
           "name": "孙博 马健 季孟年"
+        },
+        {
+          "pID": "969810698",
+          "name": "马刺vs雄鹿"
         },
         {
           "pID": "969810547",
@@ -670,7 +666,7 @@
       "nodes": [
         {
           "pID": "969810698",
-          "name": "庄宁宇 陈正昊"
+          "name": "庄宁宇 郭维盛 陈正昊"
         },
         {
           "pID": "969810499",
@@ -1167,7 +1163,7 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000590392/180566_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/1000000012261060873b.png",
       "pkInfoTitle": "神户胜利船 vs 纽卡斯尔喷气机",
-      "modifyTitle": "亚冠���英联赛阶段",
+      "modifyTitle": "亚冠精英联赛阶段",
       "presenters": "鲁靖明",
       "matchInfo": {
         "time": "12月01日18:00"
@@ -1425,39 +1421,51 @@
     },
     {
       "mgdbId": "120000601739",
-      "pID": "969548071",
+      "pID": "969880323",
       "title": "斯诺克英锦赛32进16轮次：赵心童vs迪伦·埃默里",
       "keyword": "12月01日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "斯诺克",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VP09E6375A.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "赵心童vs迪伦·埃默里",
       "modifyTitle": "斯诺克英锦赛32进16轮次：赵心童vs迪伦·埃默里",
-      "presenters": "秦正 麦特威 乔迁 朱峰立",
+      "presenters": "乔迁 朱峰立 麦特威 秦正",
       "matchInfo": {
         "time": "12月01日21:00"
       },
       "nodes": [
         {
-          "pID": "969810336",
-          "name": "秦正"
+          "pID": "969880323",
+          "name": "演播室：乔迁 朱峰立"
         },
         {
           "pID": "969810347",
-          "name": "麦特威"
+          "name": "粤语解说：麦特威"
         },
         {
-          "pID": "969880323",
-          "name": "乔迁 朱峰立"
+          "pID": "969810336",
+          "name": "解说：秦正"
+        },
+        {
+          "pID": "969810325",
+          "name": "AI智慧观赛"
+        },
+        {
+          "pID": "969548071",
+          "name": "现场原声"
+        },
+        {
+          "pID": "969548094",
+          "name": "同播2号桌"
         }
       ]
     },
     {
       "mgdbId": "120000601740",
-      "pID": "969548094",
+      "pID": "969810364",
       "title": "斯诺克英锦赛32进16轮次：马克·艾伦vs袁思俊",
       "keyword": "12月01日21:00",
       "sportItemId": "8",
@@ -1475,11 +1483,19 @@
       "nodes": [
         {
           "pID": "969810364",
-          "name": "卢正浩"
+          "name": "解说：卢正浩"
         },
         {
           "pID": "969835782",
           "name": "AI智慧观赛"
+        },
+        {
+          "pID": "969548094",
+          "name": "现场原声"
+        },
+        {
+          "pID": "969548071",
+          "name": "同播1号桌"
         }
       ]
     },
@@ -1500,12 +1516,7 @@
       "matchInfo": {
         "time": "12月01日21:25"
       },
-      "nodes": [
-        {
-          "pID": "969926563",
-          "name": "CCTV5"
-        }
-      ]
+      "nodes": []
     }
   ]
 }
