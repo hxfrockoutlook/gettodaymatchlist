@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-02 21:01:55",
+  "updateTime": "2026-12-02 21:32:15",
   "data": [
     {
       "mgdbId": "120000601741",
@@ -364,7 +364,7 @@
       "title": "第四日热身区",
       "keyword": "12月02日09:00",
       "sportItemId": "7",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPSFB2RPF2.jpg",
@@ -377,8 +377,12 @@
       },
       "nodes": [
         {
-          "pID": "969876629",
-          "name": "热身区"
+          "pID": "969983252",
+          "name": "全场回放（一）"
+        },
+        {
+          "pID": "969985361",
+          "name": "全场回放（二）"
         }
       ]
     },
@@ -793,7 +797,7 @@
     },
     {
       "mgdbId": "120000602256",
-      "pID": "969802085",
+      "pID": "969802128",
       "title": "楚钦2-1小布、莎莎横扫 中国8-2法国",
       "keyword": "12月02日17:30",
       "sportItemId": "7",
@@ -814,28 +818,28 @@
           "name": "国乒集锦"
         },
         {
-          "pID": "969802085",
-          "name": "1号桌"
+          "pID": "969802128",
+          "name": "4号桌"
         },
         {
           "pID": "969802114",
           "name": "3号桌"
         },
         {
-          "pID": "969802128",
-          "name": "4号桌"
-        },
-        {
-          "pID": "969802107",
-          "name": "2号桌"
-        },
-        {
           "pID": "969876629",
           "name": "热身区"
         },
         {
+          "pID": "969802085",
+          "name": "1号桌"
+        },
+        {
           "pID": "969801999",
           "name": "混采区"
+        },
+        {
+          "pID": "969802107",
+          "name": "2号桌"
         },
         {
           "pID": "969883349",
@@ -950,12 +954,12 @@
       },
       "nodes": [
         {
-          "pID": "969988390",
-          "name": "全场回放"
-        },
-        {
           "pID": "969988378",
           "name": "全场回放（洪宇青）"
+        },
+        {
+          "pID": "969988390",
+          "name": "全场回放"
         }
       ]
     },
@@ -989,11 +993,11 @@
     },
     {
       "mgdbId": "120000602996",
-      "pID": "969926504",
+      "pID": "969974093",
       "title": "NBA精彩重播：灰熊vs76人",
       "keyword": "12月02日18:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "NBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPU2F9PLTJ.jpg",
@@ -1006,8 +1010,8 @@
       },
       "nodes": [
         {
-          "pID": "969926504",
-          "name": "连睿 马健 霍楠"
+          "pID": "969974093",
+          "name": "全场回放（连睿、马健、霍楠、佳依）"
         }
       ]
     },
@@ -1017,7 +1021,7 @@
       "title": "女子100米仰泳决赛等",
       "keyword": "12月02日18:55",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "游泳世锦赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOUILBSI67.png",
@@ -1061,14 +1065,14 @@
     },
     {
       "mgdbId": "120000600576",
-      "pID": "969323689",
+      "pID": "969989836",
       "title": "WCBA",
       "keyword": "12月02日19:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VP0RSBO3AT.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPTB5JHH6D.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
       "pkInfoTitle": "河南豫光金铅 VS 合肥文旅",
       "modifyTitle": "WCBA",
@@ -1078,12 +1082,8 @@
       },
       "nodes": [
         {
-          "pID": "969323689",
-          "name": "解说"
-        },
-        {
-          "pID": "969323730",
-          "name": "赛场原声"
+          "pID": "969989836",
+          "name": "全场集锦"
         }
       ]
     },
@@ -1093,10 +1093,10 @@
       "title": "WCBA",
       "keyword": "12月02日19:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VP0ST0IOHP.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPTCKBK3HT.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
       "pkInfoTitle": "石家庄英励 VS 广东奥普特",
       "modifyTitle": "WCBA",
@@ -1121,10 +1121,10 @@
       "title": "WCBA",
       "keyword": "12月02日19:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VP0JUJ93J7.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPTD7DV1L0.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
       "pkInfoTitle": "大连文体旅 VS 四川远达美乐",
       "modifyTitle": "WCBA",
@@ -1146,16 +1146,16 @@
     {
       "mgdbId": "120000602964",
       "pID": "969912311",
-      "title": "宁波VS湖州",
+      "title": "宁波75-91湖州",
       "keyword": "12月02日19:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "浙BA",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/02/77N92ACGBBVQ.png",
-      "pkInfoTitle": "宁波VS湖州",
-      "modifyTitle": "宁波VS湖州",
+      "pkInfoTitle": "宁波75-91湖州",
+      "modifyTitle": "宁波75-91湖州",
       "presenters": "",
       "matchInfo": {
         "time": "12月02日19:30"
@@ -1170,16 +1170,16 @@
     {
       "mgdbId": "120000602965",
       "pID": "969912363",
-      "title": "云和VS苍南",
+      "title": "云和74-85苍南",
       "keyword": "12月02日19:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "浙BA",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/02/77N92ACGBBVQ.png",
-      "pkInfoTitle": "云和VS苍南",
-      "modifyTitle": "云和VS苍南",
+      "pkInfoTitle": "云和74-85苍南",
+      "modifyTitle": "云和74-85苍南",
       "presenters": "",
       "matchInfo": {
         "time": "12月02日19:30"
