@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-03 06:02:05",
+  "updateTime": "2026-12-03 06:32:07",
   "data": [
     {
       "mgdbId": "120000603342",
@@ -29,16 +29,16 @@
     {
       "mgdbId": "120000602585",
       "pID": "969923665",
-      "title": "斯诺克英锦赛16进8轮次：肖恩·墨菲vs巴里·霍金斯",
+      "title": "斯诺克英锦赛16进8轮次：肖恩·墨菲6-2巴里·霍金斯",
       "keyword": "12月03日03:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPT56RIBUD.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "肖恩·墨菲vs巴里·霍金斯",
-      "modifyTitle": "斯诺克英锦赛16进8轮次：肖恩·墨菲vs巴里·霍金斯",
+      "pkInfoTitle": "肖恩·墨菲6-2巴里·霍金斯",
+      "modifyTitle": "斯诺克英锦赛16进8轮次：肖恩·墨菲6-2巴里·霍金斯",
       "presenters": "陶哲铭",
       "matchInfo": {
         "time": "12月03日03:00"
@@ -65,16 +65,16 @@
     {
       "mgdbId": "120000602588",
       "pID": "969923659",
-      "title": "斯诺克英锦赛16进8轮次：罗尼·奥沙利文vs尼尔·罗伯逊",
+      "title": "斯诺克英锦赛16进8轮次：罗尼·奥沙利文6-3尼尔·罗伯逊",
       "keyword": "12月03日03:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPT592HN4S.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "罗尼·奥沙利文vs尼尔·罗伯逊",
-      "modifyTitle": "斯诺克英锦赛16进8轮次：罗尼·奥沙利文vs尼尔·罗伯逊",
+      "pkInfoTitle": "罗尼·奥沙利文6-3尼尔·罗伯逊",
+      "modifyTitle": "斯诺克英锦赛16进8轮次：罗尼·奥沙利文6-3尼尔·罗伯逊",
       "presenters": "卢正浩",
       "matchInfo": {
         "time": "12月03日03:00"
@@ -119,6 +119,10 @@
         {
           "pID": "970000311",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970001228",
+          "name": "全场回放（娄一晨、刘越、邵凌霄）"
         }
       ]
     },
@@ -131,7 +135,7 @@
       "matchStatus": "2",
       "matchField": "安菲尔德球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584156/893592_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584156/277751_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "利物浦 vs 桑德兰",
       "modifyTitle": "英超联赛",
@@ -142,11 +146,15 @@
       "nodes": [
         {
           "pID": "970000693",
-          "name": "全场集锦"
+          "name": "超长版集锦"
         },
         {
           "pID": "970000912",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970001222",
+          "name": "全场回放（苏东、徐阳、李子琪）"
         }
       ]
     },
@@ -201,20 +209,8 @@
       },
       "nodes": [
         {
-          "pID": "969779671",
-          "name": "石庆圣 李彦 孙蕊"
-        },
-        {
-          "pID": "969779653",
-          "name": "赛场原声"
-        },
-        {
-          "pID": "969779661",
-          "name": "英文原声"
-        },
-        {
-          "pID": "969816326",
-          "name": "智能解说"
+          "pID": "970001673",
+          "name": "全场集锦"
         }
       ]
     },
@@ -255,7 +251,7 @@
       "matchStatus": "1",
       "matchField": "圣詹姆斯公园球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584154/314547_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584154/660626_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "纽卡斯尔联 vs 曼联",
       "modifyTitle": "英超联赛",
@@ -303,7 +299,7 @@
       "matchStatus": "1",
       "matchField": "Gtech Community Stadium",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584160/934830_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584160/408142_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "布伦特福德 vs 阿森纳",
       "modifyTitle": "英超联赛",
@@ -348,10 +344,10 @@
       "title": "英超联赛",
       "keyword": "12月03日04:15",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "维拉公园球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584161/354330_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584161/149874_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "阿斯顿维拉 vs 埃弗顿",
       "modifyTitle": "英超联赛",
@@ -380,10 +376,10 @@
       "title": "英超联赛",
       "keyword": "12月03日04:15",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "迪恩考特球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584162/738617_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584162/648075_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "伯恩茅斯 vs 布莱顿",
       "modifyTitle": "英超联赛",
@@ -419,7 +415,7 @@
       "matchStatus": "1",
       "matchField": "诺坎普球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586046/534833_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586046/826954_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/04/21/779JJMOFB20H.png",
       "pkInfoTitle": "巴塞罗那 vs 马德里竞技",
       "modifyTitle": "西甲联赛",
