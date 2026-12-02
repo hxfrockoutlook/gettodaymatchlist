@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-02 11:31:46",
+  "updateTime": "2026-12-02 12:01:58",
   "data": [
     {
       "mgdbId": "120000601741",
@@ -305,6 +305,18 @@
       },
       "nodes": [
         {
+          "pID": "969974912",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "969974921",
+          "name": "全场回放（李嘉伟）"
+        },
+        {
+          "pID": "969974989",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "969970067",
           "name": "第一节"
         },
@@ -324,14 +336,14 @@
     },
     {
       "mgdbId": "120000588494",
-      "pID": "969810486",
+      "pID": "969972208",
       "title": "NBA常规赛",
       "keyword": "12月02日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "联合中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOUA5S0SKA.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPU0OT2001.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "尼克斯VS公牛",
       "modifyTitle": "NBA常规赛",
@@ -341,16 +353,20 @@
       },
       "nodes": [
         {
-          "pID": "969810486",
-          "name": "吴博文"
+          "pID": "969971022",
+          "name": "第一节"
         },
         {
-          "pID": "969810503",
-          "name": "英文原声"
+          "pID": "969971973",
+          "name": "第二节"
         },
         {
-          "pID": "969810639",
-          "name": "同看猛龙vs火箭"
+          "pID": "969973494",
+          "name": "第三节"
+        },
+        {
+          "pID": "969974585",
+          "name": "第四节"
         }
       ]
     },
@@ -391,7 +407,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "猛龙VS火箭",
       "modifyTitle": "NBA常规赛",
-      "presenters": "蔡凯臣 季孟年 李雨桐 周鹏 吴博文",
+      "presenters": "蔡凯臣 季孟年 李雨桐 周鹏",
       "matchInfo": {
         "time": "12月02日09:30"
       },
@@ -407,10 +423,6 @@
         {
           "pID": "969810712",
           "name": "英文原声"
-        },
-        {
-          "pID": "969810486",
-          "name": "尼克斯vs公牛"
         }
       ]
     },
@@ -444,33 +456,33 @@
     },
     {
       "mgdbId": "120000602255",
-      "pID": "969883298",
+      "pID": "969803896",
       "title": "张本兄妹接连出战 韩国迎战新加坡",
       "keyword": "12月02日10:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPTPG7INAT.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPU2T0JBML.png",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
       "pkInfoTitle": "张本兄妹接连出战 韩国迎战新加坡",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
-      "presenters": "侯英超 张靖松 马特",
+      "presenters": "马特 侯英超 张靖松",
       "matchInfo": {
         "time": "12月02日10:00"
       },
       "nodes": [
         {
-          "pID": "969883298",
-          "name": "侯英超"
-        },
-        {
-          "pID": "969876629",
-          "name": "热身区"
+          "pID": "969803896",
+          "name": "1号桌"
         },
         {
           "pID": "969804355",
           "name": "2号桌"
+        },
+        {
+          "pID": "969876629",
+          "name": "热身区"
         },
         {
           "pID": "969804232",
@@ -481,20 +493,20 @@
           "name": "4号桌"
         },
         {
-          "pID": "969803896",
-          "name": "1号桌"
-        },
-        {
           "pID": "969801999",
           "name": "混采区"
         },
         {
-          "pID": "969883309",
-          "name": "张靖松"
-        },
-        {
           "pID": "969883320",
           "name": "马特"
+        },
+        {
+          "pID": "969883298",
+          "name": "侯英超"
+        },
+        {
+          "pID": "969883309",
+          "name": "张靖松"
         }
       ]
     },
@@ -570,7 +582,7 @@
       "nodes": [
         {
           "pID": "969810949",
-          "name": "同播森林狼vs开拓者"
+          "name": "同看森林狼vs开拓者"
         },
         {
           "pID": "969811105",
@@ -617,6 +629,10 @@
           "name": "邢晨"
         },
         {
+          "pID": "969811105",
+          "name": "同看爵士vs勇士"
+        },
+        {
           "pID": "969811005",
           "name": "英文原声"
         },
@@ -632,7 +648,7 @@
       "title": "精彩回顾：袁悦 vs 郭涵煜",
       "keyword": "12月02日12:00",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOVO3FJK30.jpg",
@@ -739,7 +755,7 @@
       "nodes": [
         {
           "pID": "969973374",
-          "name": "活动现场"
+          "name": "微博篮球之夜"
         }
       ]
     },
@@ -880,6 +896,30 @@
         {
           "pID": "969777515",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000602996",
+      "pID": "969926504",
+      "title": "NBA精彩重播：灰熊vs76人",
+      "keyword": "12月02日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPU2F9PLTJ.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：灰熊vs76人",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "连睿 马健 霍楠",
+      "matchInfo": {
+        "time": "12月02日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "969926504",
+          "name": "连睿 马健 霍楠"
         }
       ]
     },
