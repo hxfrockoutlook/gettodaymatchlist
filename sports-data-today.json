@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-02 12:01:58",
+  "updateTime": "2026-12-02 12:31:43",
   "data": [
     {
       "mgdbId": "120000601741",
@@ -195,7 +195,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "灰熊VS76人",
       "modifyTitle": "NBA常规赛",
-      "presenters": "连睿 马健 霍楠 朱立宇 洪荒",
+      "presenters": "连睿 朱立宇 洪荒",
       "matchInfo": {
         "time": "12月02日08:00"
       },
@@ -235,34 +235,6 @@
         {
           "pID": "969972402",
           "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000601899",
-      "pID": "969788340",
-      "title": "解锁播时任务 赢万份会员+限量周边",
-      "keyword": "12月02日08:00",
-      "sportItemId": "5",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "UFC格斗马拉松",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/21/77TG87GENM48.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png",
-      "pkInfoTitle": "解锁播时任务 赢万份会员+限量周边",
-      "modifyTitle": "UFC格斗马拉松：解锁播时任务 万份会员+限量周边送不停",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月02日08:00"
-      },
-      "nodes": [
-        {
-          "pID": "969788340",
-          "name": "格斗马拉松"
-        },
-        {
-          "pID": "969324404",
-          "name": "薅羊毛攻略"
         }
       ]
     },
@@ -336,7 +308,7 @@
     },
     {
       "mgdbId": "120000588494",
-      "pID": "969972208",
+      "pID": "969975542",
       "title": "NBA常规赛",
       "keyword": "12月02日09:00",
       "sportItemId": "2",
@@ -352,6 +324,18 @@
         "time": "12月02日09:00"
       },
       "nodes": [
+        {
+          "pID": "969975542",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "969975580",
+          "name": "全场回放（吴博文）"
+        },
+        {
+          "pID": "969975685",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "969971022",
           "name": "第一节"
@@ -396,14 +380,14 @@
     },
     {
       "mgdbId": "120000588495",
-      "pID": "969810639",
+      "pID": "969971188",
       "title": "NBA常规赛",
       "keyword": "12月02日09:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "丰田中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOUABERS40.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPU764PLR0.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "猛龙VS火箭",
       "modifyTitle": "NBA常规赛",
@@ -413,16 +397,20 @@
       },
       "nodes": [
         {
-          "pID": "969810639",
-          "name": "蔡凯臣 季孟年 李雨桐"
+          "pID": "969971916",
+          "name": "第一节"
         },
         {
-          "pID": "969810666",
-          "name": "周鹏"
+          "pID": "969972864",
+          "name": "第二节"
         },
         {
-          "pID": "969810712",
-          "name": "英文原声"
+          "pID": "969974303",
+          "name": "第三节"
+        },
+        {
+          "pID": "969975493",
+          "name": "第四节"
         }
       ]
     },
@@ -435,7 +423,7 @@
       "matchStatus": "1",
       "matchField": "凤凰城竞技场",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOUAHRDKB6.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPU92SNGCP.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "快船VS太阳",
       "modifyTitle": "NBA常规赛",
@@ -444,6 +432,10 @@
         "time": "12月02日10:00"
       },
       "nodes": [
+        {
+          "pID": "969974808",
+          "name": "大鹏展翅！莺歌把球扔向禁区 小琼斯平筐空接重扣"
+        },
         {
           "pID": "969810831",
           "name": "王冠证 殷文玉"
@@ -456,14 +448,14 @@
     },
     {
       "mgdbId": "120000602255",
-      "pID": "969803896",
+      "pID": "969883320",
       "title": "张本兄妹接连出战 韩国迎战新加坡",
       "keyword": "12月02日10:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPU2T0JBML.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPU94R6P03.png",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
       "pkInfoTitle": "张本兄妹接连出战 韩国迎战新加坡",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
@@ -473,16 +465,12 @@
       },
       "nodes": [
         {
+          "pID": "969883320",
+          "name": "马特"
+        },
+        {
           "pID": "969803896",
           "name": "1号桌"
-        },
-        {
-          "pID": "969804355",
-          "name": "2号桌"
-        },
-        {
-          "pID": "969876629",
-          "name": "热身区"
         },
         {
           "pID": "969804232",
@@ -493,12 +481,16 @@
           "name": "4号桌"
         },
         {
-          "pID": "969801999",
-          "name": "混采区"
+          "pID": "969876629",
+          "name": "热身区"
         },
         {
-          "pID": "969883320",
-          "name": "马特"
+          "pID": "969804355",
+          "name": "2号桌"
+        },
+        {
+          "pID": "969801999",
+          "name": "混采区"
         },
         {
           "pID": "969883298",
@@ -639,6 +631,34 @@
         {
           "pID": "969814586",
           "name": "智能字幕"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000601899",
+      "pID": "969788340",
+      "title": "解锁播时任务 赢万份会员+限量周边",
+      "keyword": "12月02日12:00",
+      "sportItemId": "5",
+      "matchStatus": "1",
+      "matchField": "",
+      "competitionName": "UFC格斗马拉松",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/21/77TG87GENM48.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png",
+      "pkInfoTitle": "解锁播时任务 赢万份会员+限量周边",
+      "modifyTitle": "UFC格斗马拉松：解锁播时任务 万份会员+限量周边送不停",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月02日12:00"
+      },
+      "nodes": [
+        {
+          "pID": "969788340",
+          "name": "格斗马拉松"
+        },
+        {
+          "pID": "969324404",
+          "name": "薅羊毛攻略"
         }
       ]
     },
