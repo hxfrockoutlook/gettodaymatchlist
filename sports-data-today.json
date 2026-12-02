@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-02 13:01:50",
+  "updateTime": "2026-12-02 13:31:48",
   "data": [
     {
       "mgdbId": "120000601741",
@@ -436,7 +436,7 @@
     },
     {
       "mgdbId": "120000588496",
-      "pID": "969974808",
+      "pID": "969976558",
       "title": "NBA常规赛",
       "keyword": "12月02日10:00",
       "sportItemId": "2",
@@ -452,6 +452,18 @@
         "time": "12月02日10:00"
       },
       "nodes": [
+        {
+          "pID": "969976558",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "969976339",
+          "name": "全场回放（王冠证、殷文玉）"
+        },
+        {
+          "pID": "969976372",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "969973244",
           "name": "第一节"
@@ -472,16 +484,16 @@
     },
     {
       "mgdbId": "120000602255",
-      "pID": "969883320",
-      "title": "张本兄妹接连出战 韩国迎战新加坡",
+      "pID": "969803896",
+      "title": "张本兄妹皆横扫 日本队迎6连胜",
       "keyword": "12月02日10:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPUAO9TL60.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPR274IEJ5.png",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
-      "pkInfoTitle": "张本兄妹接连出战 韩国迎战新加坡",
+      "pkInfoTitle": "张本兄妹皆横扫 日本队迎6连胜",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
       "presenters": "马特 侯英超 张靖松",
       "matchInfo": {
@@ -489,28 +501,20 @@
       },
       "nodes": [
         {
-          "pID": "969883320",
-          "name": "马特"
-        },
-        {
           "pID": "969803896",
           "name": "1号桌"
         },
         {
-          "pID": "969804460",
-          "name": "4号桌"
+          "pID": "969801999",
+          "name": "混采区"
         },
         {
           "pID": "969876629",
           "name": "热身区"
         },
         {
-          "pID": "969804355",
-          "name": "2号桌"
-        },
-        {
-          "pID": "969801999",
-          "name": "混采区"
+          "pID": "969883320",
+          "name": "马特"
         },
         {
           "pID": "969883298",
@@ -521,8 +525,16 @@
           "name": "张靖松"
         },
         {
+          "pID": "969804460",
+          "name": "4号桌"
+        },
+        {
           "pID": "969804232",
           "name": "3号桌"
+        },
+        {
+          "pID": "969804355",
+          "name": "2号桌"
         }
       ]
     },
@@ -560,7 +572,7 @@
       "title": "女子100米自由泳预赛等",
       "keyword": "12月02日10:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "游泳世锦赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOUIJ18OO3.png",
