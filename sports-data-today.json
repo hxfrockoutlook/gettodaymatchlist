@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-02 08:01:48",
+  "updateTime": "2026-12-02 08:31:34",
   "data": [
     {
       "mgdbId": "120000601741",
@@ -260,7 +260,7 @@
       "title": "NBA常规赛",
       "keyword": "12月02日08:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "卡西亚中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VOU9HB5FD1.png",
@@ -279,6 +279,10 @@
         {
           "pID": "969810329",
           "name": "英文原声"
+        },
+        {
+          "pID": "969810329",
+          "name": "英文��声"
         }
       ]
     },
@@ -1060,43 +1064,51 @@
     },
     {
       "mgdbId": "120000602584",
-      "pID": "969809701",
+      "pID": "969923739",
       "title": "斯诺克英锦赛16进8轮次：马克·塞尔比vs常冰玉",
       "keyword": "12月02日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "斯诺克",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPT46987J3.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "马克·塞尔比vs常冰玉",
       "modifyTitle": "斯诺克英锦赛16进8轮次：马克·塞尔比vs常冰玉",
-      "presenters": "麦特威 乔迁 朱峰立 杨江源",
+      "presenters": "乔迁 朱峰立 麦特威 杨江源",
       "matchInfo": {
         "time": "12月02日21:00"
       },
       "nodes": [
         {
-          "pID": "969809701",
-          "name": "1号桌"
+          "pID": "969923739",
+          "name": "演播室：乔迁 朱峰立"
         },
         {
           "pID": "969923693",
-          "name": "麦特威"
-        },
-        {
-          "pID": "969923739",
-          "name": "乔迁 朱峰立"
+          "name": "粤语解说：麦特威"
         },
         {
           "pID": "969923800",
-          "name": "杨江源"
+          "name": "解说：杨江源"
+        },
+        {
+          "pID": "969809754",
+          "name": "AI智慧观赛"
+        },
+        {
+          "pID": "969809701",
+          "name": "现场原声"
+        },
+        {
+          "pID": "969809808",
+          "name": "同播1号桌"
         }
       ]
     },
     {
       "mgdbId": "120000602587",
-      "pID": "969809808",
+      "pID": "969923676",
       "title": "斯诺克英锦赛16进8轮次：马克·威廉姆斯vs凯伦·威尔逊",
       "keyword": "12月02日21:00",
       "sportItemId": "8",
@@ -1114,7 +1126,19 @@
       "nodes": [
         {
           "pID": "969923676",
-          "name": "小罗"
+          "name": "解说：小罗"
+        },
+        {
+          "pID": "969835900",
+          "name": "AI智慧观赛"
+        },
+        {
+          "pID": "969809808",
+          "name": "现场原声"
+        },
+        {
+          "pID": "969809701",
+          "name": "同播2号桌"
         }
       ]
     }
