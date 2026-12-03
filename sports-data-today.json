@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-03 22:02:41",
+  "updateTime": "2026-12-03 22:32:50",
   "data": [
     {
       "mgdbId": "120000602585",
@@ -880,7 +880,7 @@
       "title": "第五日热身区",
       "keyword": "12月03日09:00",
       "sportItemId": "7",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQA02SMCG.png",
@@ -893,8 +893,12 @@
       },
       "nodes": [
         {
-          "pID": "969876646",
-          "name": "热身区"
+          "pID": "970027144",
+          "name": "全场回放（一）"
+        },
+        {
+          "pID": "970029828",
+          "name": "全场回放（二）"
         }
       ]
     },
@@ -1213,7 +1217,7 @@
     {
       "mgdbId": "120000602258",
       "pID": "969802416",
-      "title": "王楚钦横扫！国乒8-2新加坡收八连胜",
+      "title": "王楚钦横扫！国乒8-2新加坡迎八连胜",
       "keyword": "12月03日17:30",
       "sportItemId": "7",
       "matchStatus": "1",
@@ -1221,7 +1225,7 @@
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQF7951RB.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
-      "pkInfoTitle": "王楚钦横扫！国乒8-2新加坡收八连胜",
+      "pkInfoTitle": "王楚钦横扫！国乒8-2新加坡迎八连胜",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
       "presenters": "侯英超 周雨 小马哥 高文清 马特 肖扬 张靖松",
       "matchInfo": {
@@ -1440,7 +1444,7 @@
       "title": "解锁播时任务 赢万份会员+限量周边",
       "keyword": "12月03日18:15",
       "sportItemId": "5",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "UFC格斗马拉松",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
@@ -1483,6 +1487,10 @@
         {
           "pID": "970027499",
           "name": "2026长虹·国际雪联单板及自由式滑雪大跳台世界杯全场回放（北京站）（官方解说）"
+        },
+        {
+          "pID": "970032666",
+          "name": "2026长虹·国际雪联单板及自由式滑雪大跳台世界杯全场回放（北京站）（官方解说）（二）#滑雪大跳台首钢站来了"
         }
       ]
     },
@@ -1512,11 +1520,11 @@
     },
     {
       "mgdbId": "120000599221",
-      "pID": "969095414",
+      "pID": "968670562",
       "title": "中国篮球放映室：南京vs山东",
       "keyword": "12月03日19:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQR2IOF9C2.png",
@@ -1530,11 +1538,7 @@
       "nodes": [
         {
           "pID": "968670562",
-          "name": "26/27赛季CBA常规赛第3轮全场回放：南京vs山东（邵化谦、丁伟）（50帧原画）"
-        },
-        {
-          "pID": "969095414",
-          "name": "邵化谦 丁伟"
+          "name": "全场回放（邵化谦、丁伟）"
         }
       ]
     },
@@ -1588,7 +1592,7 @@
     },
     {
       "mgdbId": "120000601835",
-      "pID": "969587214",
+      "pID": "970032652",
       "title": "亚洲大学生篮球联赛东区小组赛",
       "keyword": "12月03日19:30",
       "sportItemId": "2",
@@ -1605,16 +1609,8 @@
       },
       "nodes": [
         {
-          "pID": "969587214",
-          "name": "解说"
-        },
-        {
-          "pID": "969587229",
-          "name": "英文解说"
-        },
-        {
-          "pID": "969587251",
-          "name": "赛场原声"
+          "pID": "970032652",
+          "name": "全场集锦"
         }
       ]
     },
@@ -1696,7 +1692,7 @@
       "title": "亚冠二级小组赛",
       "keyword": "12月03日20:15",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Morodok Techo National Stadium",
       "competitionName": "亚冠二级",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590481/202608190831_812000_H169_1080.webp",
@@ -1709,12 +1705,8 @@
       },
       "nodes": [
         {
-          "pID": "969777842",
-          "name": "乔迁"
-        },
-        {
-          "pID": "969777863",
-          "name": "赛场原声"
+          "pID": "970032798",
+          "name": "全场回放（乔迁）"
         }
       ]
     },
@@ -1724,7 +1716,7 @@
       "title": "亚冠二级小组赛",
       "keyword": "12月03日20:15",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "旺角大球场",
       "competitionName": "亚冠二级",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590482/202608191250_690667_H169_1080.webp",
@@ -1737,12 +1729,8 @@
       },
       "nodes": [
         {
-          "pID": "969777881",
-          "name": "吴子越"
-        },
-        {
-          "pID": "969777888",
-          "name": "赛场原声"
+          "pID": "970033070",
+          "name": "全场回放（吴子越）"
         }
       ]
     },
