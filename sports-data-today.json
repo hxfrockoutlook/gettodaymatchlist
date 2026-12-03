@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-03 16:32:10",
+  "updateTime": "2026-12-03 17:02:15",
   "data": [
     {
       "mgdbId": "120000602585",
@@ -606,7 +606,7 @@
         },
         {
           "pID": "970015973",
-          "name": "全场回放（英文原声）"
+          "name": "全场回放��英文原声）"
         },
         {
           "pID": "970008732",
@@ -961,10 +961,6 @@
       },
       "nodes": [
         {
-          "pID": "970023943",
-          "name": "2026成都国际乒联混合团体世界杯Day5全场回放：法国8-7瑞典（赛场原声）"
-        },
-        {
           "pID": "970019624",
           "name": "【全场回放】中国8-0克罗地亚（周冠达、程靖淇）"
         },
@@ -975,6 +971,10 @@
         {
           "pID": "970018281",
           "name": "【全场回放】法国8-7瑞典（王睿涓）"
+        },
+        {
+          "pID": "970023943",
+          "name": "【全场回放】法国8-7瑞典"
         },
         {
           "pID": "970017135",
@@ -995,6 +995,14 @@
         {
           "pID": "970021435",
           "name": "【全场回放】印度3-8英国"
+        },
+        {
+          "pID": "970023383",
+          "name": "【全场回放】罗马尼亚8-5波兰"
+        },
+        {
+          "pID": "970025382",
+          "name": "【全场回放】澳大利亚5-8斯洛伐克"
         },
         {
           "pID": "970019277",
@@ -1100,11 +1108,11 @@
     },
     {
       "mgdbId": "120000599220",
-      "pID": "969095393",
+      "pID": "968642918",
       "title": "中国篮球放映室：山西vs上海",
       "keyword": "12月03日14:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQR2438NTM.png",
@@ -1118,11 +1126,7 @@
       "nodes": [
         {
           "pID": "968642918",
-          "name": "26/27赛季CBA常规赛第3轮全场回放：山西vs上海（李天宇、徐咏、王润陶、王羽希）（50帧原画）"
-        },
-        {
-          "pID": "969095393",
-          "name": "李天宇 徐咏 王润陶"
+          "name": "全场回放（李天宇、徐咏、王润陶、王羽希）"
         }
       ]
     },
@@ -1160,7 +1164,7 @@
       "title": "精彩回顾：郑钦文 vs 布蕾尔",
       "keyword": "12月03日15:00",
       "sportItemId": "9",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPSQ48KMPO.png",
@@ -1173,8 +1177,8 @@
       },
       "nodes": [
         {
-          "pID": "969815613",
-          "name": "赛场原声"
+          "pID": "967015264",
+          "name": "【回放】郑钦文2-0布蕾尔（赛场原声）"
         }
       ]
     },
@@ -1232,7 +1236,7 @@
     },
     {
       "mgdbId": "120000602258",
-      "pID": "969882482",
+      "pID": "969876646",
       "title": "中国迎战新加坡 中国香港vs法国",
       "keyword": "12月03日17:30",
       "sportItemId": "7",
@@ -1251,6 +1255,10 @@
         {
           "pID": "969876646",
           "name": "热身区"
+        },
+        {
+          "pID": "970018962",
+          "name": "国乒集锦"
         },
         {
           "pID": "969882482",
@@ -1436,7 +1444,7 @@
       "title": "羽毛球经典回顾-刘圣书/谭宁赛季精选",
       "keyword": "12月03日18:00",
       "sportItemId": "6",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPRK0ADH5L.jpg",
@@ -1860,6 +1868,30 @@
         {
           "pID": "969912914",
           "name": "王冠证 周鹏 郭维盛"
+        }
+      ]
+    },
+    {
+      "mgdbId": "WY900018654",
+      "pID": "WY900018654",
+      "title": "步履坚定！正播足球之夜-国内足球专题",
+      "keyword": "12月03日16:50",
+      "sportItemId": "",
+      "matchStatus": "1",
+      "matchField": "",
+      "competitionName": "足球盛宴",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/05/07/77C1PNVU5L46.jpg",
+      "competitionLogo": "",
+      "pkInfoTitle": "步履坚定！正播足球之夜-国内足球专题",
+      "modifyTitle": "步履坚定！正播足球之夜-国内足球专题",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月03日16:50"
+      },
+      "nodes": [
+        {
+          "pID": "969981311",
+          "name": "CCTV5"
         }
       ]
     }
