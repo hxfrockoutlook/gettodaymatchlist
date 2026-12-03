@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-03 16:02:28",
+  "updateTime": "2026-12-03 16:32:10",
   "data": [
     {
       "mgdbId": "120000602585",
@@ -961,6 +961,10 @@
       },
       "nodes": [
         {
+          "pID": "970023943",
+          "name": "2026成都国际乒联混合团体世界杯Day5全场回放：法国8-7瑞典（赛场原声）"
+        },
+        {
           "pID": "970019624",
           "name": "【全场回放】中国8-0克罗地亚（周冠达、程靖淇）"
         },
@@ -995,30 +999,6 @@
         {
           "pID": "970019277",
           "name": "【全场回放】巴西1-8新加坡"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602988",
-      "pID": "969921750",
-      "title": "经典回顾安洗莹夺冠！程星/张驰摘银",
-      "keyword": "12月03日10:00",
-      "sportItemId": "6",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPRK0ADH5L.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "经典回顾安洗莹夺冠！程星/张驰摘银",
-      "modifyTitle": "经典回顾-2026印尼羽毛球公开赛决赛：安洗莹夺冠！程星/张驰摘银",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月03日10:00"
-      },
-      "nodes": [
-        {
-          "pID": "969921750",
-          "name": "伪直播"
         }
       ]
     },
@@ -1256,7 +1236,7 @@
       "title": "中国迎战新加坡 中国香港vs法国",
       "keyword": "12月03日17:30",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPTKP307UP.jpg",
@@ -1268,6 +1248,10 @@
         "time": "12月03日17:30"
       },
       "nodes": [
+        {
+          "pID": "969876646",
+          "name": "热身区"
+        },
         {
           "pID": "969882482",
           "name": "侯英超 周雨 小马哥"
@@ -1303,10 +1287,6 @@
         {
           "pID": "969802727",
           "name": "4号桌"
-        },
-        {
-          "pID": "969876646",
-          "name": "热身区"
         },
         {
           "pID": "969802003",
@@ -1447,6 +1427,30 @@
         {
           "pID": "969777607",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000602988",
+      "pID": "969921808",
+      "title": "羽毛球经典回顾-刘圣书/谭宁赛季精选",
+      "keyword": "12月03日18:00",
+      "sportItemId": "6",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "BWF",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPRK0ADH5L.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
+      "pkInfoTitle": "羽毛球经典回顾-刘圣书/谭宁赛季精选",
+      "modifyTitle": "羽毛球经典回顾-刘圣书/谭宁赛季精选",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月03日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "969921808",
+          "name": "伪直播"
         }
       ]
     },
@@ -1835,6 +1839,27 @@
         {
           "pID": "969810164",
           "name": "同播1号桌"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002661",
+      "pID": "969912914",
+      "title": "《球你别说了》箭破长空！火箭强势崛起做对了什么",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQP1JAUTN4.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/10/30/77QTDOK0QB8R.png",
+      "pkInfoTitle": "《球你别说了》箭破长空！火箭强势崛起做对了什么",
+      "modifyTitle": "《球你别说了》箭破长空！火箭强势崛起做对了什么",
+      "presenters": "王冠证 周鹏 郭维盛",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "969912914",
+          "name": "王冠证 周鹏 郭维盛"
         }
       ]
     }
