@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-03 13:02:36",
+  "updateTime": "2026-12-03 13:32:10",
   "data": [
     {
       "mgdbId": "120000602585",
@@ -884,7 +884,7 @@
     },
     {
       "mgdbId": "120000588506",
-      "pID": "970017428",
+      "pID": "970018536",
       "title": "NBA常规赛",
       "keyword": "12月03日10:00",
       "sportItemId": "2",
@@ -900,6 +900,18 @@
         "time": "12月03日10:00"
       },
       "nodes": [
+        {
+          "pID": "970018536",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970018007",
+          "name": "全场回放（刘芳宇）"
+        },
+        {
+          "pID": "970018315",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970012391",
           "name": "第一节"
@@ -917,19 +929,19 @@
           "name": "第四节"
         },
         {
-          "pID": "970018007",
-          "name": "全场回放（刘芳宇）"
+          "pID": "970018970",
+          "name": "全场回放"
         },
         {
-          "pID": "970018315",
+          "pID": "970019186",
           "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000602257",
-      "pID": "969883393",
-      "title": "王曼昱率队冲7连胜 中国香港3-8韩国",
+      "pID": "969802224",
+      "title": "王曼昱率队斩获7连胜 中国香港3-8韩国",
       "keyword": "12月03日10:00",
       "sportItemId": "7",
       "matchStatus": "1",
@@ -937,36 +949,32 @@
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQREQ6JO2A.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI04JP508I.png",
-      "pkInfoTitle": "王曼昱率队冲7连胜 中国香港3-8韩国",
+      "pkInfoTitle": "王曼昱率队斩获7连胜 中国香港3-8韩国",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
-      "presenters": "程靖淇 周冠达 张靖松 马特 王睿涓",
+      "presenters": "张靖松 马特 王睿涓 侯英超 周雨 小马哥",
       "matchInfo": {
         "time": "12月03日10:00"
       },
       "nodes": [
         {
-          "pID": "969883393",
-          "name": "程靖淇 周冠达"
-        },
-        {
-          "pID": "970017539",
-          "name": "动漫回放"
-        },
-        {
-          "pID": "969876646",
-          "name": "热身区"
+          "pID": "970018962",
+          "name": "国乒集锦"
         },
         {
           "pID": "969802224",
           "name": "4号桌"
         },
         {
+          "pID": "969876646",
+          "name": "热身区"
+        },
+        {
           "pID": "969802206",
           "name": "2号桌"
         },
         {
-          "pID": "969802155",
-          "name": "1号桌"
+          "pID": "969883393",
+          "name": "侯英超 周雨"
         },
         {
           "pID": "969802003",
@@ -987,6 +995,10 @@
         {
           "pID": "969802219",
           "name": "3号桌"
+        },
+        {
+          "pID": "969802155",
+          "name": "1号桌"
         }
       ]
     },
@@ -1479,7 +1491,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "NBA经典赛事",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQO5I5S4A2.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
       "pkInfoTitle": "NBA精彩重播：掘金vs76人",
       "modifyTitle": "NBA经典赛事",
@@ -1803,6 +1815,10 @@
         {
           "pID": "969810231",
           "name": "同播2号桌"
+        },
+        {
+          "pID": "969810190",
+          "name": "AI智慧���赛"
         }
       ]
     },
