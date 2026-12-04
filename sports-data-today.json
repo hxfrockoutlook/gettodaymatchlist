@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-05 02:32:22",
+  "updateTime": "2026-12-05 03:02:52",
   "data": [
     {
       "mgdbId": "120000602594",
@@ -8,7 +8,7 @@
       "title": "斯诺克英锦赛1/4决赛：肖恩·墨菲 vs 吴宜泽",
       "keyword": "12月05日03:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNMQM8D44.jpg",
@@ -44,7 +44,7 @@
       "title": "斯诺克英锦赛1/4决赛：张安达 vs 马克·艾伦",
       "keyword": "12月05日03:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNN42A21A.jpg",
@@ -1645,6 +1645,10 @@
         {
           "pID": "970050496",
           "name": "智能解说"
+        },
+        {
+          "pID": "970009801",
+          "name": "4K��场原声"
         }
       ]
     },
@@ -1711,7 +1715,7 @@
     {
       "mgdbId": "120000588123",
       "pID": "970010410",
-      "title": "德���联赛",
+      "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
       "matchStatus": "0",
