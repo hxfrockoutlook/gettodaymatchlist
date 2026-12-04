@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-04 11:31:55",
+  "updateTime": "2026-12-04 12:01:53",
   "data": [
     {
       "mgdbId": "120000602590",
@@ -144,7 +144,7 @@
       "title": "解锁播时任务 赢万份会员+限量周边",
       "keyword": "12月04日08:00",
       "sportItemId": "5",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "UFC格斗马拉松",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
@@ -188,7 +188,7 @@
     },
     {
       "mgdbId": "120000588509",
-      "pID": "970045957",
+      "pID": "970047809",
       "title": "NBA常规赛",
       "keyword": "12月04日08:30",
       "sportItemId": "2",
@@ -204,6 +204,22 @@
         "time": "12月04日08:30"
       },
       "nodes": [
+        {
+          "pID": "970047809",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970047717",
+          "name": "全场回放（李天宇、于德豪、陈正昊、王羽希）"
+        },
+        {
+          "pID": "970047644",
+          "name": "全场回放（英文原声）"
+        },
+        {
+          "pID": "970047656",
+          "name": "全场回放（AI字幕）"
+        },
         {
           "pID": "970042902",
           "name": "第一节"
@@ -248,14 +264,14 @@
     },
     {
       "mgdbId": "120000588510",
-      "pID": "969945716",
+      "pID": "970047287",
       "title": "NBA常规赛",
       "keyword": "12月04日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "联合中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQOH0G6JNE.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRO697LE0G.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "骑士VS公牛",
       "modifyTitle": "NBA常规赛",
@@ -265,16 +281,20 @@
       },
       "nodes": [
         {
-          "pID": "969945716",
-          "name": "孙博 闫宇峰 季孟年"
+          "pID": "970043666",
+          "name": "第一节"
         },
         {
-          "pID": "969945744",
-          "name": "英文原声"
+          "pID": "970044494",
+          "name": "第二节"
         },
         {
-          "pID": "969951241",
-          "name": "智能字幕"
+          "pID": "970046178",
+          "name": "第三节"
+        },
+        {
+          "pID": "970047727",
+          "name": "第四节"
         }
       ]
     },
@@ -315,7 +335,7 @@
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNVM9BR0F.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRO7FQN936.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
       "pkInfoTitle": "第六日热身区",
       "modifyTitle": "成都国际乒联混合团体世界杯第六日热身区",
@@ -326,7 +346,7 @@
       "nodes": [
         {
           "pID": "969876659",
-          "name": "孙颖莎上训啦"
+          "name": "热身区"
         }
       ]
     },
@@ -391,7 +411,7 @@
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRO055E1O4.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRO7LK3RJK.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
       "pkInfoTitle": "孙颖莎vs博嘉德 周启豪迎单打首秀",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
@@ -409,12 +429,12 @@
           "name": "王睿涓"
         },
         {
-          "pID": "969876659",
-          "name": "孙颖莎上训啦"
-        },
-        {
           "pID": "969882605",
           "name": "赵曦"
+        },
+        {
+          "pID": "969876659",
+          "name": "热身区"
         },
         {
           "pID": "969802827",
@@ -548,7 +568,7 @@
       "title": "精彩回顾：布云朝克特 vs 奇纳",
       "keyword": "12月04日12:00",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQPTT3P4AP.png",
@@ -755,6 +775,30 @@
         {
           "pID": "969801996",
           "name": "混采区"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000602999",
+      "pID": "969926525",
+      "title": "NBA精彩重播：奇才vs热火",
+      "keyword": "12月04日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRO99192LJ.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：奇才vs热火",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "李天宇 于德豪 王羽希",
+      "matchInfo": {
+        "time": "12月04日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "969926525",
+          "name": "李天宇 于德豪 王羽希"
         }
       ]
     },
