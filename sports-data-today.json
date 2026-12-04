@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-04 07:31:49",
+  "updateTime": "2026-12-04 08:02:05",
   "data": [
     {
       "mgdbId": "120000602590",
@@ -45,16 +45,8 @@
       },
       "nodes": [
         {
-          "pID": "969977497",
-          "name": "解说：卢正浩"
-        },
-        {
-          "pID": "969810330",
-          "name": "现场原声"
-        },
-        {
-          "pID": "969810269",
-          "name": "同播2号桌"
+          "pID": "970041759",
+          "name": "26/27赛季斯诺克英锦赛第2轮回放：马克·艾伦6-4约翰·希金斯（卢正浩）"
         }
       ]
     },
@@ -91,6 +83,10 @@
         {
           "pID": "970041483",
           "name": "全场回放（智能解说）"
+        },
+        {
+          "pID": "970041994",
+          "name": "全场回放"
         }
       ]
     },
@@ -160,7 +156,7 @@
       "title": "解锁播时任务 赢万份会员+限量周边",
       "keyword": "12月04日08:00",
       "sportItemId": "5",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "UFC格斗马拉松",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
@@ -187,7 +183,7 @@
       "pID": "969920830",
       "title": "咪咕体育日报 第261期",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "咪咕体育日报",
       "padImg": "",
@@ -208,7 +204,7 @@
       "title": "NBA常规赛",
       "keyword": "12月04日08:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "卡西亚中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQOGIHJI1Q.jpg",
@@ -1293,8 +1289,8 @@
     },
     {
       "mgdbId": "120000602592",
-      "pID": "969810368",
-      "title": "1/4决赛：常冰玉VS威廉姆斯",
+      "pID": "969951262",
+      "title": "1/4决赛：常冰玉 vs 威廉姆斯",
       "keyword": "12月04日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1302,8 +1298,8 @@
       "competitionName": "斯诺克",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "1/4决赛：常冰玉VS威廉姆斯",
-      "modifyTitle": "斯诺克英锦赛",
+      "pkInfoTitle": "1/4决赛：常冰玉 vs 威廉姆斯",
+      "modifyTitle": "斯诺克英锦赛1/4决赛：常冰玉 vs 威廉姆斯",
       "presenters": "秦正 庞卫国",
       "matchInfo": {
         "time": "12月04日21:00"
@@ -1311,14 +1307,26 @@
       "nodes": [
         {
           "pID": "969951262",
-          "name": "秦正 庞卫国"
+          "name": "演播室：秦正 庞卫国"
+        },
+        {
+          "pID": "970033819",
+          "name": "AI智慧观赛"
+        },
+        {
+          "pID": "969810368",
+          "name": "现场原声"
+        },
+        {
+          "pID": "969810427",
+          "name": "同播1号桌"
         }
       ]
     },
     {
       "mgdbId": "120000602593",
       "pID": "969810427",
-      "title": "1/4决赛：奥沙利文VS特鲁姆普",
+      "title": "1/4决赛：奥沙利文 vs 特鲁姆普",
       "keyword": "12月04日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1326,13 +1334,26 @@
       "competitionName": "斯诺克",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "1/4决赛：奥沙利文VS特鲁姆普",
-      "modifyTitle": "斯诺克英锦赛",
+      "pkInfoTitle": "1/4决赛：奥沙利文 vs 特鲁姆普",
+      "modifyTitle": "斯诺克英锦赛1/4决赛：奥沙利文 vs 特鲁姆普",
       "presenters": "",
       "matchInfo": {
         "time": "12月04日21:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970034115",
+          "name": "AI智慧观赛"
+        },
+        {
+          "pID": "969810427",
+          "name": "现场原声"
+        },
+        {
+          "pID": "969810368",
+          "name": "同播2号桌"
+        }
+      ]
     },
     {
       "mgdbId": "120000596331",
