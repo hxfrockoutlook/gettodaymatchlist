@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-04 23:03:25",
+  "updateTime": "2026-12-04 23:32:00",
   "data": [
     {
       "mgdbId": "120000602590",
@@ -1033,6 +1033,10 @@
         {
           "pID": "970064827",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970065972",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -1185,6 +1189,10 @@
         {
           "pID": "970064000",
           "name": "第四节"
+        },
+        {
+          "pID": "970066266",
+          "name": "全场回放"
         }
       ]
     },
@@ -1510,7 +1518,7 @@
     },
     {
       "mgdbId": "120000600679",
-      "pID": "969323523",
+      "pID": "970065823",
       "title": "WCBA",
       "keyword": "12月04日20:00",
       "sportItemId": "2",
@@ -1718,10 +1726,10 @@
     },
     {
       "mgdbId": "300000002667",
-      "pID": "969912949",
+      "pID": "970066095",
       "title": "《球你别说了》前瞻NBA杯四分之一决赛",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNRIVF912.jpg",
@@ -1732,8 +1740,8 @@
       "matchInfo": {},
       "nodes": [
         {
-          "pID": "969912949",
-          "name": "蔡凯臣 季孟年 贾磊"
+          "pID": "970066095",
+          "name": "全场回放"
         }
       ]
     }
