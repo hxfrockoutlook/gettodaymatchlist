@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-04 12:01:53",
+  "updateTime": "2026-12-04 12:32:02",
   "data": [
     {
       "mgdbId": "120000602590",
@@ -264,7 +264,7 @@
     },
     {
       "mgdbId": "120000588510",
-      "pID": "970047287",
+      "pID": "970047905",
       "title": "NBA常规赛",
       "keyword": "12月04日09:00",
       "sportItemId": "2",
@@ -280,6 +280,18 @@
         "time": "12月04日09:00"
       },
       "nodes": [
+        {
+          "pID": "970047905",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970048248",
+          "name": "全场回放（孙博、闫宇峰、季孟年、裴优）"
+        },
+        {
+          "pID": "970048496",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970043666",
           "name": "第一节"
@@ -301,15 +313,15 @@
     {
       "mgdbId": "120000602543",
       "pID": "969951327",
-      "title": "UFC巴西柔术大赛第14期：塔克特VS沃伊奇克",
+      "title": "塔克特五连卫冕创纪录 勒文夺回金腰带",
       "keyword": "12月04日09:00",
       "sportItemId": "5",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "UFC BJJ",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQP90UVECS.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/3/31/1000000013991064d8b5.png",
-      "pkInfoTitle": "UFC巴西柔术大赛第14期：塔克特VS沃伊奇克",
+      "pkInfoTitle": "塔克特五连卫冕创纪录 勒文夺回金腰带",
       "modifyTitle": "UFC巴西柔术大赛第14期：塔克特VS沃伊奇克",
       "presenters": "何鹏",
       "matchInfo": {
@@ -317,12 +329,36 @@
       },
       "nodes": [
         {
-          "pID": "969951327",
-          "name": "何鹏"
+          "pID": "970048567",
+          "name": "塔克特VS沃伊奇克"
         },
         {
-          "pID": "969951313",
-          "name": "英文原声"
+          "pID": "970047823",
+          "name": "圣玛丽VS勒文"
+        },
+        {
+          "pID": "970047033",
+          "name": "斯蒂尔VS卡米洛"
+        },
+        {
+          "pID": "970045704",
+          "name": "巴博萨VS克鲁兹"
+        },
+        {
+          "pID": "970044911",
+          "name": "马西尔VS克里科里安"
+        },
+        {
+          "pID": "970044579",
+          "name": "哈特曼VS马纳索尤"
+        },
+        {
+          "pID": "970043771",
+          "name": "门德斯VS勒克莱尔"
+        },
+        {
+          "pID": "970043426",
+          "name": "贡迪姆VS布鲁斯"
         }
       ]
     },
@@ -404,29 +440,25 @@
     },
     {
       "mgdbId": "120000602259",
-      "pID": "969882594",
+      "pID": "969882580",
       "title": "孙颖莎vs博嘉德 周启豪迎单打首秀",
       "keyword": "12月04日10:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRO7LK3RJK.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRODQL3P8C.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
       "pkInfoTitle": "孙颖莎vs博嘉德 周启豪迎单打首秀",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
-      "presenters": "周雨 杨硕 小马哥 王睿涓 赵曦",
+      "presenters": "程靖淇 周冠达 赵曦 王睿涓",
       "matchInfo": {
         "time": "12月04日10:00"
       },
       "nodes": [
         {
           "pID": "969882580",
-          "name": "周雨 杨硕 小马哥"
-        },
-        {
-          "pID": "969882594",
-          "name": "王睿涓"
+          "name": "程靖淇 周冠达"
         },
         {
           "pID": "969882605",
@@ -441,16 +473,20 @@
           "name": "2号桌"
         },
         {
-          "pID": "969802788",
-          "name": "1号桌"
-        },
-        {
           "pID": "969802846",
           "name": "3号桌"
         },
         {
+          "pID": "969802788",
+          "name": "1号桌"
+        },
+        {
           "pID": "969801996",
           "name": "混采区"
+        },
+        {
+          "pID": "969882594",
+          "name": "王睿涓"
         }
       ]
     },
