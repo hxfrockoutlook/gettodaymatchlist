@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-04 10:02:06",
+  "updateTime": "2026-12-04 10:31:53",
   "data": [
     {
       "mgdbId": "120000602590",
@@ -389,15 +389,15 @@
     {
       "mgdbId": "120000602259",
       "pID": "969882594",
-      "title": "国乒PK瑞典 中国香港对阵英国",
+      "title": "国乒PK瑞典 黄镇廷/吴咏琳出战",
       "keyword": "12月04日10:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNMNMEGQ2.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNRCCIKFS.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
-      "pkInfoTitle": "国乒PK瑞典 中国香港对阵英国",
+      "pkInfoTitle": "国乒PK瑞典 黄镇廷/吴咏琳出战",
       "modifyTitle": "成都国际乒联混合团体世界杯小组循环赛",
       "presenters": "王睿涓 周雨 杨硕 小马哥 赵曦",
       "matchInfo": {
@@ -496,7 +496,7 @@
       "title": "NBA常规赛",
       "keyword": "12月04日11:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "摩达中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQOHDF8CJF.jpg",
@@ -840,7 +840,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQOQMG44LF.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNSGA9B2S.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
       "pkInfoTitle": "大连文体旅 VS 四川远达美乐",
       "modifyTitle": "WCBA",
@@ -1309,18 +1309,54 @@
     },
     {
       "mgdbId": "120000602592",
-      "pID": "969951262",
-      "title": "常冰玉 vs 马克·威廉姆斯",
+      "pID": "970043569",
+      "title": "斯诺克英锦赛1/4决赛：罗尼·奥沙利文 vs 贾德·特鲁姆普",
       "keyword": "12月04日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "斯诺克",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNKQ2HVH0.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNSB79J7K.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
+      "pkInfoTitle": "罗尼·奥沙利文 vs 贾德·特鲁姆普",
+      "modifyTitle": "斯诺克英锦赛1/4决赛：罗尼·奥沙利文 vs 贾德·特鲁姆普",
+      "presenters": "小罗",
+      "matchInfo": {
+        "time": "12月04日21:00"
+      },
+      "nodes": [
+        {
+          "pID": "970043569",
+          "name": "解说：小罗"
+        },
+        {
+          "pID": "970034115",
+          "name": "AI智慧观赛"
+        },
+        {
+          "pID": "969810427",
+          "name": "现场原声"
+        },
+        {
+          "pID": "969810368",
+          "name": "同播2号桌"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000602593",
+      "pID": "969951262",
+      "title": "斯诺克英锦赛1/4决赛：常冰玉 vs 马克·威廉姆斯",
+      "keyword": "12月04日21:00",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "斯诺克",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNSDN7FRT.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "常冰玉 vs 马克·威廉姆斯",
       "modifyTitle": "斯诺克英锦赛1/4决赛：常冰玉 vs 马克·威廉姆斯",
-      "presenters": "秦正 庞卫国 麦特威 柏林 小罗",
+      "presenters": "秦正 庞卫国 麦特威 柏林",
       "matchInfo": {
         "time": "12月04日21:00"
       },
@@ -1328,6 +1364,14 @@
         {
           "pID": "969951262",
           "name": "演播室：秦正 庞卫国"
+        },
+        {
+          "pID": "970043587",
+          "name": "粤语解说：麦特威"
+        },
+        {
+          "pID": "970043621",
+          "name": "解说：柏林"
         },
         {
           "pID": "970033819",
@@ -1340,66 +1384,6 @@
         {
           "pID": "969810427",
           "name": "同播1号桌"
-        },
-        {
-          "pID": "970043587",
-          "name": "麦特威"
-        },
-        {
-          "pID": "970043621",
-          "name": "柏林"
-        },
-        {
-          "pID": "970043569",
-          "name": "小罗"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602593",
-      "pID": "969810427",
-      "title": "罗尼·奥沙利文 vs 贾德·特鲁姆普",
-      "keyword": "12月04日21:00",
-      "sportItemId": "8",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "斯诺克",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "罗尼·奥沙利文 vs 贾德·特鲁姆普",
-      "modifyTitle": "斯诺克英锦赛1/4决赛：罗尼·奥沙利文 vs 贾德·特鲁姆普",
-      "presenters": "秦正 庞卫国 小罗 柏林 麦特威",
-      "matchInfo": {
-        "time": "12月04日21:00"
-      },
-      "nodes": [
-        {
-          "pID": "970034115",
-          "name": "AI智慧观赛"
-        },
-        {
-          "pID": "969810427",
-          "name": "现场原声"
-        },
-        {
-          "pID": "969810368",
-          "name": "同播2号桌"
-        },
-        {
-          "pID": "969951262",
-          "name": "秦正 庞卫国"
-        },
-        {
-          "pID": "970043569",
-          "name": "小罗"
-        },
-        {
-          "pID": "970043621",
-          "name": "柏林"
-        },
-        {
-          "pID": "970043587",
-          "name": "麦特威"
         }
       ]
     },
