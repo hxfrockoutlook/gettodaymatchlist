@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-04 16:03:27",
+  "updateTime": "2026-12-04 16:33:21",
   "data": [
     {
       "mgdbId": "120000602590",
@@ -568,7 +568,7 @@
       "title": "国际雪联单板及自由式滑雪大跳台世界杯北京站",
       "keyword": "12月04日11:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "滑雪系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQPAI4BJSP.png",
@@ -760,11 +760,11 @@
     },
     {
       "mgdbId": "120000602260",
-      "pID": "969882652",
+      "pID": "969876659",
       "title": "日本冲胜 勒布伦兄弟率队战韩国",
       "keyword": "12月04日17:30",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQPC0VLPU0.jpg",
@@ -776,6 +776,14 @@
         "time": "12月04日17:30"
       },
       "nodes": [
+        {
+          "pID": "970050923",
+          "name": "国乒集锦"
+        },
+        {
+          "pID": "969876659",
+          "name": "热身区"
+        },
         {
           "pID": "969882652",
           "name": "马特"
@@ -795,10 +803,6 @@
         {
           "pID": "969803125",
           "name": "2号桌"
-        },
-        {
-          "pID": "969876659",
-          "name": "热身区"
         },
         {
           "pID": "969801996",
