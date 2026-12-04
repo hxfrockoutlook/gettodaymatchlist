@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-04 15:33:31",
+  "updateTime": "2026-12-04 16:03:27",
   "data": [
     {
       "mgdbId": "120000602590",
@@ -487,34 +487,6 @@
       ]
     },
     {
-      "mgdbId": "120000602989",
-      "pID": "969921900",
-      "title": "重映汤杯国羽夺冠！石宇奇险胜小波波夫",
-      "keyword": "12月04日10:00",
-      "sportItemId": "6",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQP2JE88KV.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "重映汤杯国羽夺冠！石宇奇险胜小波波夫",
-      "modifyTitle": "经典回顾-2026汤姆斯杯决赛：国羽夺冠！石宇奇险胜小波波夫",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月04日10:00"
-      },
-      "nodes": [
-        {
-          "pID": "969921900",
-          "name": "伪直播"
-        },
-        {
-          "pID": "969921953",
-          "name": "伪直播"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000603557",
       "pID": "970026069",
       "title": "男女混合4X50米自由泳接力预赛等",
@@ -620,7 +592,7 @@
       "title": "解锁播时任务 赢万份会员+限量周边",
       "keyword": "12月04日12:00",
       "sportItemId": "5",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "UFC格斗马拉松",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
@@ -696,7 +668,7 @@
       "title": "小组赛三排败者组第一轮",
       "keyword": "12月04日16:00",
       "sportItemId": "10",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "永劫无间世界冠军赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQR3KHROKK.jpg",
@@ -720,7 +692,7 @@
       "title": "新疆vs四川",
       "keyword": "12月04日16:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBDL",
       "padImg": "",
@@ -835,6 +807,34 @@
       ]
     },
     {
+      "mgdbId": "120000602989",
+      "pID": "969921953",
+      "title": "经典回顾-全英站四强赛王祉怡亮相",
+      "keyword": "12月04日18:00",
+      "sportItemId": "6",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "BWF",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRLU6EGR3L.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
+      "pkInfoTitle": "经典回顾-全英站四强赛王祉怡亮相",
+      "modifyTitle": "经典回顾-全英公开赛：王祉怡赛季精选",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月04日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "969921953",
+          "name": "伪直播"
+        },
+        {
+          "pID": "969921900",
+          "name": "伪直播"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000602999",
       "pID": "969926525",
       "title": "NBA精彩重播：奇才vs热火",
@@ -875,7 +875,12 @@
       "matchInfo": {
         "time": "12月04日18:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970022590",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "300000002662",
@@ -1576,6 +1581,27 @@
         {
           "pID": "969951374",
           "name": "英文原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002667",
+      "pID": "969912949",
+      "title": "《球你别说了》前瞻NBA杯四分之一决赛",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRLUMF2A9A.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/10/30/77QTDOK0QB8R.png",
+      "pkInfoTitle": "《球你别说了》前瞻NBA杯四分之一决赛",
+      "modifyTitle": "《球你别说了》前瞻NBA杯四分之一决赛",
+      "presenters": "蔡凯臣 季孟年 贾磊",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "969912949",
+          "name": "蔡凯臣 季孟年 贾磊"
         }
       ]
     }
