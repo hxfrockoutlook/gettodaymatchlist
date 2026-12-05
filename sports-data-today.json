@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-05 08:02:36",
+  "updateTime": "2026-12-05 08:32:22",
   "data": [
     {
       "mgdbId": "120000602594",
@@ -27,6 +27,10 @@
         {
           "pID": "970075383",
           "name": "【回放】肖恩·墨菲2-6吴宜泽（赛场原声）"
+        },
+        {
+          "pID": "970077024",
+          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：肖恩·墨菲2-6吴宜泽（AI观赛）"
         }
       ]
     },
@@ -49,20 +53,8 @@
       },
       "nodes": [
         {
-          "pID": "970043612",
-          "name": "解说：陶哲铭"
-        },
-        {
-          "pID": "970034090",
-          "name": "AI智慧观赛"
-        },
-        {
-          "pID": "969810550",
-          "name": "现场原声"
-        },
-        {
-          "pID": "969810474",
-          "name": "同播1号桌"
+          "pID": "970076842",
+          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：张安达6-4马克·艾伦（陶哲铭）"
         }
       ]
     },
@@ -134,11 +126,7 @@
         },
         {
           "pID": "970076062",
-          "name": "全场回放"
-        },
-        {
-          "pID": "970014143",
-          "name": "全场回放"
+          "name": "全场回放（智能解说）"
         }
       ]
     },
@@ -239,30 +227,6 @@
       ]
     },
     {
-      "mgdbId": "120000603652",
-      "pID": "970057318",
-      "title": "国际自盟场地自行车世锦赛-2",
-      "keyword": "12月05日07:30",
-      "sportItemId": "8",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "国际自盟场地自行车世锦赛",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/10000000157210695b94.png",
-      "pkInfoTitle": "国际自盟场地自行车世锦赛-2",
-      "modifyTitle": "国际自盟场地自行车世锦赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月05日07:30"
-      },
-      "nodes": [
-        {
-          "pID": "970057318",
-          "name": "解说"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000589574",
       "pID": "969946073",
       "title": "NBANBA杯",
@@ -356,7 +320,7 @@
       "title": "第七日热身区",
       "keyword": "12月05日08:30",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSLHVSLKM1.png",
@@ -380,7 +344,7 @@
       "title": "团体总决赛第一日",
       "keyword": "12月05日08:30",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "中国乒协会员联赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRM5TGVPG4.jpg",
@@ -400,11 +364,11 @@
     },
     {
       "mgdbId": "120000602261",
-      "pID": "969883206",
+      "pID": "969876666",
       "title": "日韩争决赛席！法国对阵中国台北",
       "keyword": "12月05日09:30",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRO905RN3M.png",
@@ -416,6 +380,10 @@
         "time": "12月05日09:30"
       },
       "nodes": [
+        {
+          "pID": "969876666",
+          "name": "热身区"
+        },
         {
           "pID": "969883206",
           "name": "侯英超 杨硕 小马哥"
@@ -431,10 +399,6 @@
         {
           "pID": "969803700",
           "name": "3号桌"
-        },
-        {
-          "pID": "969876666",
-          "name": "热身区"
         },
         {
           "pID": "969801992",
@@ -510,7 +474,7 @@
       "mgdbId": "120000589576",
       "pID": "969946290",
       "title": "NBANBA杯",
-      "keyword": "12���05日10:30",
+      "keyword": "12月05日10:30",
       "sportItemId": "2",
       "matchStatus": "0",
       "matchField": "美国航线中心体育馆",
@@ -521,7 +485,7 @@
       "modifyTitle": "NBANBA杯",
       "presenters": "徐秦威 于德豪 徐咏 朱立宇 王晓晨",
       "matchInfo": {
-        "time": "12���05日10:30"
+        "time": "12月05日10:30"
       },
       "nodes": [
         {
@@ -595,6 +559,30 @@
         {
           "pID": "970057174",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603650",
+      "pID": "970052414",
+      "title": "羽联总决赛抽签仪式：国羽三项满额！",
+      "keyword": "12月05日11:00",
+      "sportItemId": "6",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "BWF",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSK7PQ62NJ.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
+      "pkInfoTitle": "羽联总决赛抽签仪式：国羽三项满额！",
+      "modifyTitle": "BWF世界巡回赛总决赛抽签仪式：国羽三项满额！男单缺位",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月05日11:00"
+      },
+      "nodes": [
+        {
+          "pID": "970052414",
+          "name": "清流播出"
         }
       ]
     },
