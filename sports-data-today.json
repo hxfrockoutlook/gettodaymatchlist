@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-06 04:32:18",
+  "updateTime": "2026-12-06 05:02:25",
   "data": [
     {
       "mgdbId": "120000584435",
@@ -67,6 +67,10 @@
         {
           "pID": "970110423",
           "name": "全场回放（夏景俊、任锴）"
+        },
+        {
+          "pID": "970110593",
+          "name": "全场回放"
         }
       ]
     },
@@ -149,16 +153,8 @@
       },
       "nodes": [
         {
-          "pID": "970010263",
-          "name": "刘焕"
-        },
-        {
-          "pID": "970010234",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970010208",
-          "name": "赛场原声"
+          "pID": "970110623",
+          "name": "全场集锦"
         }
       ]
     },
@@ -180,6 +176,10 @@
         "time": "12月06日01:30"
       },
       "nodes": [
+        {
+          "pID": "970110849",
+          "name": "全场集锦"
+        },
         {
           "pID": "970109793",
           "name": "全场回放"
@@ -255,7 +255,7 @@
       "matchStatus": "1",
       "matchField": "梅纳乌球场",
       "competitionName": "法甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584431/202612060421_267390_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584431/202612060455_161118_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png",
       "pkInfoTitle": "斯特拉斯堡 vs 洛里昂",
       "modifyTitle": "法甲联赛",
@@ -311,7 +311,7 @@
       "matchStatus": "1",
       "matchField": "波莱蒂德勒利斯体育场",
       "competitionName": "法甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584436/202612060427_640367_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584436/202612060459_206135_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png",
       "pkInfoTitle": "朗斯 vs 勒阿弗尔",
       "modifyTitle": "法甲联赛",
@@ -367,7 +367,7 @@
       "matchStatus": "1",
       "matchField": "让·布安体育场",
       "competitionName": "法甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000585110/202612060425_827078_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000585110/202612060430_420652_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png",
       "pkInfoTitle": "巴黎 vs 勒芒",
       "modifyTitle": "法甲联赛",
@@ -1928,6 +1928,10 @@
         {
           "pID": "970012284",
           "name": "智能字幕"
+        },
+        {
+          "pID": "970010723",
+          "name": "��文原声"
         }
       ]
     },
