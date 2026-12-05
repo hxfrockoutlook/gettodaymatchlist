@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-05 15:02:44",
+  "updateTime": "2026-12-05 15:33:27",
   "data": [
     {
       "mgdbId": "120000602594",
@@ -121,20 +121,16 @@
       },
       "nodes": [
         {
-          "pID": "970074950",
-          "name": "全场集锦"
+          "pID": "970014143",
+          "name": "张天翼"
         },
         {
-          "pID": "970074595",
-          "name": "全场回放（张天翼）"
+          "pID": "970014061",
+          "name": "赛场原声"
         },
         {
-          "pID": "970074760",
-          "name": "全场回放（AI解说）"
-        },
-        {
-          "pID": "970076062",
-          "name": "全场回放（智能解说）"
+          "pID": "970025353",
+          "name": "智能解说"
         }
       ]
     },
@@ -157,20 +153,20 @@
       },
       "nodes": [
         {
-          "pID": "970073112",
-          "name": "全场集锦"
+          "pID": "970009715",
+          "name": "鹿中原 王宇"
         },
         {
-          "pID": "970073203",
-          "name": "全场回放（鹿中原、王宇）"
+          "pID": "970009803",
+          "name": "赛场原声"
         },
         {
-          "pID": "970073858",
-          "name": "全场回放（AI智慧观赛）"
+          "pID": "970012356",
+          "name": "鹿中原 王宇"
         },
         {
-          "pID": "970073297",
-          "name": "全场回放（智能解说）"
+          "pID": "970052666",
+          "name": "智能解说"
         }
       ]
     },
@@ -395,7 +391,7 @@
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSIO7A0ROO.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSIUF08BFB.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
       "pkInfoTitle": "日本8-6韩国挺进决赛 法国vs中国台北",
       "modifyTitle": "成都国际乒联混合团体世界杯半决赛、5-16名排位赛",
@@ -404,6 +400,10 @@
         "time": "12月05日09:30"
       },
       "nodes": [
+        {
+          "pID": "970085501",
+          "name": "韩国6-8日本"
+        },
         {
           "pID": "970066808",
           "name": "张靖松"
@@ -655,30 +655,6 @@
       ]
     },
     {
-      "mgdbId": "120000603076",
-      "pID": "969944194",
-      "title": "国际雪联单板及自由式滑雪大跳台世界杯北京站",
-      "keyword": "12月05日13:30",
-      "sportItemId": "8",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "滑雪系列赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNB3NA1KK.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png",
-      "pkInfoTitle": "国际雪联单板及自由式滑雪大跳台世界杯北京站",
-      "modifyTitle": "国际雪联单板及自由式滑雪大跳台世界杯北京站",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月05日13:30"
-      },
-      "nodes": [
-        {
-          "pID": "969944194",
-          "name": "北京站"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000595036",
       "pID": "969778713",
       "title": "西海岸新区vs市南区",
@@ -877,7 +853,7 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRO6R9R9G9.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
       "pkInfoTitle": "冲决赛！中国迎战德国",
-      "modifyTitle": "成都国际乒联混合团体世界杯半决赛、11-16名排位赛",
+      "modifyTitle": "成都国际乒联混合��体世界杯半决赛、11-16名排位赛",
       "presenters": "侯英超 杨硕 小马哥 徐晨皓 周冠达",
       "matchInfo": {
         "time": "12月05日18:00"
@@ -982,6 +958,30 @@
       ]
     },
     {
+      "mgdbId": "120000603076",
+      "pID": "969944194",
+      "title": "国际雪联单板及自由式滑雪大跳台世界杯北京站",
+      "keyword": "12月05日18:30",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "滑雪系列赛",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNB3NA1KK.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png",
+      "pkInfoTitle": "国际雪联单板及自由式滑雪大跳台世界杯北京站",
+      "modifyTitle": "国际雪联单板及自由式滑雪大跳台世界杯北京站",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月05日18:30"
+      },
+      "nodes": [
+        {
+          "pID": "969944194",
+          "name": "北京站"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000602227",
       "pID": "969735345",
       "title": "川超",
@@ -1074,6 +1074,30 @@
         {
           "pID": "970009349",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603709",
+      "pID": "970085418",
+      "title": "张雨霏、张展硕领衔冲金",
+      "keyword": "12月05日18:55",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "游泳世锦赛",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSIU9DPMI6.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001603106fd024.png",
+      "pkInfoTitle": "张雨霏、张展硕领衔冲金",
+      "modifyTitle": "游泳世锦赛：女子100米蝶泳决赛等",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月05日18:55"
+      },
+      "nodes": [
+        {
+          "pID": "970085418",
+          "name": "CCTV5+"
         }
       ]
     },
@@ -1337,7 +1361,7 @@
       "matchStatus": "0",
       "matchField": "国家奥林匹克体育中心体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQP1S1R9LN.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSIUC0P9EQ.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "北京控股vs北京首钢",
       "modifyTitle": "CBA常规赛第9轮",
@@ -1957,6 +1981,10 @@
         {
           "pID": "970050525",
           "name": "智能解说"
+        },
+        {
+          "pID": "970011344",
+          "name": "赛场原声"
         }
       ]
     },
@@ -1985,6 +2013,10 @@
         {
           "pID": "970011171",
           "name": "英文原声"
+        },
+        {
+          "pID": "970011185",
+          "name": "赛场原声"
         }
       ]
     },
@@ -2013,6 +2045,10 @@
         {
           "pID": "970009970",
           "name": "英文原声"
+        },
+        {
+          "pID": "970010006",
+          "name": "赛场原声"
         }
       ]
     },
@@ -2041,6 +2077,10 @@
         {
           "pID": "970010336",
           "name": "英文原声"
+        },
+        {
+          "pID": "970010834",
+          "name": "赛场原声"
         }
       ]
     },
