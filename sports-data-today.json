@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-06 07:02:35",
+  "updateTime": "2026-12-06 07:32:21",
   "data": [
     {
       "mgdbId": "120000584435",
@@ -217,16 +217,16 @@
     {
       "mgdbId": "120000602597",
       "pID": "970077924",
-      "title": "斯诺克英锦赛半决赛：张安达 vs 吴宜泽",
+      "title": "斯诺克英锦赛半决赛：张安达 4-6 吴宜泽",
       "keyword": "12月06日03:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSIC62J10L.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "张安达 vs 吴宜泽",
-      "modifyTitle": "斯诺克英锦赛半决赛：张安达 vs 吴宜泽",
+      "pkInfoTitle": "张安达 4-6 吴宜泽",
+      "modifyTitle": "斯诺克英锦赛半决赛：张安达 4-6 吴宜泽",
       "presenters": "卢正浩",
       "matchInfo": {
         "time": "12月06日03:00"
@@ -359,6 +359,10 @@
         {
           "pID": "970112934",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970114292",
+          "name": "全场回放（梁祥宇）"
         }
       ]
     },
@@ -413,6 +417,10 @@
       },
       "nodes": [
         {
+          "pID": "970113341",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970113551",
           "name": "全场回放"
         },
@@ -423,6 +431,10 @@
         {
           "pID": "970113629",
           "name": "全场回放"
+        },
+        {
+          "pID": "970113999",
+          "name": "全场回放（江忠德）"
         }
       ]
     },
@@ -447,6 +459,10 @@
         {
           "pID": "970113720",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970114049",
+          "name": "全场回放（鹿中原、李欣）"
         }
       ]
     },
@@ -470,15 +486,7 @@
       "nodes": [
         {
           "pID": "970014338",
-          "name": "黄航"
-        },
-        {
-          "pID": "970014295",
-          "name": "赛场原声"
-        },
-        {
-          "pID": "970025412",
-          "name": "智能解说"
+          "name": "全场回放"
         }
       ]
     },
@@ -584,7 +592,7 @@
       "title": "国际自盟场地自行车世锦赛-3",
       "keyword": "12月06日07:29",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际自盟场地自行车世锦赛",
       "padImg": "",
@@ -608,7 +616,7 @@
       "title": "2026超级晋江·泉州晋江马拉松",
       "keyword": "12月06日07:30",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "马拉松系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNTMK4ULS.png",
@@ -632,7 +640,7 @@
       "title": "2026温氏食材云浮新兴半程马拉",
       "keyword": "12月06日07:30",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "马拉松系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNU65L26N.jpg",
@@ -1749,8 +1757,8 @@
     },
     {
       "mgdbId": "120000602598",
-      "pID": "969810770",
-      "title": "英锦赛决赛",
+      "pID": "969951212",
+      "title": "斯诺克英锦赛决赛第一阶段：贾德·特鲁姆普 vs 吴宜泽",
       "keyword": "12月06日20:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1758,28 +1766,28 @@
       "competitionName": "斯诺克",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "英锦赛决赛",
-      "modifyTitle": "斯诺克英锦赛决赛",
-      "presenters": "秦正 庞卫国 苏小玎 柏林 麦特威",
+      "pkInfoTitle": "贾德·特鲁姆普 vs 吴宜泽",
+      "modifyTitle": "斯诺克英锦赛决赛第一阶段：贾德·特鲁姆普 vs 吴宜泽",
+      "presenters": "秦正 庞卫国 苏小玎 麦特威 柏林",
       "matchInfo": {
         "time": "12月06日20:00"
       },
       "nodes": [
         {
           "pID": "969951212",
-          "name": "秦正 庞卫国 苏小玎"
+          "name": "演播室：秦正 庞卫国 苏小玎"
         },
         {
           "pID": "970019652",
-          "name": "苏小玎"
+          "name": "明星视角：苏小玎"
+        },
+        {
+          "pID": "970078127",
+          "name": "粤语解说：麦特威"
         },
         {
           "pID": "970077928",
           "name": "柏林"
-        },
-        {
-          "pID": "970078127",
-          "name": "麦特威"
         }
       ]
     },
@@ -1924,10 +1932,6 @@
         {
           "pID": "970012284",
           "name": "智能字幕"
-        },
-        {
-          "pID": "970010723",
-          "name": "��文原声"
         }
       ]
     },
