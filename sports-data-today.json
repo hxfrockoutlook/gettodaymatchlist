@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-06 01:03:09",
+  "updateTime": "2026-12-06 01:32:33",
   "data": [
     {
       "mgdbId": "120000584435",
@@ -140,7 +140,7 @@
       "title": "英超联赛",
       "keyword": "12月06日01:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "诺丁汉城市球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584144/234239_H169_sc.jpg",
@@ -172,7 +172,7 @@
       "title": "西甲联赛",
       "keyword": "12月06日01:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "情歌球场",
       "competitionName": "西甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586101/775277_H169_sc.jpg",
@@ -200,7 +200,7 @@
       "title": "德甲联赛",
       "keyword": "12月06日01:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "法兰克福竞技场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588125/306265_H169_sc.jpg",
@@ -1936,6 +1936,10 @@
         {
           "pID": "970012284",
           "name": "智能字幕"
+        },
+        {
+          "pID": "970010723",
+          "name": "英���原声"
         }
       ]
     },
