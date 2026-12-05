@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-05 22:03:11",
+  "updateTime": "2026-12-05 22:32:42",
   "data": [
     {
       "mgdbId": "120000602594",
@@ -1100,7 +1100,7 @@
     },
     {
       "mgdbId": "120000603481",
-      "pID": "970023006",
+      "pID": "970096018",
       "title": "山东89-88青岛",
       "keyword": "12月05日19:00",
       "sportItemId": "2",
@@ -1118,7 +1118,7 @@
       "nodes": [
         {
           "pID": "970096018",
-          "name": "26/27赛季CBDL衡水赛区第2轮全场回放：山东vs青岛（赛场原声）"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -1152,12 +1152,12 @@
       "title": "WCBA常规赛B组",
       "keyword": "12月05日19:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600460/202612052155_970045_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
-      "pkInfoTitle": "广西61-90陕西",
+      "pkInfoTitle": "广西中桂金海 VS 陕西榆林天泽",
       "modifyTitle": "WCBA常规赛B组",
       "presenters": "",
       "matchInfo": {
@@ -1165,12 +1165,8 @@
       },
       "nodes": [
         {
-          "pID": "969323682",
-          "name": "赛场原声"
-        },
-        {
-          "pID": "969813983",
-          "name": "解说"
+          "pID": "970095724",
+          "name": "全场集锦"
         }
       ]
     },
@@ -1185,7 +1181,7 @@
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600573/202612052137_864329_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
-      "pkInfoTitle": "晋江63-70厦门",
+      "pkInfoTitle": "晋江众腾 VS 厦门银行",
       "modifyTitle": "WCBA常规赛B组",
       "presenters": "",
       "matchInfo": {
@@ -1272,7 +1268,7 @@
     },
     {
       "mgdbId": "120000594316",
-      "pID": "970091985",
+      "pID": "970096811",
       "title": "CBA常规赛第9轮",
       "keyword": "12月05日19:35",
       "sportItemId": "2",
@@ -1288,6 +1284,30 @@
         "time": "12月05日19:35"
       },
       "nodes": [
+        {
+          "pID": "970096811",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970096144",
+          "name": "全场回放（孙博）"
+        },
+        {
+          "pID": "970096906",
+          "name": "全场回放（金哲豪）"
+        },
+        {
+          "pID": "970096703",
+          "name": "全场回放（孙锐）"
+        },
+        {
+          "pID": "970096621",
+          "name": "全场回放（赛场原声）"
+        },
+        {
+          "pID": "970096985",
+          "name": "全场精华"
+        },
         {
           "pID": "970091985",
           "name": "第一节"
@@ -1308,14 +1328,14 @@
     },
     {
       "mgdbId": "120000594317",
-      "pID": "969983833",
+      "pID": "970092699",
       "title": "CBA常规赛第9轮",
       "keyword": "12月05日19:35",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "国家奥林匹克体育中心体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSIUC0P9EQ.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSKVHUTF72.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "北京控股vs北京首钢",
       "modifyTitle": "CBA常规赛第9轮",
@@ -1325,24 +1345,36 @@
       },
       "nodes": [
         {
-          "pID": "969983833",
-          "name": "邵化谦 王仕鹏 周鹏"
+          "pID": "970092699",
+          "name": "全场集锦"
         },
         {
-          "pID": "969983803",
-          "name": "同看福建vs山西"
+          "pID": "970097109",
+          "name": "全场回放（周赫）"
         },
         {
-          "pID": "969983828",
-          "name": "北控主队"
+          "pID": "970097204",
+          "name": "全场回放（刘芳宇）"
         },
         {
-          "pID": "969983821",
-          "name": "北京主队"
+          "pID": "970091971",
+          "name": "第一节"
         },
         {
-          "pID": "969983813",
-          "name": "赛场原声"
+          "pID": "970092558",
+          "name": "第二节"
+        },
+        {
+          "pID": "970093606",
+          "name": "第三节"
+        },
+        {
+          "pID": "970095608",
+          "name": "第四节"
+        },
+        {
+          "pID": "970096244",
+          "name": "加时"
         }
       ]
     },
@@ -1365,6 +1397,18 @@
       },
       "nodes": [
         {
+          "pID": "970096759",
+          "name": "全场回放（石楷文、刘铁）"
+        },
+        {
+          "pID": "970096813",
+          "name": "全场回放（侯向锋）"
+        },
+        {
+          "pID": "970096910",
+          "name": "全场精华"
+        },
+        {
           "pID": "970092055",
           "name": "第一节"
         },
@@ -1375,12 +1419,16 @@
         {
           "pID": "970094436",
           "name": "第三节"
+        },
+        {
+          "pID": "970096233",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000594319",
-      "pID": "969983776",
+      "pID": "970092626",
       "title": "CBA常规赛第9轮",
       "keyword": "12月05日19:35",
       "sportItemId": "2",
@@ -1401,6 +1449,26 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970096089",
+          "name": "全场回放（徐秦威、于德豪、王羽希）"
+        },
+        {
+          "pID": "970095843",
+          "name": "全场回放（刘沛元）"
+        },
+        {
+          "pID": "970095972",
+          "name": "全场回放（张泽欣）"
+        },
+        {
+          "pID": "970095854",
+          "name": "全场回放（赛场原声）"
+        },
+        {
+          "pID": "970095532",
+          "name": "全场精华"
+        },
+        {
           "pID": "970091969",
           "name": "第一节"
         },
@@ -1415,18 +1483,6 @@
         {
           "pID": "970094731",
           "name": "第四节"
-        },
-        {
-          "pID": "970095843",
-          "name": "全场回放（刘沛元）"
-        },
-        {
-          "pID": "970095972",
-          "name": "全场回放（张泽欣）"
-        },
-        {
-          "pID": "970096089",
-          "name": "全场回放（徐秦威、于德豪、王羽希）"
         }
       ]
     },
@@ -1556,7 +1612,7 @@
       "title": "湘超决赛",
       "keyword": "12月05日19:38",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "湘超",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000602975/202611301010_800487_H169_1080.webp",
@@ -1845,7 +1901,7 @@
       "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "老林务所畔体育场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588123/416048_H169_sc.jpg",
@@ -1873,7 +1929,7 @@
       "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "奥格斯堡球场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588124/681845_H169_sc.jpg",
@@ -1901,7 +1957,7 @@
       "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "Europa-Park Stadion",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588126/923639_H169_sc.jpg",
@@ -1929,7 +1985,7 @@
       "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "拜尔竞技场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588127/554447_H169_sc.jpg",
@@ -1957,7 +2013,7 @@
       "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "莱比锡体育场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588128/411219_H169_sc.jpg",
