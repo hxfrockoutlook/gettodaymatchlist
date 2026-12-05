@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-05 20:05:07",
+  "updateTime": "2026-12-05 20:32:42",
   "data": [
     {
       "mgdbId": "120000602594",
@@ -744,7 +744,7 @@
       "title": "单排胜者组开启角逐",
       "keyword": "12月05日16:00",
       "sportItemId": "10",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "永劫无间世界冠军赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNSE0I6MA.jpg",
@@ -805,14 +805,14 @@
       },
       "nodes": [
         {
-          "pID": "970022980",
-          "name": "赛场原声"
+          "pID": "970091984",
+          "name": "26/27赛季CBDL衡水赛区第2轮全场回放：山西vs南京（赛场原声）"
         }
       ]
     },
     {
       "mgdbId": "120000602262",
-      "pID": "969804500",
+      "pID": "969804190",
       "title": "莎莎横扫、楚钦2-1小弗 中国决赛将战日本",
       "keyword": "12月05日18:00",
       "sportItemId": "7",
@@ -829,16 +829,16 @@
       },
       "nodes": [
         {
-          "pID": "969804500",
-          "name": "2号桌"
-        },
-        {
-          "pID": "970091384",
-          "name": "国乒回放"
+          "pID": "970091987",
+          "name": "国乒集锦"
         },
         {
           "pID": "969804190",
           "name": "1号桌"
+        },
+        {
+          "pID": "969804500",
+          "name": "2号桌"
         },
         {
           "pID": "969876666",
@@ -932,7 +932,7 @@
     },
     {
       "mgdbId": "120000603468",
-      "pID": "970022660",
+      "pID": "970092432",
       "title": "浙江75-77宁波",
       "keyword": "12月05日18:00",
       "sportItemId": "2",
@@ -949,8 +949,8 @@
       },
       "nodes": [
         {
-          "pID": "970022660",
-          "name": "赛场原声"
+          "pID": "970092432",
+          "name": "26/27赛季CBDL永城赛区第2轮全场回放：浙江vs宁波（赛场原声）"
         }
       ]
     },
@@ -960,7 +960,7 @@
       "title": "国际雪联单板及自由式滑雪大跳台世界杯北京站",
       "keyword": "12月05日18:30",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "滑雪系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNB3NA1KK.png",
@@ -1296,7 +1296,7 @@
     },
     {
       "mgdbId": "120000594316",
-      "pID": "969983883",
+      "pID": "970091985",
       "title": "CBA常规赛第9轮",
       "keyword": "12月05日19:35",
       "sportItemId": "2",
@@ -1312,6 +1312,10 @@
         "time": "12月05日19:35"
       },
       "nodes": [
+        {
+          "pID": "970091985",
+          "name": "26/27赛季CBA常规赛第9轮回放：浙江vs天津（第1节）"
+        },
         {
           "pID": "969983883",
           "name": "孙博"
