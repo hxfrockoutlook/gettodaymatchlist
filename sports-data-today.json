@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-05 23:04:12",
+  "updateTime": "2026-12-05 23:33:03",
   "data": [
     {
       "mgdbId": "120000602594",
@@ -1207,6 +1207,10 @@
         {
           "pID": "970098635",
           "name": "全场回放（赛场原声）"
+        },
+        {
+          "pID": "970098973",
+          "name": "全场回放"
         }
       ]
     },
@@ -1231,6 +1235,10 @@
         {
           "pID": "970095581",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970099692",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -1806,15 +1814,23 @@
       "nodes": [
         {
           "pID": "970098845",
-          "name": "全场集锦"
+          "name": "超长版集锦"
+        },
+        {
+          "pID": "970098886",
+          "name": "全场回放（詹俊、张路、李子琪）"
         },
         {
           "pID": "970098870",
           "name": "全场回放（陈渤胄）"
         },
         {
-          "pID": "970098886",
-          "name": "全场回放（詹俊、张路、李子琪）"
+          "pID": "970099058",
+          "name": "全场回放（智能解说）"
+        },
+        {
+          "pID": "970099043",
+          "name": "全场回放（AI智慧观赛）"
         }
       ]
     },
@@ -1865,16 +1881,12 @@
       },
       "nodes": [
         {
-          "pID": "970010038",
-          "name": "周楚雄"
+          "pID": "970099514",
+          "name": "全场回放（周楚雄）"
         },
         {
-          "pID": "970010077",
-          "name": "赛场原声"
-        },
-        {
-          "pID": "970050511",
-          "name": "智能解说"
+          "pID": "970099843",
+          "name": "全场回放"
         }
       ]
     },
@@ -1911,7 +1923,7 @@
       "pID": "969912975",
       "title": "《球你别说了》CBA二阶段风云突变",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSJ714Q44B.jpg",
@@ -2219,50 +2231,6 @@
         },
         {
           "pID": "970010210",
-          "name": "赛场原声"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000584146",
-      "pID": "120000584146",
-      "title": "曼联 vs 考文垂",
-      "keyword": "12月05日23:00",
-      "sportItemId": "",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/trans_img/2025/08/22/11005/fd55a50df76749f0b4bdb745927a3e8e/fd55a50df76749f0b4bdb745927a3e8e_H169_P1080_WEBP.webp",
-      "competitionLogo": "",
-      "pkInfoTitle": "曼联 vs 考文垂",
-      "modifyTitle": "曼联 vs 考文垂",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月05日23:00"
-      },
-      "nodes": [
-        {
-          "pID": "970011268",
-          "name": "孙雨轩 颜强 程思钦"
-        },
-        {
-          "pID": "970011307",
-          "name": "夏景俊 任锴"
-        },
-        {
-          "pID": "970011320",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970012357",
-          "name": "智能字幕"
-        },
-        {
-          "pID": "970050525",
-          "name": "智能解说"
-        },
-        {
-          "pID": "970011344",
           "name": "赛场原声"
         }
       ]
