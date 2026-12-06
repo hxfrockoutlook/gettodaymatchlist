@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-06 22:32:30",
+  "updateTime": "2026-12-06 23:02:51",
   "data": [
     {
       "mgdbId": "120000584435",
@@ -1155,6 +1155,10 @@
         {
           "pID": "970143787",
           "name": "全场回放"
+        },
+        {
+          "pID": "970144497",
+          "name": "全场回放"
         }
       ]
     },
@@ -1229,7 +1233,7 @@
     },
     {
       "mgdbId": "120000602264",
-      "pID": "969882812",
+      "pID": "969801990",
       "title": "国乒四连冠！莎莎横扫、楚钦2-1张本",
       "keyword": "12月06日18:00",
       "sportItemId": "7",
@@ -1246,20 +1250,20 @@
       },
       "nodes": [
         {
-          "pID": "969882812",
-          "name": "侯英超 徐晨皓 小马哥"
-        },
-        {
-          "pID": "969805679",
-          "name": "颁奖仪式"
+          "pID": "970144258",
+          "name": "国乒集锦"
         },
         {
           "pID": "969801990",
           "name": "混采区"
         },
         {
-          "pID": "970142460",
-          "name": "孙颖莎回放"
+          "pID": "969882812",
+          "name": "侯英超 徐晨皓 小马哥"
+        },
+        {
+          "pID": "969805679",
+          "name": "赛场原声"
         },
         {
           "pID": "969876691",
@@ -1436,6 +1440,14 @@
         {
           "pID": "970139906",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970144695",
+          "name": "全场回放（娄一晨、李彦、邵凌霄）"
+        },
+        {
+          "pID": "970144822",
+          "name": "全场回放（AI智慧观赛）"
         }
       ]
     },
@@ -1566,6 +1578,10 @@
       },
       "nodes": [
         {
+          "pID": "970145383",
+          "name": "全场回放"
+        },
+        {
           "pID": "970142254",
           "name": "全场集锦"
         }
@@ -1688,6 +1704,10 @@
         {
           "pID": "970140029",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970143497",
+          "name": "全场回放（杨健、杨鸣、杜锋、苏群）"
         },
         {
           "pID": "970137290",
@@ -1854,8 +1874,8 @@
       },
       "nodes": [
         {
-          "pID": "969914014",
-          "name": "赛场原声"
+          "pID": "970144637",
+          "name": "全场回放"
         }
       ]
     },
@@ -1994,7 +2014,11 @@
       },
       "nodes": [
         {
-          "pID": "970014454",
+          "pID": "970144073",
+          "name": "全场回放（鹿中原）"
+        },
+        {
+          "pID": "970144868",
           "name": "全场回放"
         }
       ]
@@ -2005,10 +2029,10 @@
       "title": "西甲联赛",
       "keyword": "12月06日21:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "纳瓦拉王国球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586103/279395_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586103/584700_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
       "pkInfoTitle": "奥萨苏纳 vs 埃尔切",
       "modifyTitle": "西甲联赛",
@@ -2108,7 +2132,7 @@
       "matchStatus": "1",
       "matchField": "奥林匹克球场",
       "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584766/202612062225_183668_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584766/413095_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "拉齐奥 vs 亚特兰大",
       "modifyTitle": "意甲联赛",
@@ -2242,7 +2266,7 @@
       "title": "足总杯第二轮",
       "keyword": "12月06日23:15",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "亚历山德拉球场",
       "competitionName": "足总杯",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600783/202612042116_519369_H169_1080.webp",
