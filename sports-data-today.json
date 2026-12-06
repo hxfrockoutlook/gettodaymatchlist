@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-06 08:02:46",
+  "updateTime": "2026-12-06 08:32:27",
   "data": [
     {
       "mgdbId": "120000584435",
@@ -235,6 +235,10 @@
         {
           "pID": "970114574",
           "name": "26/27赛季斯诺克英锦赛1/4决赛回放：张安达4-6吴宜泽（卢正浩）"
+        },
+        {
+          "pID": "970115787",
+          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：张安达4-6吴宜泽（赛场原声）"
         }
       ]
     },
@@ -576,7 +580,7 @@
       "title": "国际自盟场地自行车世锦赛-3",
       "keyword": "12月06日07:29",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "国际自盟场地自行车世锦赛",
       "padImg": "",
@@ -728,7 +732,7 @@
       "title": "第八日热身区",
       "keyword": "12月06日08:30",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSKOVD3973.jpg",
@@ -752,7 +756,7 @@
       "title": "团体总决赛第二日",
       "keyword": "12月06日08:30",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "中国乒协会员联赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSL2MR01SP.jpg",
@@ -796,11 +800,11 @@
     },
     {
       "mgdbId": "120000602263",
-      "pID": "969805118",
+      "pID": "969876691",
       "title": "焦点战！韩国PK德国力争铜牌归属",
       "keyword": "12月06日09:30",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSKO8V2PE3.jpg",
@@ -813,12 +817,12 @@
       },
       "nodes": [
         {
-          "pID": "969805118",
-          "name": "赛场原声"
-        },
-        {
           "pID": "969876691",
           "name": "热身区"
+        },
+        {
+          "pID": "969805118",
+          "name": "赛场原声"
         },
         {
           "pID": "969801990",
