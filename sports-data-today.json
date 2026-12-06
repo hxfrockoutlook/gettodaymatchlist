@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-07 06:02:07",
+  "updateTime": "2026-12-07 06:31:59",
   "data": [
     {
       "mgdbId": "120000584432",
@@ -63,6 +63,14 @@
         {
           "pID": "970153790",
           "name": "全场回放（陈渤胄）"
+        },
+        {
+          "pID": "970153922",
+          "name": "全场回放（洪荒）"
+        },
+        {
+          "pID": "970159982",
+          "name": "全场回放"
         }
       ]
     },
@@ -169,24 +177,24 @@
       },
       "nodes": [
         {
-          "pID": "970017125",
-          "name": "全场回放"
+          "pID": "970159688",
+          "name": "全场回放（谭逸雄）"
         }
       ]
     },
     {
       "mgdbId": "120000602599",
       "pID": "969951180",
-      "title": "斯诺克英锦赛决赛第二阶段：贾德·特鲁姆普 vs 吴宜泽",
+      "title": "斯诺克英锦赛决赛第二阶段：贾德·特鲁姆普 10-6 吴宜泽",
       "keyword": "12月07日03:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTGATR5CQ5.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "贾德·特鲁姆普 vs 吴宜泽",
-      "modifyTitle": "斯诺克英锦赛决赛第二阶段：贾德·特鲁姆普 vs 吴宜泽",
+      "pkInfoTitle": "贾德·特鲁姆普 10-6 吴宜泽",
+      "modifyTitle": "斯诺克英锦赛决赛第二阶段：贾德·特鲁姆普 10-6 吴宜泽",
       "presenters": "秦正 庞卫国 朱峰立",
       "matchInfo": {
         "time": "12月07日03:00"
@@ -195,10 +203,6 @@
         {
           "pID": "969951180",
           "name": "演播室：秦正 庞卫国"
-        },
-        {
-          "pID": "970078136",
-          "name": "解说：朱峰立"
         },
         {
           "pID": "970132683",
@@ -211,6 +215,10 @@
         {
           "pID": "969810820",
           "name": "现场原声"
+        },
+        {
+          "pID": "970078136",
+          "name": "解说：朱峰立"
         }
       ]
     },
@@ -233,8 +241,16 @@
       },
       "nodes": [
         {
+          "pID": "970159394",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970159167",
           "name": "全场回放（鹿中原）"
+        },
+        {
+          "pID": "970159244",
+          "name": "全场回放(智能解说）"
         }
       ]
     },
@@ -257,16 +273,12 @@
       },
       "nodes": [
         {
-          "pID": "970010435",
-          "name": "石庆圣 李彦"
+          "pID": "970159253",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010412",
-          "name": "赛场原声"
-        },
-        {
-          "pID": "970012186",
-          "name": "智能字幕"
+          "pID": "970159608",
+          "name": "全场回放（AI智慧观赛）"
         }
       ]
     },
@@ -276,10 +288,10 @@
       "title": "西甲联赛",
       "keyword": "12月07日04:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "万达大都会球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586106/861719_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586106/881607_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
       "pkInfoTitle": "马德里竞技 vs 皇家贝蒂斯",
       "modifyTitle": "西甲联赛",
@@ -315,7 +327,7 @@
       "matchStatus": "1",
       "matchField": "丰田中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTIAS2URJU.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUE21R6H9U.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "太阳VS火箭",
       "modifyTitle": "NBA常规赛",
@@ -396,7 +408,7 @@
       "title": "NBA常规赛",
       "keyword": "12月07日07:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "火箭信贷球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTIO42QVP3.jpg",
