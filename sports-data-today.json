@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-06 16:32:47",
+  "updateTime": "2026-12-06 17:05:29",
   "data": [
     {
       "mgdbId": "120000584435",
@@ -792,7 +792,7 @@
     },
     {
       "mgdbId": "120000602991",
-      "pID": "969922078",
+      "pID": "969922122",
       "title": "世锦赛回顾圣坛摘银 安洗莹登顶",
       "keyword": "12月06日10:00",
       "sportItemId": "6",
@@ -809,11 +809,11 @@
       },
       "nodes": [
         {
-          "pID": "969922078",
+          "pID": "969922122",
           "name": "伪直播"
         },
         {
-          "pID": "969922122",
+          "pID": "969922078",
           "name": "伪直播"
         }
       ]
@@ -1132,7 +1132,7 @@
       "title": "亚洲大学生篮球联赛东区小组赛",
       "keyword": "12月06日17:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "亚洲大学生篮球联赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPRSDH804U.jpg",
@@ -1164,7 +1164,7 @@
       "title": "江苏vs山东",
       "keyword": "12月06日17:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBDL",
       "padImg": "",
@@ -1233,7 +1233,7 @@
       "title": "中日对决！国乒保持全胜冲四连冠",
       "keyword": "12月06日18:00",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSKNHUN9IT.jpg",
@@ -1246,16 +1246,16 @@
       },
       "nodes": [
         {
+          "pID": "969876691",
+          "name": "热身区"
+        },
+        {
           "pID": "969882812",
           "name": "侯英超 徐晨皓 小马哥"
         },
         {
           "pID": "969805679",
           "name": "赛场原声"
-        },
-        {
-          "pID": "969876691",
-          "name": "热身区"
         },
         {
           "pID": "970132040",
@@ -2070,6 +2070,21 @@
           "name": "赛场原声"
         }
       ]
+    },
+    {
+      "mgdbId": "300000002674",
+      "title": "《球你别说了》篮球职场中的女性力量",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTGEFCUKSP.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/10/30/77QTDOK0QB8R.png",
+      "pkInfoTitle": "《球你别说了》篮球职场中的女性力量",
+      "modifyTitle": "《球你别说了》篮球职场中的女性力量",
+      "presenters": "",
+      "matchInfo": {},
+      "nodes": []
     },
     {
       "mgdbId": "120000588122",
