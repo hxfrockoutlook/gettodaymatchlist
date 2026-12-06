@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-06 13:02:34",
+  "updateTime": "2026-12-06 13:32:42",
   "data": [
     {
       "mgdbId": "120000584435",
@@ -533,8 +533,8 @@
       },
       "nodes": [
         {
-          "pID": "970020371",
-          "name": "清流播出"
+          "pID": "970127120",
+          "name": "2026舟山群岛马拉松全场回放（赛场原声）"
         }
       ]
     },
@@ -767,7 +767,7 @@
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTIOLVDCR5.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTFF8FJ46A.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
       "pkInfoTitle": "焦点战！韩国PK德国争铜牌 法国对阵俄罗斯",
       "modifyTitle": "成都国际乒联混合团体世界杯3-6名、9-10名排位赛",
@@ -851,30 +851,6 @@
       ]
     },
     {
-      "mgdbId": "120000603302",
-      "pID": "969973843",
-      "title": "短道世巡赛北京站",
-      "keyword": "12月06日10:15",
-      "sportItemId": "8",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "滑冰系列赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSLALKIM7S.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/11/10000000158610693a7a.png",
-      "pkInfoTitle": "短道世巡赛北京站",
-      "modifyTitle": "滑冰系列赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月06日10:15"
-      },
-      "nodes": [
-        {
-          "pID": "969973843",
-          "name": "解说"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000602602",
       "pID": "969809190",
       "title": "揭幕战下篇·终极对战",
@@ -908,10 +884,10 @@
       "title": "NBANBA杯",
       "keyword": "12月06日11:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "摩达中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSL84HH3ST.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTFFT2NKJL.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "灰熊VS开拓者",
       "modifyTitle": "NBANBA杯",
@@ -921,28 +897,20 @@
       },
       "nodes": [
         {
-          "pID": "969946625",
-          "name": "连睿 杜锋 周鹏"
+          "pID": "970123330",
+          "name": "第一节"
         },
         {
-          "pID": "969946655",
-          "name": "邢晨"
+          "pID": "970124507",
+          "name": "第二节"
         },
         {
-          "pID": "969946664",
-          "name": "莫俊祺"
+          "pID": "970125706",
+          "name": "第三节"
         },
         {
-          "pID": "969946674",
-          "name": "洪荒"
-        },
-        {
-          "pID": "969946684",
-          "name": "英文原声"
-        },
-        {
-          "pID": "969951192",
-          "name": "智能字幕"
+          "pID": "970127091",
+          "name": "第四节"
         }
       ]
     },
@@ -952,7 +920,7 @@
       "title": "精彩回顾：王欣瑜 vs 阿朗戈",
       "keyword": "12月06日12:00",
       "sportItemId": "9",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNJ37GH37.jpg",
@@ -965,8 +933,32 @@
       },
       "nodes": [
         {
-          "pID": "969815708",
-          "name": "赛场原声"
+          "pID": "967147860",
+          "name": "【回放】阿朗戈0-2王欣瑜（宋光振）"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603302",
+      "pID": "969973843",
+      "title": "短道世巡赛北京站",
+      "keyword": "12月06日14:05",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "滑冰系列赛",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSLALKIM7S.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/11/10000000158610693a7a.png",
+      "pkInfoTitle": "短道世巡赛北京站",
+      "modifyTitle": "滑冰系列赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月06日14:05"
+      },
+      "nodes": [
+        {
+          "pID": "969973843",
+          "name": "解说"
         }
       ]
     },
