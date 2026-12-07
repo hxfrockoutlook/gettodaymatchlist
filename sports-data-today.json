@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-08 03:01:38",
+  "updateTime": "2026-12-08 03:45:54",
   "data": [
     {
       "mgdbId": "120000590381",
@@ -21,16 +21,16 @@
       },
       "nodes": [
         {
+          "pID": "970188996",
+          "name": "全场回放（孙雨轩）"
+        },
+        {
           "pID": "970188969",
-          "name": "全场回放"
+          "name": "全场回放（AI观赛）"
         },
         {
           "pID": "970188972",
-          "name": "全场回放"
-        },
-        {
-          "pID": "970188996",
-          "name": "全场回放（孙雨轩）"
+          "name": "全场回放（智能解说）"
         }
       ]
     },
@@ -62,7 +62,7 @@
         },
         {
           "pID": "970188937",
-          "name": "全场回放"
+          "name": "全场回放（智能解说）"
         }
       ]
     },
@@ -72,10 +72,10 @@
       "title": "意甲联赛",
       "keyword": "12月08日01:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "皮埃路易吉·彭佐体育场",
       "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584762/202612080255_989889_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584762/202612080330_918427_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "威尼斯 vs 萨索洛",
       "modifyTitle": "意甲联赛",
@@ -192,7 +192,7 @@
       "title": "足总杯第二轮",
       "keyword": "12月08日03:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "奈瑟莫尔公园球场",
       "competitionName": "足总杯",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600787/202612042124_716385_H169_1080.webp",
@@ -220,7 +220,7 @@
       "title": "意甲联赛",
       "keyword": "12月08日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "弗朗基球场",
       "competitionName": "意甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584770/154483_H169_sc.jpg",
@@ -770,7 +770,7 @@
       "sportItemId": "1",
       "matchStatus": "0",
       "matchField": "",
-      "competitionName": "中国传承足球明星联赛",
+      "competitionName": "中国传承���球明星联赛",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603026/202611301710_489662_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
       "pkInfoTitle": "上海老甲A明星足球队vs四川兴元传承明星队",
