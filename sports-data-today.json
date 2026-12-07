@@ -1,1688 +1,55 @@
 {
   "success": true,
-  "updateTime": "2026-12-07 23:32:11",
+  "updateTime": "2026-12-08 00:01:57",
   "data": [
     {
-      "mgdbId": "120000584432",
-      "pID": "970010594",
-      "title": "法甲联赛",
-      "keyword": "12月07日00:15",
-      "sportItemId": "1",
-      "matchStatus": "2",
-      "matchField": "卢阿宗公园球场",
-      "competitionName": "法甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584432/202612070228_849765_H169_1080.webp",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png",
-      "pkInfoTitle": "雷恩 vs 布雷斯特",
-      "modifyTitle": "法甲联赛",
-      "presenters": "盛斌",
-      "matchInfo": {
-        "time": "12月07日00:15"
-      },
-      "nodes": [
-        {
-          "pID": "970154467",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970153389",
-          "name": "全场回放（盛斌）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000584143",
-      "pID": "970010885",
-      "title": "英超联赛",
-      "keyword": "12月07日00:30",
-      "sportItemId": "1",
-      "matchStatus": "2",
-      "matchField": "托特纳姆热刺球场",
-      "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584143/674564_H169_sc.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
-      "pkInfoTitle": "托特纳姆热刺 vs 阿森纳",
-      "modifyTitle": "英超联赛",
-      "presenters": "詹俊 张路 郭小仙儿 苏东 刘越",
-      "matchInfo": {
-        "time": "12月07日00:30"
-      },
-      "nodes": [
-        {
-          "pID": "970153742",
-          "name": "超长版集锦"
-        },
-        {
-          "pID": "970153745",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970153721",
-          "name": "全场回放（詹俊、张路、郭小仙儿）"
-        },
-        {
-          "pID": "970160466",
-          "name": "全场回放（陈凯冬、何辉）"
-        },
-        {
-          "pID": "970153790",
-          "name": "全场回放（陈渤胄）"
-        },
-        {
-          "pID": "970153922",
-          "name": "全场回放（洪荒）"
-        },
-        {
-          "pID": "970154994",
-          "name": "全场回放（苏东、刘越）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000588121",
-      "pID": "970010592",
-      "title": "德甲联赛",
-      "keyword": "12月07日00:30",
-      "sportItemId": "1",
-      "matchStatus": "2",
-      "matchField": "帝王椴林畔乌尔萨法尔姆竞技场",
-      "competitionName": "德甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588121/362268_H169_sc.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png",
-      "pkInfoTitle": "埃尔沃斯贝格 vs 斯图加特",
-      "modifyTitle": "德甲联赛",
-      "presenters": "李霄",
-      "matchInfo": {
-        "time": "12月07日00:30"
-      },
-      "nodes": [
-        {
-          "pID": "970153454",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970153255",
-          "name": "全场回放（李霄）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000584767",
-      "pID": "970010549",
-      "title": "意甲联赛",
-      "keyword": "12月07日01:00",
-      "sportItemId": "1",
-      "matchStatus": "2",
-      "matchField": "Allianz Stadium",
-      "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584767/445660_H169_sc.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
-      "pkInfoTitle": "尤文图斯 vs 乌迪内斯",
-      "modifyTitle": "意甲联赛",
-      "presenters": "孙雨轩 刘腾",
-      "matchInfo": {
-        "time": "12月07日01:00"
-      },
-      "nodes": [
-        {
-          "pID": "970154002",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970153963",
-          "name": "全场回放（孙雨轩、刘腾）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000586104",
-      "pID": "970010531",
-      "title": "西甲联赛",
-      "keyword": "12月07日01:30",
-      "sportItemId": "1",
-      "matchStatus": "2",
-      "matchField": "阿方索·佩雷斯球场",
-      "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586104/542909_H169_sc.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
-      "pkInfoTitle": "赫塔费 vs 瓦伦西亚",
-      "modifyTitle": "西甲联赛",
-      "presenters": "兰子非",
-      "matchInfo": {
-        "time": "12月07日01:30"
-      },
-      "nodes": [
-        {
-          "pID": "970155313",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970155288",
-          "name": "全场回放（兰子非）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000600792",
-      "pID": "970017125",
-      "title": "足总杯第二轮",
-      "keyword": "12月07日01:30",
-      "sportItemId": "1",
-      "matchStatus": "2",
-      "matchField": "博利索公园球场",
-      "competitionName": "足总杯",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600792/202612042112_888381_H169_1080.webp",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/1/10/1000000004951064ccd7.png",
-      "pkInfoTitle": "普利茅斯大道 vs 巴尼特",
-      "modifyTitle": "足总杯第二轮",
-      "presenters": "谭逸雄",
-      "matchInfo": {
-        "time": "12月07日01:30"
-      },
-      "nodes": [
-        {
-          "pID": "970159869",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970159688",
-          "name": "全场回放（谭逸雄）"
-        },
-        {
-          "pID": "970160921",
-          "name": "全场回放（智能解说）"
-        },
-        {
-          "pID": "970161273",
-          "name": "全场回放（AI智慧观赛）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602599",
-      "pID": "969951180",
-      "title": "斯诺克英锦赛决赛第二阶段：贾德·特鲁姆普 10-6 吴宜泽",
-      "keyword": "12月07日03:00",
-      "sportItemId": "8",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "斯诺克",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUE54L9FA0.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "贾德·特鲁姆普 10-6 吴宜泽",
-      "modifyTitle": "斯诺克英锦赛决赛第二阶段：贾德·特鲁姆普 10-6 吴宜泽",
-      "presenters": "秦正 庞卫国 朱峰立",
-      "matchInfo": {
-        "time": "12月07日03:00"
-      },
-      "nodes": [
-        {
-          "pID": "970161088",
-          "name": "【回放】特鲁姆普10-6吴宜泽（秦正、庞卫国）（50帧原画）"
-        },
-        {
-          "pID": "970160794",
-          "name": "【回放】特鲁姆普10-6吴宜泽（朱峰立）"
-        },
-        {
-          "pID": "970162086",
-          "name": "【回放】特鲁姆普10-6吴宜泽（赛场原声）"
-        },
-        {
-          "pID": "970162285",
-          "name": "【回放】特鲁姆普10-6吴宜泽（智慧观赛）"
-        },
-        {
-          "pID": "970165439",
-          "name": "【回放】特鲁姆普10-6吴宜泽（明星视角）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000584434",
-      "pID": "970010678",
-      "title": "法甲联赛",
-      "keyword": "12月07日03:45",
-      "sportItemId": "1",
-      "matchStatus": "2",
-      "matchField": "韦洛德罗姆球场",
-      "competitionName": "法甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584434/368304_H169_sc.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png",
-      "pkInfoTitle": "马赛 vs 尼斯",
-      "modifyTitle": "法甲联赛",
-      "presenters": "鹿中原",
-      "matchInfo": {
-        "time": "12月07日03:45"
-      },
-      "nodes": [
-        {
-          "pID": "970159394",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970159167",
-          "name": "全场回放（鹿中原）"
-        },
-        {
-          "pID": "970160417",
-          "name": "全场回放（AI智慧观赛）"
-        },
-        {
-          "pID": "970159244",
-          "name": "全场回放（智能解说）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000584765",
-      "pID": "970010435",
-      "title": "意甲联赛",
-      "keyword": "12月07日03:45",
-      "sportItemId": "1",
-      "matchStatus": "2",
-      "matchField": "梅阿查/圣西罗球场",
-      "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584765/678555_H169_sc.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
-      "pkInfoTitle": "AC米兰 vs 帕尔马",
-      "modifyTitle": "意甲联赛",
-      "presenters": "石庆圣 李彦",
-      "matchInfo": {
-        "time": "12月07日03:45"
-      },
-      "nodes": [
-        {
-          "pID": "970159253",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970160772",
-          "name": "全场回放（石庆圣、李彦）"
-        },
-        {
-          "pID": "970159608",
-          "name": "全场回放（AI智慧观赛）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000586106",
-      "pID": "970010916",
-      "title": "西甲联赛",
-      "keyword": "12月07日04:00",
-      "sportItemId": "1",
-      "matchStatus": "2",
-      "matchField": "万达大都会球场",
-      "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586106/881607_H169_sc.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
-      "pkInfoTitle": "马德里竞技 vs 皇家贝蒂斯",
-      "modifyTitle": "西甲联赛",
-      "presenters": "张天翼 贺宇",
-      "matchInfo": {
-        "time": "12月07日04:00"
-      },
-      "nodes": [
-        {
-          "pID": "970160176",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970160199",
-          "name": "全场回放（张天翼、贺宇）"
-        },
-        {
-          "pID": "970160286",
-          "name": "全场回放（AI智慧观赛）"
-        },
-        {
-          "pID": "970162111",
-          "name": "全场回放（智能解说）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602836",
-      "pID": "970161511",
-      "title": "NBA常规赛",
-      "keyword": "12月07日04:30",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "丰田中心球馆",
-      "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUE21R6H9U.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
-      "pkInfoTitle": "太阳VS火箭",
-      "modifyTitle": "NBA常规赛",
-      "presenters": "连睿 周鹏",
-      "matchInfo": {
-        "time": "12月07日04:30"
-      },
-      "nodes": [
-        {
-          "pID": "970161511",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970161837",
-          "name": "全场回放（连睿、周鹏）"
-        },
-        {
-          "pID": "970161707",
-          "name": "全场回放��英文原声）"
-        },
-        {
-          "pID": "970157523",
-          "name": "第一节"
-        },
-        {
-          "pID": "970158947",
-          "name": "第二节"
-        },
-        {
-          "pID": "970160164",
-          "name": "第三节"
-        },
-        {
-          "pID": "970161074",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602837",
-      "pID": "970163141",
-      "title": "NBA常规赛",
-      "keyword": "12月07日06:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "达美中心球馆",
-      "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUEKCN4KAK.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
-      "pkInfoTitle": "雄鹿VS爵士",
-      "modifyTitle": "NBA常规赛",
-      "presenters": "王凯",
-      "matchInfo": {
-        "time": "12月07日06:00"
-      },
-      "nodes": [
-        {
-          "pID": "970163141",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970163039",
-          "name": "全场回放（王凯）"
-        },
-        {
-          "pID": "970163001",
-          "name": "全场回放（英文原声）"
-        },
-        {
-          "pID": "970160686",
-          "name": "第一节"
-        },
-        {
-          "pID": "970161182",
-          "name": "第二节"
-        },
-        {
-          "pID": "970162095",
-          "name": "第三节"
-        },
-        {
-          "pID": "970162764",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602838",
-      "pID": "970167200",
-      "title": "NBA常规赛",
-      "keyword": "12月07日07:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "麦迪逊广场花园",
-      "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUERM5IQM7.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
-      "pkInfoTitle": "奇才VS尼克斯",
-      "modifyTitle": "NBA常规赛",
-      "presenters": "周赫",
-      "matchInfo": {
-        "time": "12月07日07:00"
-      },
-      "nodes": [
-        {
-          "pID": "970167200",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970166384",
-          "name": "全场回放（周赫）"
-        },
-        {
-          "pID": "970166602",
-          "name": "全场回放（英文原声）"
-        },
-        {
-          "pID": "970161937",
-          "name": "第一节"
-        },
-        {
-          "pID": "970162600",
-          "name": "第二节"
-        },
-        {
-          "pID": "970163520",
-          "name": "第三节"
-        },
-        {
-          "pID": "970165443",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602839",
-      "pID": "970166805",
-      "title": "NBA常规赛",
-      "keyword": "12月07日07:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "火箭信贷球馆",
-      "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUEUKU4SS2.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
-      "pkInfoTitle": "魔术VS骑士",
-      "modifyTitle": "NBA常规赛",
-      "presenters": "姜帆 王润陶 闫宇峰",
-      "matchInfo": {
-        "time": "12月07日07:00"
-      },
-      "nodes": [
-        {
-          "pID": "970166805",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970166058",
-          "name": "全场回放（姜帆、王润陶、闫宇峰）"
-        },
-        {
-          "pID": "970165944",
-          "name": "全场回放（英文原声）"
-        },
-        {
-          "pID": "970161670",
-          "name": "第一节"
-        },
-        {
-          "pID": "970162393",
-          "name": "第二节"
-        },
-        {
-          "pID": "970163309",
-          "name": "第三节"
-        },
-        {
-          "pID": "970164910",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602840",
-      "pID": "970168045",
-      "title": "NBA常规赛",
-      "keyword": "12月07日08:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "Paycom中心",
-      "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUF7PPODUJ.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
-      "pkInfoTitle": "湖人VS雷霆",
-      "modifyTitle": "NBA常规赛",
-      "presenters": "杨健 马健 曾令旭 莫俊祺 洪荒",
-      "matchInfo": {
-        "time": "12月07日08:00"
-      },
-      "nodes": [
-        {
-          "pID": "970168045",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970167980",
-          "name": "全场回放（杨健、马健、曾令旭、秋童）"
-        },
-        {
-          "pID": "970167892",
-          "name": "全场回放（英文原声）"
-        },
-        {
-          "pID": "970168039",
-          "name": "全场回放（洪荒）"
-        },
-        {
-          "pID": "970167961",
-          "name": "全场回放（莫俊祺）"
-        },
-        {
-          "pID": "970167989",
-          "name": "全场回放（AI字幕）"
-        },
-        {
-          "pID": "970162993",
-          "name": "第一节"
-        },
-        {
-          "pID": "970163638",
-          "name": "第二节"
-        },
-        {
-          "pID": "970165570",
-          "name": "第三节"
-        },
-        {
-          "pID": "970167205",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602841",
-      "pID": "970169118",
-      "title": "NBA常规赛",
-      "keyword": "12月07日08:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "標靶中心",
-      "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUF8BV7MUE.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
-      "pkInfoTitle": "快船VS森林狼",
-      "modifyTitle": "NBA常规赛",
-      "presenters": "邵化谦 邢晨",
-      "matchInfo": {
-        "time": "12月07日08:00"
-      },
-      "nodes": [
-        {
-          "pID": "970169118",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970168876",
-          "name": "全场回放（邵化谦、邢晨）"
-        },
-        {
-          "pID": "970168929",
-          "name": "全场回放（英文原声）"
-        },
-        {
-          "pID": "970163176",
-          "name": "第一节"
-        },
-        {
-          "pID": "970164112",
-          "name": "第二节"
-        },
-        {
-          "pID": "970165939",
-          "name": "第三节"
-        },
-        {
-          "pID": "970167968",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "300000002640",
-      "pID": "969920702",
-      "title": "咪咕体育日报 第264期",
-      "sportItemId": "8",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "咪咕体育日报",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/10/7/100000001233106a7b6e.png",
-      "modifyTitle": "咪咕体育日报 第264期",
-      "presenters": "",
-      "matchInfo": {},
-      "nodes": [
-        {
-          "pID": "969920702",
-          "name": "咪咕体育日报 第264期"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602842",
-      "pID": "970171316",
-      "title": "NBA常规赛",
-      "keyword": "12月07日10:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "波尔体育馆",
-      "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUDR6LA3TI.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
-      "pkInfoTitle": "国王VS掘金",
-      "modifyTitle": "NBA常规赛",
-      "presenters": "王冠证 郭维盛 殷文玉",
-      "matchInfo": {
-        "time": "12月07日10:00"
-      },
-      "nodes": [
-        {
-          "pID": "970171316",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970171339",
-          "name": "全场回放（王冠证、郭维盛、殷文玉、廖昕阳）"
-        },
-        {
-          "pID": "970171314",
-          "name": "全场回放（英文原声）"
-        },
-        {
-          "pID": "970167670",
-          "name": "第一节"
-        },
-        {
-          "pID": "970169059",
-          "name": "第二节"
-        },
-        {
-          "pID": "970169935",
-          "name": "第三节"
-        },
-        {
-          "pID": "970170965",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603633",
-      "pID": "970049866",
-      "title": "精彩回顾：郑钦文vs柳托娃",
-      "keyword": "12月07日12:00",
-      "sportItemId": "9",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "美国网球公开赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNMB93OHR.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg",
-      "pkInfoTitle": "精彩回顾：郑钦文vs柳托娃",
-      "modifyTitle": "2026美国网球公开赛女单第一轮精彩回顾：郑钦文vs柳托娃",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日12:00"
-      },
-      "nodes": [
-        {
-          "pID": "967170425",
-          "name": "【回放】郑钦文2-1柳托娃（刘钟鸣、李宁）（50帧原画）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603396",
-      "pID": "970009381",
-      "title": "川超",
-      "keyword": "12月07日13:30",
-      "sportItemId": "1",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "川超",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603396/202612030935_802952_H169_1080.webp",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001331106965f8.png",
-      "pkInfoTitle": "阿坝州雪山雄鹰队VS广元剑门雄关队",
-      "modifyTitle": "川超",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日13:30"
-      },
-      "nodes": [
-        {
-          "pID": "970179628",
-          "name": "全场回放"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603780",
-      "pID": "970170790",
-      "title": "“湾区杯”中国围棋大棋士赛决赛",
-      "keyword": "12月07日14:30",
-      "sportItemId": "8",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "中国围棋协会系列赛事",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUFS3L0U2R.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/7/3/10000000150510690cba.png",
-      "pkInfoTitle": "“湾区杯”中国围棋大棋士赛决赛",
-      "modifyTitle": "“湾区杯”中国围棋大棋士赛决赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日14:30"
-      },
-      "nodes": [
-        {
-          "pID": "970180673",
-          "name": "2026第六届“湾区杯”中国围棋大棋士赛决赛全场回放（官方解说）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000601933",
-      "pID": "969665904",
-      "title": "三排败者组二轮角逐",
-      "keyword": "12月07日16:00",
-      "sportItemId": "10",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "永劫无间世界冠军赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUCJOMB6KK.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/22/1000000015951067768d.png",
-      "pkInfoTitle": "三排败者组二轮角逐",
-      "modifyTitle": "永劫无间世界冠军赛Day15：三排败者组二轮角逐",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日16:00"
-      },
-      "nodes": [
-        {
-          "pID": "969665904",
-          "name": "清流播出"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603634",
-      "pID": "970049889",
-      "title": "精彩回顾：弗罗丁 vs 莱巴金娜",
-      "keyword": "12月07日16:00",
-      "sportItemId": "9",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "美国网球公开赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNMF291M3.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg",
-      "pkInfoTitle": "精彩回顾：弗罗丁 vs 莱巴金娜",
-      "modifyTitle": "2026美国网球公开赛女单第一轮精彩回顾：弗罗丁 vs 莱巴金娜",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日16:00"
-      },
-      "nodes": [
-        {
-          "pID": "967194036",
-          "name": "【回放】弗罗丁0-2莱巴金娜"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603717",
-      "pID": "970119531",
-      "title": "抽签：王楚钦首轮战大布 孙颖莎vs陈幸同",
-      "keyword": "12月07日16:00",
-      "sportItemId": "7",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "WTT",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUF7845FB6.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png",
-      "pkInfoTitle": "抽签：王楚钦首轮战大布 孙颖莎vs陈幸同",
-      "modifyTitle": "WTT香港总决赛抽签仪式",
-      "presenters": "高文清",
-      "matchInfo": {
-        "time": "12月07日16:00"
-      },
-      "nodes": [
-        {
-          "pID": "970178147",
-          "name": "全场回放（高文清）"
-        },
-        {
-          "pID": "970178336",
-          "name": "全场回放"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602992",
-      "pID": "969922224",
-      "title": "经典回顾-梁伟铿/王昶赛季精选",
-      "keyword": "12月07日18:00",
-      "sportItemId": "6",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTGL5KTVBH.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "经典回顾-梁伟铿/王昶赛季精选",
-      "modifyTitle": "经典回顾-梁伟铿/王昶赛季精选",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日18:00"
-      },
-      "nodes": [
-        {
-          "pID": "969922224",
-          "name": "伪直播"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603003",
-      "pID": "969926581",
-      "title": "NBA精彩重播：湖人vs雷霆",
-      "keyword": "12月07日18:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "NBA经典赛事",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUFS39J767.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
-      "pkInfoTitle": "NBA精彩重播：湖人vs雷霆",
-      "modifyTitle": "NBA经典赛事",
-      "presenters": "杨健 马健 曾令旭",
-      "matchInfo": {
-        "time": "12月07日18:00"
-      },
-      "nodes": [
-        {
-          "pID": "969926581",
-          "name": "杨健 马健 曾令旭"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603453",
-      "pID": "970183552",
-      "title": "吉林100-86北京",
-      "keyword": "12月07日18:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "CBDL",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png",
-      "pkInfoTitle": "吉林100-86北京",
-      "modifyTitle": "CBDL海城赛区",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日18:00"
-      },
-      "nodes": [
-        {
-          "pID": "970183552",
-          "name": "全场回放（赛场原声）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603476",
-      "pID": "970023214",
-      "title": "上海66-56浙江",
-      "keyword": "12月07日18:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "CBDL",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png",
-      "pkInfoTitle": "上海66-56浙江",
-      "modifyTitle": "CBDL永城赛区",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日18:00"
-      },
-      "nodes": [
-        {
-          "pID": "970023214",
-          "name": "赛场原声"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603793",
-      "pID": "970171897",
-      "title": "英锦赛决赛回顾：特鲁姆普vs吴宜泽",
-      "keyword": "12月07日18:00",
-      "sportItemId": "8",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "斯诺克",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUCK844L33.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "英锦赛决赛回顾：特鲁姆普vs吴宜泽",
-      "modifyTitle": "2026斯诺克英锦赛决赛回顾：特鲁姆普 vs 吴宜泽",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日18:00"
-      },
-      "nodes": [
-        {
-          "pID": "970152857",
-          "name": "【回放】特鲁姆普6-2吴宜泽（第一阶段）（赛场原声）"
-        },
-        {
-          "pID": "970162086",
-          "name": "【回放】特鲁姆普10-6吴宜泽（第二阶段）（赛场原声）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603491",
-      "pID": "970023184",
-      "title": "山西70-92江苏",
-      "keyword": "12月07日19:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "CBDL",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png",
-      "pkInfoTitle": "山西70-92江苏",
-      "modifyTitle": "CBDL衡水赛区",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日19:00"
-      },
-      "nodes": [
-        {
-          "pID": "970023184",
-          "name": "赛场原声"
-        }
-      ]
-    },
-    {
-      "mgdbId": "300000002606",
-      "pID": "969666994",
-      "title": "周冠达、侯英超、程靖淇带你复盘",
-      "keyword": "12月07日19:00",
-      "sportItemId": "7",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUCU7JADS9.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
-      "pkInfoTitle": "周冠达、侯英超、程靖淇带你复盘",
-      "modifyTitle": "成都国际乒联混团世界杯乒乓观察室",
-      "presenters": "周冠达 侯英超 程靖淇",
-      "matchInfo": {
-        "time": "12月07日19:00"
-      },
-      "nodes": [
-        {
-          "pID": "970183660",
-          "name": "全场回放（周冠达、侯英超、程靖淇）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000600502",
-      "pID": "970185302",
-      "title": "WCBA常规赛A组",
-      "keyword": "12月07日19:30",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUF0B5LL1K.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
-      "pkInfoTitle": "上海浦发银行 VS 石家庄英励",
-      "modifyTitle": "WCBA常规赛A组",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日19:30"
-      },
-      "nodes": [
-        {
-          "pID": "970185302",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970186627",
-          "name": "全场回放（赛场原声）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000600508",
-      "pID": "970185644",
-      "title": "WCBA常规赛A组",
-      "keyword": "12月07日19:30",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTGA8F8VVD.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
-      "pkInfoTitle": "武汉盛帆黄鹤 VS 新疆天山",
-      "modifyTitle": "WCBA常规赛A组",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日19:30"
-      },
-      "nodes": [
-        {
-          "pID": "970185644",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970186302",
-          "name": "全场回放（官方解说）"
-        },
-        {
-          "pID": "970186514",
-          "name": "全场回放（赛场原声）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000600510",
-      "pID": "970185931",
-      "title": "WCBA常规赛A组",
-      "keyword": "12月07日19:30",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTGB98OKNU.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
-      "pkInfoTitle": "四川远达美乐 VS 河南豫光金铅",
-      "modifyTitle": "WCBA常规赛A组",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日19:30"
-      },
-      "nodes": [
-        {
-          "pID": "970185931",
-          "name": "全场集锦"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000600532",
-      "pID": "970186333",
-      "title": "WCBA常规赛B组",
-      "keyword": "12月07日19:30",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600532/202612072145_468148_H169_1080.webp",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
-      "pkInfoTitle": "晋江众腾 VS 厦门银行",
-      "modifyTitle": "WCBA常规赛B组",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日19:30"
-      },
-      "nodes": [
-        {
-          "pID": "970186333",
-          "name": "全场集锦"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000600553",
-      "pID": "970185665",
-      "title": "WCBA常规赛B组",
-      "keyword": "12月07日19:30",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600553/202612072230_800580_H169_1080.webp",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
-      "pkInfoTitle": "广西中桂金海 VS 陕西榆林天泽",
-      "modifyTitle": "WCBA常规赛B组",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日19:30"
-      },
-      "nodes": [
-        {
-          "pID": "970186790",
-          "name": "全场回放"
-        },
-        {
-          "pID": "970185665",
-          "name": "全场集锦"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000593861",
-      "pID": "970183680",
-      "title": "CBA常规赛第10轮",
-      "keyword": "12月07日19:35",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "东丽体育中心",
-      "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUF02TM8QQ.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
-      "pkInfoTitle": "天津先行者vs上海久事",
-      "modifyTitle": "CBA常规赛第10轮",
-      "presenters": "蔡凯臣",
-      "matchInfo": {
-        "time": "12月07日19:35"
-      },
-      "nodes": [
-        {
-          "pID": "970183680",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970185251",
-          "name": "全场回放（蔡凯臣）"
-        },
-        {
-          "pID": "970185188",
-          "name": "全场回放（荣浩达）"
-        },
-        {
-          "pID": "970185239",
-          "name": "全场回放（薛思佳）"
-        },
-        {
-          "pID": "970185342",
-          "name": "全场回放（赛场原声）"
-        },
-        {
-          "pID": "970185400",
-          "name": "全场精华"
-        },
-        {
-          "pID": "970183121",
-          "name": "第一节"
-        },
-        {
-          "pID": "970183499",
-          "name": "第二节"
-        },
-        {
-          "pID": "970184984",
-          "name": "第三节"
-        },
-        {
-          "pID": "970184979",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000593862",
-      "pID": "970185448",
-      "title": "CBA常规赛第10轮",
-      "keyword": "12月07日19:35",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "国家奥林匹克体育中心体育馆",
-      "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUESSHCVM3.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
-      "pkInfoTitle": "北京控股vs四川锦城",
-      "modifyTitle": "CBA常规赛第10轮",
-      "presenters": "吴博文",
-      "matchInfo": {
-        "time": "12月07日19:35"
-      },
-      "nodes": [
-        {
-          "pID": "970185448",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970184714",
-          "name": "全场回放（吴博文）"
-        },
-        {
-          "pID": "970184891",
-          "name": "全场回放（周赫）"
-        },
-        {
-          "pID": "970184798",
-          "name": "全场回放（字诚）"
-        },
-        {
-          "pID": "970184829",
-          "name": "全场回放（赛场原声）"
-        },
-        {
-          "pID": "970185436",
-          "name": "全场精华"
-        },
-        {
-          "pID": "970183169",
-          "name": "第一节"
-        },
-        {
-          "pID": "970183521",
-          "name": "第二节"
-        },
-        {
-          "pID": "970183984",
-          "name": "第三节"
-        },
-        {
-          "pID": "970184358",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000593863",
-      "pID": "970186079",
-      "title": "CBA常规赛第10轮",
-      "keyword": "12月07日19:35",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "晋江祖昌体育馆",
-      "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUEVLKB5JO.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
-      "pkInfoTitle": "福建晋江文旅vs广州智都集团",
-      "modifyTitle": "CBA常规赛第10轮",
-      "presenters": "寇逸豪",
-      "matchInfo": {
-        "time": "12月07日19:35"
-      },
-      "nodes": [
-        {
-          "pID": "970186079",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970186709",
-          "name": "全场回放（寇逸豪）"
-        },
-        {
-          "pID": "970186767",
-          "name": "全场回放（张泽欣）"
-        },
-        {
-          "pID": "970185518",
-          "name": "全场精华"
-        },
-        {
-          "pID": "970183360",
-          "name": "第一节"
-        },
-        {
-          "pID": "970183704",
-          "name": "第二节"
-        },
-        {
-          "pID": "970184456",
-          "name": "第三节"
-        },
-        {
-          "pID": "970185587",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000593864",
-      "pID": "970184610",
-      "title": "CBA常规赛第10轮",
-      "keyword": "12月07日19:35",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "山西体育中心汾酒体育馆",
-      "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUF02N3DDE.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
-      "pkInfoTitle": "山西汾酒vs北京首钢",
-      "modifyTitle": "CBA常规赛第10轮",
-      "presenters": "邵化谦 杨鸣 季孟年",
-      "matchInfo": {
-        "time": "12月07日19:35"
-      },
-      "nodes": [
-        {
-          "pID": "970184610",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970185611",
-          "name": "全场回放（邵化谦、杨鸣、季孟年、拜月宁）"
-        },
-        {
-          "pID": "970185613",
-          "name": "全场回放（贾磊）"
-        },
-        {
-          "pID": "970185572",
-          "name": "全场回放（侯向锋）"
-        },
-        {
-          "pID": "970185413",
-          "name": "全场精华"
-        },
-        {
-          "pID": "970183088",
-          "name": "第一节"
-        },
-        {
-          "pID": "970183653",
-          "name": "第二节"
-        },
-        {
-          "pID": "970184404",
-          "name": "第三节"
-        },
-        {
-          "pID": "970185149",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000594032",
-      "pID": "970185244",
-      "title": "CBA常规赛第10轮",
-      "keyword": "12月07日19:35",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "龙华文体中心综合馆",
-      "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUEUHG1T2J.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
-      "pkInfoTitle": "深圳马可波罗vs浙江稠州金租",
-      "modifyTitle": "CBA常规赛第10轮",
-      "presenters": "连睿 苏群",
-      "matchInfo": {
-        "time": "12月07日19:35"
-      },
-      "nodes": [
-        {
-          "pID": "970185244",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970185260",
-          "name": "全场回放（连睿、苏群）"
-        },
-        {
-          "pID": "970185232",
-          "name": "全场回放（李嘉伟）"
-        },
-        {
-          "pID": "970185369",
-          "name": "全场回放（金哲豪）"
-        },
-        {
-          "pID": "970186326",
-          "name": "全场回放（赛场原声）"
-        },
-        {
-          "pID": "970185111",
-          "name": "全场精华"
-        },
-        {
-          "pID": "970183112",
-          "name": "第一节"
-        },
-        {
-          "pID": "970183585",
-          "name": "第二节"
-        },
-        {
-          "pID": "970184166",
-          "name": "第三节"
-        },
-        {
-          "pID": "970184941",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603751",
-      "pID": "970118882",
-      "title": "羽联总决赛晚宴：凤凰收获最佳混双",
-      "keyword": "12月07日19:35",
-      "sportItemId": "6",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUE2KGL5J4.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "羽联总决赛晚宴：凤凰收获最佳混双",
-      "modifyTitle": "BWF世界巡回赛总决赛晚宴",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日19:35"
-      },
-      "nodes": [
-        {
-          "pID": "970118882",
-          "name": "清流播出"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000593865",
-      "pID": "970185495",
-      "title": "CBA常规赛第10轮",
-      "keyword": "12月07日20:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "乌鲁木齐奥体中心体育馆",
-      "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUF5OJ69NN.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
-      "pkInfoTitle": "新疆广汇能源vs青岛崂山啤酒",
-      "modifyTitle": "CBA常规赛第10轮",
-      "presenters": "刘圳展 陈正昊",
-      "matchInfo": {
-        "time": "12月07日20:00"
-      },
-      "nodes": [
-        {
-          "pID": "970185495",
-          "name": "全场集锦"
-        },
-        {
-          "pID": "970185679",
-          "name": "全场回放（刘圳展、陈正昊）"
-        },
-        {
-          "pID": "970185688",
-          "name": "全场回放（盛哲）"
-        },
-        {
-          "pID": "970185697",
-          "name": "全场回放（刘沛元）"
-        },
-        {
-          "pID": "970186604",
-          "name": "全场回放（赛场原声）"
-        },
-        {
-          "pID": "970185842",
-          "name": "全场精华"
-        },
-        {
-          "pID": "970183641",
-          "name": "第一节"
-        },
-        {
-          "pID": "970183998",
-          "name": "第二节"
-        },
-        {
-          "pID": "970184774",
-          "name": "第三节"
-        },
-        {
-          "pID": "970185300",
-          "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603303",
-      "pID": "969974249",
-      "title": "西欧联赛西班牙拉科鲁尼亚站",
-      "keyword": "12月07日20:00",
-      "sportItemId": "8",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "国际马联场地障碍世界杯",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/1/13/100000001010106d9f87.jpg",
-      "pkInfoTitle": "西欧联赛西班牙拉科鲁尼亚站",
-      "modifyTitle": "国际马联场地障碍世界杯",
-      "presenters": "尹少坤",
-      "matchInfo": {
-        "time": "12月07日20:00"
-      },
-      "nodes": [
-        {
-          "pID": "969974249",
-          "name": "尹少坤"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603454",
-      "pID": "970023089",
-      "title": "北控85-63辽宁",
-      "keyword": "12月07日20:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "CBDL",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png",
-      "pkInfoTitle": "北控85-63辽宁",
-      "modifyTitle": "CBDL海城赛区",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日20:00"
-      },
-      "nodes": [
-        {
-          "pID": "970023089",
-          "name": "赛场原声"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603480",
-      "pID": "970023333",
-      "title": "浙证108-76福建",
-      "keyword": "12月07日20:00",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "CBDL",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png",
-      "pkInfoTitle": "浙证108-76福建",
-      "modifyTitle": "CBDL永城赛区",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月07日20:00"
-      },
-      "nodes": [
-        {
-          "pID": "970023333",
-          "name": "赛场原声"
-        }
-      ]
-    },
-    {
-      "mgdbId": "300000002680",
-      "pID": "970186069",
-      "title": "《球你别说了》拉塞尔被裁！上海外援洗牌",
-      "sportItemId": "2",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUD831940C.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/10/30/77QTDOK0QB8R.png",
-      "pkInfoTitle": "《球你别说了》拉塞尔被裁！上海外援洗牌",
-      "modifyTitle": "《球你别说了》拉塞尔被裁！上海外援洗牌",
-      "presenters": "贾磊 王冠证 马健",
-      "matchInfo": {},
-      "nodes": [
-        {
-          "pID": "970186069",
-          "name": "引援难！马健：联赛依赖外援能力 资金制度却限制人选"
-        },
-        {
-          "pID": "969913045",
-          "name": "贾磊 王冠证 马健"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000590383",
-      "pID": "970013747",
+      "mgdbId": "120000590381",
+      "pID": "970013853",
       "title": "亚冠精英联赛阶段",
-      "keyword": "12月07日21:45",
+      "keyword": "12月08日00:00",
       "sportItemId": "1",
       "matchStatus": "1",
-      "matchField": "棉农球场",
+      "matchField": "穆罕默德·本·法赫德王子球场",
       "competitionName": "亚冠精英",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590383/202608190636_849597_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590381/202608190636_243368_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/1000000012261060873b.png",
-      "pkInfoTitle": "塔什干棉农 vs 大不里士拖拉机",
+      "pkInfoTitle": "卡迪西亚 vs 撒马尔",
       "modifyTitle": "亚冠精英联赛阶段",
-      "presenters": "李霄",
+      "presenters": "孙雨轩",
       "matchInfo": {
-        "time": "12月07日21:45"
+        "time": "12月08日00:00"
       },
       "nodes": [
         {
-          "pID": "970013747",
-          "name": "李霄"
+          "pID": "970013853",
+          "name": "孙雨轩"
         },
         {
-          "pID": "970013766",
+          "pID": "970013876",
           "name": "赛场原声"
         },
         {
-          "pID": "970025659",
+          "pID": "970025719",
           "name": "智能解说"
         }
       ]
     },
     {
       "mgdbId": "120000590382",
-      "pID": "120000590382",
-      "title": "迪拜祈祷 vs 吉达联合",
-      "keyword": "12月07日23:45",
-      "sportItemId": "",
-      "matchStatus": "0",
-      "matchField": "",
+      "pID": "970013956",
+      "title": "亚冠精英联赛阶段",
+      "keyword": "12月08日00:00",
+      "sportItemId": "1",
+      "matchStatus": "1",
+      "matchField": "扎比尔体育场",
       "competitionName": "亚冠精英",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/trans_img/2025/09/16/11005/0d40275fc35c4983995fbecf8e00f779/0d40275fc35c4983995fbecf8e00f779_H169_P1080_WEBP.webp",
-      "competitionLogo": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000590382/376554_H169_sc.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/1000000012261060873b.png",
       "pkInfoTitle": "迪拜祈祷 vs 吉达联合",
-      "modifyTitle": "迪拜祈祷 vs 吉达联合",
-      "presenters": "",
+      "modifyTitle": "亚冠精英联赛阶段",
+      "presenters": "张昊泽",
       "matchInfo": {
-        "time": "12月07日23:45"
+        "time": "12月08日00:00"
       },
       "nodes": [
         {
@@ -1698,6 +65,953 @@
           "name": "智能解说"
         }
       ]
+    },
+    {
+      "mgdbId": "120000603808",
+      "pID": "970179077",
+      "title": "韩国首尔站 25分钟版",
+      "keyword": "12月08日00:05",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "短道速滑世界巡回赛",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
+      "pkInfoTitle": "韩国首尔站 25分钟版",
+      "modifyTitle": "短道速滑世界巡回赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日00:05"
+      },
+      "nodes": [
+        {
+          "pID": "970179077",
+          "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603810",
+      "pID": "970179251",
+      "title": "日本带广站 1",
+      "keyword": "12月08日00:05",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "速度滑冰世界杯",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png",
+      "pkInfoTitle": "日本带广站 1",
+      "modifyTitle": "速度滑冰世界杯",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日00:05"
+      },
+      "nodes": [
+        {
+          "pID": "970179251",
+          "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000584762",
+      "pID": "970010320",
+      "title": "意甲联赛",
+      "keyword": "12月08日01:30",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "皮埃路易吉·彭佐体育场",
+      "competitionName": "意甲",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584762/202607231653_998270_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
+      "pkInfoTitle": "威尼斯 vs 萨索洛",
+      "modifyTitle": "意甲联赛",
+      "presenters": "吴奕博",
+      "matchInfo": {
+        "time": "12月08日01:30"
+      },
+      "nodes": [
+        {
+          "pID": "970010320",
+          "name": "吴奕博"
+        },
+        {
+          "pID": "970010293",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000590379",
+      "pID": "970014278",
+      "title": "亚冠精英联赛阶段",
+      "keyword": "12月08日02:15",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "贾西姆·本·哈马德球场",
+      "competitionName": "亚冠精英",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590379/202608190636_271274_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/1000000012261060873b.png",
+      "pkInfoTitle": "萨德 vs 巴格达空军",
+      "modifyTitle": "亚冠精英联赛阶段",
+      "presenters": "石庆圣",
+      "matchInfo": {
+        "time": "12月08日02:15"
+      },
+      "nodes": [
+        {
+          "pID": "970014278",
+          "name": "石庆圣"
+        },
+        {
+          "pID": "970014355",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000590380",
+      "pID": "970014419",
+      "title": "亚冠精英联赛阶段",
+      "keyword": "12月08日02:15",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "王國體育館",
+      "competitionName": "亚冠精英",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000590380/353254_H169_sc.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/1000000012261060873b.png",
+      "pkInfoTitle": "利雅得新月 vs 艾因",
+      "modifyTitle": "亚冠精英联赛阶段",
+      "presenters": "兰子非",
+      "matchInfo": {
+        "time": "12月08日02:15"
+      },
+      "nodes": [
+        {
+          "pID": "970014419",
+          "name": "兰子非"
+        },
+        {
+          "pID": "970014493",
+          "name": "赛场原声"
+        },
+        {
+          "pID": "970025919",
+          "name": "智能解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000590384",
+      "pID": "970014132",
+      "title": "亚冠精英联赛阶段",
+      "keyword": "12月08日02:15",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "巴斯拉国际体育场",
+      "competitionName": "亚冠精英",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590384/202608190636_330419_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/1000000012261060873b.png",
+      "pkInfoTitle": "德黑兰独立 vs 费尔干纳油工",
+      "modifyTitle": "亚冠精英联赛阶段",
+      "presenters": "李霄",
+      "matchInfo": {
+        "time": "12月08日02:15"
+      },
+      "nodes": [
+        {
+          "pID": "970014132",
+          "name": "李霄"
+        },
+        {
+          "pID": "970014159",
+          "name": "赛场原声"
+        },
+        {
+          "pID": "970025943",
+          "name": "智能解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000600787",
+      "pID": "970017171",
+      "title": "足总杯第二轮",
+      "keyword": "12月08日03:30",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "奈瑟莫尔公园球场",
+      "competitionName": "足总杯",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600787/202612042124_716385_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/1/10/1000000004951064ccd7.png",
+      "pkInfoTitle": "吉塞利 vs 诺茨郡",
+      "modifyTitle": "足总杯第二轮",
+      "presenters": "洪宇青",
+      "matchInfo": {
+        "time": "12月08日03:30"
+      },
+      "nodes": [
+        {
+          "pID": "970017171",
+          "name": "洪宇青"
+        },
+        {
+          "pID": "970017152",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000584770",
+      "pID": "970010253",
+      "title": "意甲联赛",
+      "keyword": "12月08日03:45",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "弗朗基球场",
+      "competitionName": "意甲",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584770/154483_H169_sc.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
+      "pkInfoTitle": "佛罗伦萨 vs 卡利亚里",
+      "modifyTitle": "意甲联赛",
+      "presenters": "张昊泽",
+      "matchInfo": {
+        "time": "12月08日03:45"
+      },
+      "nodes": [
+        {
+          "pID": "970010253",
+          "name": "张昊泽"
+        },
+        {
+          "pID": "970010164",
+          "name": "赛场原声"
+        },
+        {
+          "pID": "970052704",
+          "name": "智能解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000586325",
+      "pID": "970010753",
+      "title": "西甲联赛",
+      "keyword": "12月08日04:00",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "皮斯胡安球场",
+      "competitionName": "西甲",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586325/529343_H169_sc.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
+      "pkInfoTitle": "塞维利亚 vs 马拉加",
+      "modifyTitle": "西甲联赛",
+      "presenters": "孙雨轩",
+      "matchInfo": {
+        "time": "12月08日04:00"
+      },
+      "nodes": [
+        {
+          "pID": "970010753",
+          "name": "孙雨轩"
+        },
+        {
+          "pID": "970010793",
+          "name": "赛场原声"
+        },
+        {
+          "pID": "970051004",
+          "name": "智能解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000601899",
+      "pID": "970023033",
+      "title": "解锁播时任务 赢万份会员+限量周边",
+      "keyword": "12月08日08:00",
+      "sportItemId": "5",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "UFC格斗马拉松",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png",
+      "pkInfoTitle": "解锁播时任务 赢万份会员+限量周边",
+      "modifyTitle": "UFC格斗马拉松：解锁播时任务 万份会员+限量周边送不停",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日08:00"
+      },
+      "nodes": [
+        {
+          "pID": "970023033",
+          "name": "格斗马拉松"
+        },
+        {
+          "pID": "969324404",
+          "name": "薅羊毛攻略"
+        },
+        {
+          "pID": "969788373",
+          "name": "格斗马拉松"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000602843",
+      "pID": "970055269",
+      "title": "NBA常规赛",
+      "keyword": "12月08日08:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "盖恩布里奇体育馆",
+      "competitionName": "NBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUFIJO1437.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
+      "pkInfoTitle": "热火VS步行者",
+      "modifyTitle": "NBA常规赛",
+      "presenters": "蔡凯臣 曾令旭 季孟年",
+      "matchInfo": {
+        "time": "12月08日08:00"
+      },
+      "nodes": [
+        {
+          "pID": "970055269",
+          "name": "蔡凯臣 曾令旭 季孟年"
+        },
+        {
+          "pID": "970055232",
+          "name": "英文原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002641",
+      "pID": "969920673",
+      "title": "咪咕体育日报 第265期",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "咪咕体育日报",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/10/7/100000001233106a7b6e.png",
+      "modifyTitle": "咪咕体育日报 第265期",
+      "presenters": "",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "969920673",
+          "name": "咪咕体育日报 第265期"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000602844",
+      "pID": "970055398",
+      "title": "NBA常规赛",
+      "keyword": "12月08日08:30",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "丰业银行球馆",
+      "competitionName": "NBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUFIPL1E5Q.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
+      "pkInfoTitle": "黄蜂VS猛龙",
+      "modifyTitle": "NBA常规赛",
+      "presenters": "张泽欣",
+      "matchInfo": {
+        "time": "12月08日08:30"
+      },
+      "nodes": [
+        {
+          "pID": "970055398",
+          "name": "张泽欣"
+        },
+        {
+          "pID": "970055444",
+          "name": "英文原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000602845",
+      "pID": "970055707",
+      "title": "NBA常规赛",
+      "keyword": "12月08日09:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "冰沙国王中心",
+      "competitionName": "NBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUFIUR2PG3.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
+      "pkInfoTitle": "勇士VS鹈鹕",
+      "modifyTitle": "NBA常规赛",
+      "presenters": "李天宇 于德豪 郭维盛 董倡硕",
+      "matchInfo": {
+        "time": "12月08日09:00"
+      },
+      "nodes": [
+        {
+          "pID": "970055707",
+          "name": "李天宇 于德豪 郭维盛"
+        },
+        {
+          "pID": "970055735",
+          "name": "董倡硕"
+        },
+        {
+          "pID": "970055780",
+          "name": "英文原声"
+        },
+        {
+          "pID": "970078633",
+          "name": "智能字幕"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000602846",
+      "pID": "970055540",
+      "title": "NBA常规赛",
+      "keyword": "12月08日09:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "联合中心球馆",
+      "competitionName": "NBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUFJ1U7EOU.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
+      "pkInfoTitle": "篮网VS公牛",
+      "modifyTitle": "NBA常规赛",
+      "presenters": "姜帆 闫宇峰 秋童",
+      "matchInfo": {
+        "time": "12月08日09:00"
+      },
+      "nodes": [
+        {
+          "pID": "970055540",
+          "name": "姜帆 闫宇峰 秋童"
+        },
+        {
+          "pID": "970055569",
+          "name": "英文原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603005",
+      "pID": "969943140",
+      "title": "中国传承足球明星联赛",
+      "keyword": "12月08日10:00",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "中国传承足球明星联赛",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
+      "pkInfoTitle": "佛山传承足球队vs广东嘉瀚科技明星队",
+      "modifyTitle": "中国传承足球明星联赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日10:00"
+      },
+      "nodes": [
+        {
+          "pID": "969943140",
+          "name": "解说"
+        },
+        {
+          "pID": "969943200",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603006",
+      "pID": "969943224",
+      "title": "中国传承足球明星联赛",
+      "keyword": "12月08日10:00",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "中国传承足球明星联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603006/202611301706_266352_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
+      "pkInfoTitle": "陕西佳鑫伟业足球队vs青岛海浪明星联足球队",
+      "modifyTitle": "中国传承足球明星联赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日10:00"
+      },
+      "nodes": [
+        {
+          "pID": "969943224",
+          "name": "解说"
+        },
+        {
+          "pID": "969943232",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603635",
+      "pID": "970049945",
+      "title": "精彩回顾：兹维列夫 vs 索内戈",
+      "keyword": "12月08日12:00",
+      "sportItemId": "9",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "美国网球公开赛",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUEB2NE06R.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg",
+      "pkInfoTitle": "精彩回顾：兹维列夫 vs 索内戈",
+      "modifyTitle": "2026美国网球公开赛男单第一轮精彩回顾：兹维列夫 vs 索内戈",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日12:00"
+      },
+      "nodes": [
+        {
+          "pID": "970049945",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603007",
+      "pID": "969943269",
+      "title": "中国传承足球明星联赛",
+      "keyword": "12月08日14:00",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "中国传承足球明星联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603007/202611301707_897565_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
+      "pkInfoTitle": "广西传承明星足球队vs云南省昆明凤凰橡胶足球队",
+      "modifyTitle": "中国传承足球明星联赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日14:00"
+      },
+      "nodes": [
+        {
+          "pID": "969943269",
+          "name": "解说"
+        },
+        {
+          "pID": "969943296",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603023",
+      "pID": "969943308",
+      "title": "中国传承足球明星联赛",
+      "keyword": "12月08日14:00",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "中国传承足球明星联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603023/202611301708_156261_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
+      "pkInfoTitle": "山东泰山传承足球队vs深圳传承明星足球队",
+      "modifyTitle": "中国传承足球明星联赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日14:00"
+      },
+      "nodes": [
+        {
+          "pID": "969943308",
+          "name": "解说"
+        },
+        {
+          "pID": "969943333",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603809",
+      "pID": "970179107",
+      "title": "荷兰海伦芬站 1",
+      "keyword": "12月08日15:30",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "速度滑冰世界杯",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png",
+      "pkInfoTitle": "荷兰海伦芬站 1",
+      "modifyTitle": "速度滑冰世界杯",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日15:30"
+      },
+      "nodes": [
+        {
+          "pID": "970179107",
+          "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603024",
+      "pID": "969943772",
+      "title": "中国传承足球明星联赛",
+      "keyword": "12月08日16:00",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "中国传承足球明星联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603024/202611301709_443591_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
+      "pkInfoTitle": "北京老男孩足球队vs湖北思翰传承足球队",
+      "modifyTitle": "中国传承足球明星联赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日16:00"
+      },
+      "nodes": [
+        {
+          "pID": "969943772",
+          "name": "解说"
+        },
+        {
+          "pID": "969943799",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603025",
+      "pID": "969943819",
+      "title": "中国传承足球明星联赛",
+      "keyword": "12月08日16:00",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "中国传承足球明星联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603025/202611301659_834334_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
+      "pkInfoTitle": "辽宁足球明星队vs广州传承明星队",
+      "modifyTitle": "中国传承足球明星联赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日16:00"
+      },
+      "nodes": [
+        {
+          "pID": "969943819",
+          "name": "解说"
+        },
+        {
+          "pID": "969943836",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603455",
+      "pID": "970023115",
+      "title": "天津vs吉林",
+      "keyword": "12月08日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBDL",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png",
+      "pkInfoTitle": "天津vs吉林",
+      "modifyTitle": "CBDL海城赛区",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970023115",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603483",
+      "pID": "970023349",
+      "title": "宁波vs浙证",
+      "keyword": "12月08日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBDL",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png",
+      "pkInfoTitle": "宁波vs浙证",
+      "modifyTitle": "CBDL永城赛区",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970023349",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603636",
+      "pID": "970049961",
+      "title": "精彩回顾：霍达尔 vs 布云朝克特",
+      "keyword": "12月08日18:00",
+      "sportItemId": "9",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "美国网球公开赛",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUEB6BVTOG.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg",
+      "pkInfoTitle": "精彩回顾：霍达尔 vs 布云朝克特",
+      "modifyTitle": "2026美国网球公开赛男单第一轮精彩回顾：霍达尔 vs 布云朝克特",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970049961",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002678",
+      "pID": "970117400",
+      "title": "徐铭辰、侯英超、程靖淇前瞻总决赛",
+      "keyword": "12月08日18:00",
+      "sportItemId": "7",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "WTT",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png",
+      "pkInfoTitle": "徐铭辰、侯英超、程靖淇前瞻总决赛",
+      "modifyTitle": "WTT香港总决赛乒乓观察室",
+      "presenters": "徐铭辰 侯英超 程靖淇",
+      "matchInfo": {
+        "time": "12月08日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970117400",
+          "name": "徐铭辰 侯英超 程靖淇"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603026",
+      "pID": "969943592",
+      "title": "中国传承足球明星联赛",
+      "keyword": "12月08日19:00",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "中国传承足球明星联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603026/202611301710_489662_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
+      "pkInfoTitle": "上海老甲A明星足球队vs四川兴元传承明星队",
+      "modifyTitle": "中国传承足球明星联赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日19:00"
+      },
+      "nodes": [
+        {
+          "pID": "969943592",
+          "name": "解说"
+        },
+        {
+          "pID": "969943637",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603391",
+      "pID": "970014851",
+      "title": "亚足联U20亚洲杯抽签仪式",
+      "keyword": "12月08日19:00",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "U20亚洲杯",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUCM8VEH3T.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/2/21/10000000101810691f41.png",
+      "pkInfoTitle": "亚足联U20亚洲杯抽签仪式",
+      "modifyTitle": "U20亚洲杯",
+      "presenters": "涂远",
+      "matchInfo": {
+        "time": "12月08日19:00"
+      },
+      "nodes": [
+        {
+          "pID": "970014851",
+          "name": "涂远"
+        },
+        {
+          "pID": "970014881",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603494",
+      "pID": "970023242",
+      "title": "青岛vs山西",
+      "keyword": "12月08日19:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBDL",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png",
+      "pkInfoTitle": "青岛vs山西",
+      "modifyTitle": "CBDL衡水赛区",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日19:00"
+      },
+      "nodes": [
+        {
+          "pID": "970023242",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000600450",
+      "pID": "969324208",
+      "title": "WCBA常规赛B组",
+      "keyword": "12月08日19:30",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "WCBA",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600450/202611091827_934369_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
+      "pkInfoTitle": "北京首钢 VS 贵州三力",
+      "modifyTitle": "WCBA常规赛B组",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日19:30"
+      },
+      "nodes": [
+        {
+          "pID": "969324208",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000593866",
+      "pID": "970172709",
+      "title": "CBA常规赛第11轮",
+      "keyword": "12月08日19:35",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "山东高速篮球馆",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUD78KMTCC.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
+      "pkInfoTitle": "山东高速vs浙江浙商证券",
+      "modifyTitle": "CBA常规赛第11轮",
+      "presenters": "杨健 曾令旭 霍楠 郭知昊 王新通",
+      "matchInfo": {
+        "time": "12月08日19:35"
+      },
+      "nodes": [
+        {
+          "pID": "970172709",
+          "name": "杨健 曾令旭 霍楠"
+        },
+        {
+          "pID": "970172738",
+          "name": "赛场原声"
+        },
+        {
+          "pID": "970172960",
+          "name": "郭知昊"
+        },
+        {
+          "pID": "970173083",
+          "name": "王新通"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603456",
+      "pID": "970023145",
+      "title": "北京vs北控",
+      "keyword": "12月08日20:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBDL",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png",
+      "pkInfoTitle": "北京vs北控",
+      "modifyTitle": "CBDL海城赛区",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日20:00"
+      },
+      "nodes": [
+        {
+          "pID": "970023145",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603485",
+      "pID": "970023373",
+      "title": "福建vs上海",
+      "keyword": "12月08日20:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBDL",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png",
+      "pkInfoTitle": "福建vs上海",
+      "modifyTitle": "CBDL永城赛区",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日20:00"
+      },
+      "nodes": [
+        {
+          "pID": "970023373",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002682",
+      "title": "展望洛奥混团：各队夺冠概率几何?",
+      "sportItemId": "7",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "乒乓狂想",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUEAO549C0.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI05TB63NC.png",
+      "pkInfoTitle": "展望洛奥混团：各队夺冠概率几何?",
+      "modifyTitle": "《乒乓狂想》第3期",
+      "presenters": "",
+      "matchInfo": {},
+      "nodes": []
     }
   ]
 }
