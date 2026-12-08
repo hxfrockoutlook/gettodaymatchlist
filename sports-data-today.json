@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-08 12:31:41",
+  "updateTime": "2026-12-08 13:02:16",
   "data": [
     {
       "mgdbId": "120000590381",
@@ -303,38 +303,6 @@
       ]
     },
     {
-      "mgdbId": "120000601899",
-      "pID": "970023033",
-      "title": "解锁播时任务 赢万份会员+限量周边",
-      "keyword": "12月08日08:00",
-      "sportItemId": "5",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "UFC格斗马拉松",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png",
-      "pkInfoTitle": "解锁播时任务 赢万份会员+限量周边",
-      "modifyTitle": "UFC格斗马拉松：解锁播时任务 万份会员+限量周边送不停",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月08日08:00"
-      },
-      "nodes": [
-        {
-          "pID": "970023033",
-          "name": "格斗马拉松"
-        },
-        {
-          "pID": "969324404",
-          "name": "薅羊毛攻略"
-        },
-        {
-          "pID": "969788373",
-          "name": "格斗马拉松"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000602843",
       "pID": "970197697",
       "title": "NBA常规赛",
@@ -452,7 +420,7 @@
     },
     {
       "mgdbId": "120000602845",
-      "pID": "970196114",
+      "pID": "970200653",
       "title": "NBA常规赛",
       "keyword": "12月08日09:00",
       "sportItemId": "2",
@@ -475,6 +443,14 @@
         {
           "pID": "970200507",
           "name": "全场回放（李天宇、于德豪、郭维盛、魏欣怡）"
+        },
+        {
+          "pID": "970200652",
+          "name": "全场回放（董倡硕）"
+        },
+        {
+          "pID": "970200657",
+          "name": "全场回放（英文原声）"
         },
         {
           "pID": "970195657",
@@ -561,12 +537,8 @@
       },
       "nodes": [
         {
-          "pID": "969943140",
-          "name": "解说"
-        },
-        {
-          "pID": "969943200",
-          "name": "赛场原声"
+          "pID": "970201146",
+          "name": "全场回放"
         }
       ]
     },
@@ -619,6 +591,38 @@
         {
           "pID": "970049945",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000601899",
+      "pID": "970023033",
+      "title": "解锁播时任务 赢万份会员+限量周边",
+      "keyword": "12月08日12:30",
+      "sportItemId": "5",
+      "matchStatus": "1",
+      "matchField": "",
+      "competitionName": "UFC格斗马拉松",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png",
+      "pkInfoTitle": "解锁播时任务 赢万份会员+限量周边",
+      "modifyTitle": "UFC格斗马拉松：解锁播时任务 万份会员+限量周边送不停",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日12:30"
+      },
+      "nodes": [
+        {
+          "pID": "970023033",
+          "name": "格斗马拉松"
+        },
+        {
+          "pID": "969324404",
+          "name": "薅羊毛攻略"
+        },
+        {
+          "pID": "969788373",
+          "name": "格斗马拉松"
         }
       ]
     },
@@ -755,6 +759,30 @@
         {
           "pID": "969943836",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603004",
+      "pID": "969926606",
+      "title": "NBA精彩重播：勇士vs鹈鹕",
+      "keyword": "12月08日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCTT7LNHA.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：勇士vs鹈鹕",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "李天宇 于德豪 郭维盛",
+      "matchInfo": {
+        "time": "12月08日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "969926606",
+          "name": "李天宇 于德豪 郭维盛"
         }
       ]
     },
