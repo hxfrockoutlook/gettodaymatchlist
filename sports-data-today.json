@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-08 10:31:37",
+  "updateTime": "2026-12-08 11:01:40",
   "data": [
     {
       "mgdbId": "120000590381",
@@ -336,14 +336,14 @@
     },
     {
       "mgdbId": "120000602843",
-      "pID": "970055269",
+      "pID": "970197697",
       "title": "NBA常规赛",
       "keyword": "12月08日08:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "盖恩布里奇体育馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVBGUJ2TFG.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCBIRG5JN.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "热火VS步行者",
       "modifyTitle": "NBA常规赛",
@@ -353,16 +353,28 @@
       },
       "nodes": [
         {
-          "pID": "970055269",
-          "name": "蔡凯臣 曾令旭 季孟年"
+          "pID": "970197697",
+          "name": "全场集锦"
         },
         {
-          "pID": "970055398",
-          "name": "同看黄蜂vs猛龙"
+          "pID": "970197747",
+          "name": "全场回放（英文原声）"
         },
         {
-          "pID": "970055232",
-          "name": "英文原声"
+          "pID": "970194122",
+          "name": "第一节"
+        },
+        {
+          "pID": "970194630",
+          "name": "第二节"
+        },
+        {
+          "pID": "970196111",
+          "name": "第三节"
+        },
+        {
+          "pID": "970197381",
+          "name": "第四节"
         }
       ]
     },
@@ -409,12 +421,12 @@
           "name": "张泽欣"
         },
         {
-          "pID": "970055269",
-          "name": "同看热火vs步行者"
+          "pID": "970055444",
+          "name": "英文原声"
         },
         {
           "pID": "970055444",
-          "name": "英文原声"
+          "name": "英��原声"
         }
       ]
     },
@@ -1004,6 +1016,102 @@
       "presenters": "",
       "matchInfo": {},
       "nodes": []
+    },
+    {
+      "mgdbId": "120000590479",
+      "pID": "120000590479",
+      "title": "巴格达警察 vs 东孟加拉",
+      "keyword": "12月08日23:45",
+      "sportItemId": "",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "亚冠二级",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/trans_img/2025/08/20/11005/4fdb7da0c1e842bb8acaa4f2c8413162/4fdb7da0c1e842bb8acaa4f2c8413162_H169_P1080_WEBP.webp",
+      "competitionLogo": "",
+      "pkInfoTitle": "巴格达警察 vs 东孟加拉",
+      "modifyTitle": "巴格达警察 vs 东孟加拉",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日23:45"
+      },
+      "nodes": [
+        {
+          "pID": "970017299",
+          "name": "鹿中原"
+        },
+        {
+          "pID": "970017276",
+          "name": "赛场原声"
+        },
+        {
+          "pID": "970026025",
+          "name": "智能解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000590480",
+      "pID": "120000590480",
+      "title": "侯赛因 vs 锡卜",
+      "keyword": "12月08日23:45",
+      "sportItemId": "",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "亚冠二级",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/trans_img/2025/08/20/11005/4fdb7da0c1e842bb8acaa4f2c8413162/4fdb7da0c1e842bb8acaa4f2c8413162_H169_P1080_WEBP.webp",
+      "competitionLogo": "",
+      "pkInfoTitle": "侯赛因 vs 锡卜",
+      "modifyTitle": "侯赛因 vs 锡卜",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日23:45"
+      },
+      "nodes": [
+        {
+          "pID": "970017229",
+          "name": "张天翼"
+        },
+        {
+          "pID": "970017215",
+          "name": "赛场原声"
+        },
+        {
+          "pID": "970026053",
+          "name": "智能解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000590378",
+      "pID": "120000590378",
+      "title": "加拉法 vs 利雅得胜利",
+      "keyword": "12月08日23:45",
+      "sportItemId": "",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "亚冠精英",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/trans_img/2025/09/16/11005/0d40275fc35c4983995fbecf8e00f779/0d40275fc35c4983995fbecf8e00f779_H169_P1080_WEBP.webp",
+      "competitionLogo": "",
+      "pkInfoTitle": "加拉法 vs 利雅得胜利",
+      "modifyTitle": "加拉法 vs 利雅得胜利",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日23:45"
+      },
+      "nodes": [
+        {
+          "pID": "970014582",
+          "name": "涂远"
+        },
+        {
+          "pID": "970014623",
+          "name": "赛场原声"
+        },
+        {
+          "pID": "970025993",
+          "name": "智能解说"
+        }
+      ]
     }
   ]
 }
