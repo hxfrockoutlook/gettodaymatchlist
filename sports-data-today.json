@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-09 00:02:15",
+  "updateTime": "2026-12-09 00:31:58",
   "data": [
     {
       "mgdbId": "120000590378",
@@ -104,7 +104,7 @@
       "title": "顶级赛事-围棋",
       "keyword": "12月09日00:05",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "中国围棋协会系列赛事",
       "padImg": "",
@@ -128,7 +128,7 @@
       "title": "日本带广站 2",
       "keyword": "12月09日00:05",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "速度滑冰世界杯",
       "padImg": "",
@@ -1131,6 +1131,10 @@
         {
           "pID": "970209172",
           "name": "智能解说"
+        },
+        {
+          "pID": "970173253",
+          "name": "蔡��臣"
         }
       ]
     },
