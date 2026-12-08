@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-08 16:31:42",
+  "updateTime": "2026-12-08 17:02:06",
   "data": [
     {
       "mgdbId": "120000590381",
@@ -242,7 +242,7 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584770/398559_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "佛罗伦萨 vs 卡利亚里",
-      "modifyTitle": "意甲��赛",
+      "modifyTitle": "意甲联赛",
       "presenters": "张昊泽",
       "matchInfo": {
         "time": "12月08日03:45"
@@ -610,11 +610,7 @@
       "nodes": [
         {
           "pID": "970206031",
-          "name": "全场回放"
-        },
-        {
-          "pID": "970206085",
-          "name": "全场回放"
+          "name": "全场回放（官方解说）"
         }
       ]
     },
@@ -637,12 +633,8 @@
       },
       "nodes": [
         {
-          "pID": "969943308",
-          "name": "解说"
-        },
-        {
-          "pID": "969943333",
-          "name": "赛场原声"
+          "pID": "970206509",
+          "name": "全场回放"
         }
       ]
     },
@@ -1060,6 +1052,30 @@
         {
           "pID": "970201963",
           "name": "刘国正 徐晨皓 周冠达"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603950",
+      "pID": "970206104",
+      "title": "中国上海站 25分钟版",
+      "keyword": "12月08日21:03",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "短道速滑世界巡回赛",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
+      "pkInfoTitle": "中国上海站 25分钟版",
+      "modifyTitle": "短道速滑世界巡回赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月08日21:03"
+      },
+      "nodes": [
+        {
+          "pID": "970206104",
+          "name": "解说"
         }
       ]
     },
