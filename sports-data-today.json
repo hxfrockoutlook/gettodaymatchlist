@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-09 19:02:17",
+  "updateTime": "2026-12-09 19:32:13",
   "data": [
     {
       "mgdbId": "120000590378",
@@ -549,27 +549,23 @@
       },
       "nodes": [
         {
-          "pID": "969944014",
-          "name": "解说"
-        },
-        {
-          "pID": "969944039",
-          "name": "赛场原声"
+          "pID": "970236560",
+          "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000603746",
       "pID": "970208515",
-      "title": "国羽男双德比！陈雨菲取得开门红",
+      "title": "凤凰组合出战！陈雨菲取得开门红",
       "keyword": "12月09日16:30",
       "sportItemId": "6",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/780082FMNEL6.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78008FVKS2V2.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "国羽男双德比！陈雨菲取得开门红",
+      "pkInfoTitle": "凤凰组合出战！陈雨菲取得开门红",
       "modifyTitle": "BWF世界巡回赛总决赛第一日：晚间梁王PK一百分 圣坛组合零封取胜",
       "presenters": "刘雨辰 高昉洁 鸿昆 孙宁智 轩子博 杨妮娜",
       "matchInfo": {
@@ -681,8 +677,8 @@
       },
       "nodes": [
         {
-          "pID": "970023268",
-          "name": "赛场原声"
+          "pID": "970236784",
+          "name": "26/27赛季CBDL衡水赛区第6轮全场回放：江苏vs青岛（赛场原声）"
         }
       ]
     },
@@ -737,12 +733,20 @@
       },
       "nodes": [
         {
+          "pID": "970236375",
+          "name": "王楚钦/孙颖莎集锦"
+        },
+        {
           "pID": "970119778",
           "name": "周冠达 侯英超 程靖淇"
         },
         {
           "pID": "970119834",
           "name": "赛场原声"
+        },
+        {
+          "pID": "970119859",
+          "name": "英文解说"
         },
         {
           "pID": "970195423",
@@ -892,7 +896,7 @@
     },
     {
       "mgdbId": "120000603029",
-      "pID": "969944014",
+      "pID": "969943978",
       "title": "中国传承足球明星联赛",
       "keyword": "12月09日19:00",
       "sportItemId": "1",
@@ -908,10 +912,6 @@
         "time": "12月09日19:00"
       },
       "nodes": [
-        {
-          "pID": "969944014",
-          "name": "解说"
-        },
         {
           "pID": "969943978",
           "name": "解说"
@@ -980,7 +980,7 @@
       "title": "WCBA常规赛A组",
       "keyword": "12月09日19:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUDFSO9VAF.jpg",
@@ -1008,7 +1008,7 @@
       "title": "WCBA常规赛A组",
       "keyword": "12月09日19:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUD85D3P09.png",
@@ -1036,7 +1036,7 @@
       "title": "WCBA常规赛A组",
       "keyword": "12月09日19:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/07/77VUDHFOCI51.jpg",
@@ -1064,7 +1064,7 @@
       "title": "CBA常规赛第11轮",
       "keyword": "12月09日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "义乌梅湖体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA74HANE3.jpg",
@@ -1079,6 +1079,14 @@
         {
           "pID": "970173101",
           "name": "吴博文"
+        },
+        {
+          "pID": "970173778",
+          "name": "同看上海vs山西"
+        },
+        {
+          "pID": "970173582",
+          "name": "同看四川vs广东"
         },
         {
           "pID": "970173154",
@@ -1100,7 +1108,7 @@
       "title": "CBA常规赛第11轮",
       "keyword": "12月09日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "龙华文体中心综合馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA77BJ7F9.jpg",
@@ -1117,6 +1125,14 @@
           "name": "王冠证"
         },
         {
+          "pID": "970173582",
+          "name": "同看四川vs广东"
+        },
+        {
+          "pID": "970173778",
+          "name": "同看上海vs山西"
+        },
+        {
           "pID": "970173237",
           "name": "赛场原声"
         }
@@ -1128,7 +1144,7 @@
       "title": "CBA常规赛第11轮",
       "keyword": "12月09日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "国家奥林匹克体育中心体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVAI385OCA.png",
@@ -1143,6 +1159,10 @@
         {
           "pID": "970173253",
           "name": "蔡凯臣"
+        },
+        {
+          "pID": "970173778",
+          "name": "同看上海vs山西"
         },
         {
           "pID": "970173292",
@@ -1181,6 +1201,14 @@
           "name": "连睿 丁彦雨航 周鹏"
         },
         {
+          "pID": "970173778",
+          "name": "同看上海vs山西"
+        },
+        {
+          "pID": "970173582",
+          "name": "同看四川vs广东"
+        },
+        {
           "pID": "970173360",
           "name": "广州主队"
         },
@@ -1200,7 +1228,7 @@
       "title": "CBA常规赛第11轮",
       "keyword": "12月09日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "青岛国信体育中心钻石体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA768TH8P.jpg",
@@ -1215,6 +1243,10 @@
         {
           "pID": "970173705",
           "name": "孙博 闫宇峰"
+        },
+        {
+          "pID": "970173778",
+          "name": "同看上海vs山西"
         },
         {
           "pID": "970173430",
@@ -1236,7 +1268,7 @@
       "title": "CBA常规赛第11轮",
       "keyword": "12月09日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "上海体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVAGV8I264.png",
@@ -1251,6 +1283,10 @@
         {
           "pID": "970173778",
           "name": "李天宇 于德豪 陈正昊"
+        },
+        {
+          "pID": "970173582",
+          "name": "同看四川vs广东"
         },
         {
           "pID": "970173530",
@@ -1272,7 +1308,7 @@
       "title": "CBA常规赛第11轮",
       "keyword": "12月09日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "温江区体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA36M04C2.jpg",
@@ -1287,6 +1323,14 @@
         {
           "pID": "970173582",
           "name": "吕程 曾令旭"
+        },
+        {
+          "pID": "970173778",
+          "name": "同看上海vs山西"
+        },
+        {
+          "pID": "970173327",
+          "name": "同看广州vs新疆"
         },
         {
           "pID": "970173599",
