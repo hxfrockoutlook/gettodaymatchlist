@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-09 11:02:23",
+  "updateTime": "2026-12-09 11:31:59",
   "data": [
     {
       "mgdbId": "120000590378",
@@ -132,7 +132,7 @@
     },
     {
       "mgdbId": "120000589579",
-      "pID": "970219176",
+      "pID": "970220678",
       "title": "NBANBA杯",
       "keyword": "12月09日08:00",
       "sportItemId": "2",
@@ -148,6 +148,14 @@
         "time": "12月09日08:00"
       },
       "nodes": [
+        {
+          "pID": "970220678",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970220566",
+          "name": "全场回放（庄宁宇,于德豪,陈正昊,王羽希）"
+        },
         {
           "pID": "970220400",
           "name": "全场回放（英文原声）"
@@ -252,29 +260,29 @@
     },
     {
       "mgdbId": "120000603746",
-      "pID": "970208426",
+      "pID": "970208407",
       "title": "国羽德比！梁王PK一百分 陈雨菲领衔",
       "keyword": "12月09日09:30",
       "sportItemId": "6",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78009DJ5T2N0.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78009M81JQBL.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
       "pkInfoTitle": "国羽德比！梁王PK一百分 陈雨菲领衔",
       "modifyTitle": "BWF世界巡回赛总决赛第一日：国羽德比！梁王PK一百分 陈雨菲领衔",
-      "presenters": "余博洋 杨妮娜 刘雨辰 高昉洁 鸿昆 王政 轩子博 孙宁智 朱胤丞",
+      "presenters": "王政 杨妮娜 刘雨辰 高昉洁 鸿昆 轩子博 孙宁智 朱胤丞 余博洋",
       "matchInfo": {
         "time": "12月09日09:30"
       },
       "nodes": [
         {
-          "pID": "970208426",
-          "name": "安洗莹VS因达农"
+          "pID": "970208407",
+          "name": "刘圣书/谭宁VS许尹鏸/林芝昀"
         },
         {
-          "pID": "970208560",
-          "name": "渡边勇大/田口真彩VS古贺辉/斋藤夏"
+          "pID": "970208503",
+          "name": "法汉VS赖浩俊"
         },
         {
           "pID": "970118945",
@@ -297,14 +305,6 @@
           "name": "智能字幕"
         },
         {
-          "pID": "970208437",
-          "name": "保木卓朗/小林优吾VS本·莱恩/文迪"
-        },
-        {
-          "pID": "970208357",
-          "name": "福岛由纪/松本麻佑VS加夫列拉/斯蒂法尼"
-        },
-        {
           "pID": "970208515",
           "name": "刘雨辰 高昉洁 鸿昆"
         },
@@ -321,10 +321,6 @@
           "name": "王祉怡VS宫崎友花"
         },
         {
-          "pID": "970208407",
-          "name": "刘圣书/谭宁VS许尹鏸/林芝昀"
-        },
-        {
           "pID": "970208476",
           "name": "岩永铃/中西贵映VS阿玛莉亚/拉马丹蒂"
         },
@@ -335,10 +331,6 @@
         {
           "pID": "970208499",
           "name": "小波波夫VS周天成"
-        },
-        {
-          "pID": "970208503",
-          "name": "法汉VS赖浩俊"
         },
         {
           "pID": "970208524",
@@ -355,6 +347,22 @@
         {
           "pID": "970208554",
           "name": "吴世飞/伊祖丁VS伦加德/麦斯"
+        },
+        {
+          "pID": "970208357",
+          "name": "福岛由纪/松本麻佑VS加夫列拉/斯蒂法尼"
+        },
+        {
+          "pID": "970208560",
+          "name": "渡边勇大/田口真彩VS古贺辉/斋藤夏"
+        },
+        {
+          "pID": "970208426",
+          "name": "安洗莹VS因达农"
+        },
+        {
+          "pID": "970208437",
+          "name": "保木卓朗/小林优吾VS本·莱恩/文迪"
         }
       ]
     },
@@ -511,6 +519,34 @@
         {
           "pID": "970170771",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000603766",
+      "pID": "970219774",
+      "title": "2026-2027国际雪联自由式滑雪U型场地世界杯",
+      "keyword": "12月09日13:25",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "滑雪系列赛",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78009FF1MG71.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png",
+      "pkInfoTitle": "2026-2027国际雪联自由式滑雪U型场地世界杯",
+      "modifyTitle": "滑雪系列赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月09日13:25"
+      },
+      "nodes": [
+        {
+          "pID": "970219774",
+          "name": "解说"
+        },
+        {
+          "pID": "970219841",
+          "name": "清流播出"
         }
       ]
     },
@@ -1297,7 +1333,7 @@
     {
       "mgdbId": "120000603869",
       "pID": "970197781",
-      "title": "斯诺克单局限时赛day1晚场",
+      "title": "常冰玉、马克·艾伦、张安达出战",
       "keyword": "12月09日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1305,7 +1341,7 @@
       "competitionName": "斯诺克",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "斯诺克单局限时赛day1晚场",
+      "pkInfoTitle": "常冰玉、马克·艾伦、张安达出战",
       "modifyTitle": "斯诺克单局限时赛",
       "presenters": "朱峰立",
       "matchInfo": {
@@ -1407,34 +1443,6 @@
         {
           "pID": "970206708",
           "name": "解说"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603766",
-      "pID": "120000603766",
-      "title": "2026-2027国际雪联自由式滑雪U型场地世界杯",
-      "keyword": "12月09日13:25",
-      "sportItemId": "",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "滑雪系列赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78009FF1MG71.png",
-      "competitionLogo": "",
-      "pkInfoTitle": "2026-2027国际雪联自由式滑雪U型场地世界杯",
-      "modifyTitle": "2026-2027国际雪联自由式滑雪U型场地世界杯",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月09日13:25"
-      },
-      "nodes": [
-        {
-          "pID": "970219774",
-          "name": "解说"
-        },
-        {
-          "pID": "970219841",
-          "name": "清流播出"
         }
       ]
     },
