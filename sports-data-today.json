@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-09 15:33:10",
+  "updateTime": "2026-12-09 16:03:24",
   "data": [
     {
       "mgdbId": "120000590378",
@@ -249,12 +249,8 @@
       },
       "nodes": [
         {
-          "pID": "969943647",
-          "name": "解说"
-        },
-        {
-          "pID": "969943678",
-          "name": "赛场原声"
+          "pID": "970230824",
+          "name": "全场回放（官方解说）"
         }
       ]
     },
@@ -328,7 +324,7 @@
       "title": "解锁播时任务 赢万份会员+限量周边",
       "keyword": "12月09日11:50",
       "sportItemId": "5",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "UFC格斗马拉松",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
@@ -412,7 +408,7 @@
       "title": "“春兰杯”世界围棋锦标赛8强战",
       "keyword": "12月09日12:30",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "中国围棋协会系列赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVAHB666F7.jpg",
@@ -436,7 +432,7 @@
       "title": "2026-2027国际雪联自由式滑雪U型场地世界杯",
       "keyword": "12月09日13:45",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "滑雪系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78009FF1MG71.png",
@@ -464,7 +460,7 @@
       "title": "中国传承足球明星联赛",
       "keyword": "12月09日14:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "中国传承足球明星联赛",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603010/202611301720_969886_H169_1080.webp",
@@ -492,7 +488,7 @@
       "title": "中国传承足球明星联赛",
       "keyword": "12月09日14:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "中国传承足球明星联赛",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603011/202612051305_992648_H169_1080.webp",
@@ -505,12 +501,8 @@
       },
       "nodes": [
         {
-          "pID": "969943890",
-          "name": "解说"
-        },
-        {
-          "pID": "969943921",
-          "name": "赛场原声"
+          "pID": "970230824",
+          "name": "全场回放"
         }
       ]
     },
@@ -548,7 +540,7 @@
       "title": "中国传承足球明星联赛",
       "keyword": "12月09日16:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "中国传承足球明星联赛",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603027/202611301721_900584_H169_1080.webp",
@@ -576,7 +568,7 @@
       "title": "中国传承足球明星联赛",
       "keyword": "12月09日16:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "中国传承足球明星联赛",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603028/202611301723_649067_H169_1080.webp",
@@ -807,6 +799,30 @@
         {
           "pID": "970023407",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604004",
+      "pID": "970230803",
+      "title": "NBA精彩重播：马刺vs灰熊",
+      "keyword": "12月09日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78007ECF789M.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：马刺vs灰熊",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "杨健 丁彦雨航 曾令旭",
+      "matchInfo": {
+        "time": "12月09日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970230803",
+          "name": "杨健 丁彦雨航 曾令旭"
         }
       ]
     },
