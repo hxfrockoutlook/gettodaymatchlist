@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-10 10:01:57",
+  "updateTime": "2026-12-10 10:32:25",
   "data": [
     {
       "mgdbId": "120000590473",
@@ -143,13 +143,17 @@
         {
           "pID": "970246112",
           "name": "全场回放（智能解说）"
+        },
+        {
+          "pID": "970249506",
+          "name": "全场回放（鹿中原）"
         }
       ]
     },
     {
       "mgdbId": "120000603870",
       "pID": "970197911",
-      "title": "白雨露战胜吴宜泽 罗泽涛晋级",
+      "title": "白雨露战胜吴宜泽 创造女子选手历史",
       "keyword": "12月10日03:00",
       "sportItemId": "8",
       "matchStatus": "2",
@@ -157,7 +161,7 @@
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78007T5HNAN1.gif",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "白雨露战胜吴宜泽 罗泽涛晋级",
+      "pkInfoTitle": "白雨露战胜吴宜泽 创造女子选手历史",
       "modifyTitle": "斯诺克单局限时赛：白雨露战胜吴宜泽 罗泽涛晋级",
       "presenters": "卢正浩",
       "matchInfo": {
@@ -248,29 +252,29 @@
     },
     {
       "mgdbId": "120000603747",
-      "pID": "970208537",
+      "pID": "970208563",
       "title": "王祉怡PK因达农 丫邦冲击首胜",
       "keyword": "12月10日09:30",
       "sportItemId": "6",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78009M2FV4LD.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/10/78016GI62172.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
       "pkInfoTitle": "王祉怡PK因达农 丫邦冲击首胜",
       "modifyTitle": "BWF世界巡回赛总决赛第二日：王祉怡PK因达农 丫邦冲击首胜",
-      "presenters": "杨妮娜 王政 高昉洁 鸿昆 余博洋 朱胤丞 孙宁智 轩子博",
+      "presenters": "王政 杨妮娜 高昉洁 鸿昆 余博洋 朱胤丞 孙宁智 轩子博",
       "matchInfo": {
         "time": "12月10日09:30"
       },
       "nodes": [
         {
-          "pID": "970208537",
-          "name": "安洗莹VS宫崎友花"
+          "pID": "970208563",
+          "name": "王祉怡VS因达农"
         },
         {
-          "pID": "970208569",
-          "name": "吴世飞/伊祖丁VS本·莱恩/文迪"
+          "pID": "970208537",
+          "name": "安洗莹VS宫崎友花"
         },
         {
           "pID": "970119019",
@@ -290,10 +294,6 @@
         },
         {
           "pID": "970173871",
-          "name": "智能字幕"
-        },
-        {
-          "pID": "970248426",
           "name": "智能字幕"
         },
         {
@@ -353,10 +353,6 @@
           "name": "刘圣书/谭宁VS加夫列拉/斯蒂法尼"
         },
         {
-          "pID": "970208563",
-          "name": "王祉怡VS因达农"
-        },
-        {
           "pID": "970247833",
           "name": "1号场地"
         },
@@ -371,6 +367,14 @@
         {
           "pID": "970247858",
           "name": "2号场地英文视角"
+        },
+        {
+          "pID": "970248426",
+          "name": "智能字幕"
+        },
+        {
+          "pID": "970208569",
+          "name": "吴世飞/伊祖丁VS本·莱恩/文迪"
         }
       ]
     },
@@ -440,7 +444,7 @@
       "title": "中国上海站 25分钟版",
       "keyword": "12月10日10:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "短道速滑世界巡回赛",
       "padImg": "",
@@ -451,12 +455,7 @@
       "matchInfo": {
         "time": "12月10日10:00"
       },
-      "nodes": [
-        {
-          "pID": "970233893",
-          "name": "解说"
-        }
-      ]
+      "nodes": []
     },
     {
       "mgdbId": "120000604003",
