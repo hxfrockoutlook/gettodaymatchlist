@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-10 18:02:01",
+  "updateTime": "2026-12-10 18:32:11",
   "data": [
     {
       "mgdbId": "120000590473",
@@ -297,8 +297,16 @@
           "name": "全场回放（张靖松）"
         },
         {
+          "pID": "970264999",
+          "name": "全场回放"
+        },
+        {
           "pID": "970264591",
           "name": "全场回放（CCTV5+）"
+        },
+        {
+          "pID": "970265312",
+          "name": "全场回放（英文解说）"
         },
         {
           "pID": "970262218",
@@ -354,7 +362,7 @@
       "nodes": [
         {
           "pID": "970263071",
-          "name": "全场回放"
+          "name": "全场回放（官方解说）"
         }
       ]
     },
@@ -388,7 +396,7 @@
       "title": "精彩回顾：吴易昺 vs 阿尔卡拉斯",
       "keyword": "12月10日15:00",
       "sportItemId": "9",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78008GL51UI9.jpg",
@@ -401,12 +409,8 @@
       },
       "nodes": [
         {
-          "pID": "970050136",
-          "name": "吴易昺 vs 阿尔卡拉斯"
-        },
-        {
-          "pID": "970202325",
-          "name": "赛场原声"
+          "pID": "967288853",
+          "name": "【回放】吴易昺0-3阿尔卡拉斯（李宁、邱超）"
         }
       ]
     },
@@ -497,16 +501,16 @@
     {
       "mgdbId": "120000603747",
       "pID": "970208429",
-      "title": "梁王组合出战 王祉怡鏖战三局取胜",
+      "title": "一百分出战 梁王组合不敌双菲组合",
       "keyword": "12月10日16:20",
       "sportItemId": "6",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/10/780149407LB7.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/10/78015B771KI3.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "梁王组合出战 王祉怡鏖战三局取胜",
-      "modifyTitle": "BWF世界巡回赛总决赛第二日：梁王组合出战 王祉怡鏖战三局取胜",
+      "pkInfoTitle": "一百分出战 梁王组合不敌双菲组合",
+      "modifyTitle": "BWF世界巡回赛总决赛第二日：一百分出战 梁王组合不敌双菲组合",
       "presenters": "高昉洁 鸿昆 余博洋 孙宁智 朱胤丞 王政 杨妮娜 轩子博",
       "matchInfo": {
         "time": "12月10日16:20"
@@ -521,8 +525,8 @@
           "name": "高昉洁 鸿昆 余博洋（明星视角）"
         },
         {
-          "pID": "970208491",
-          "name": "小波波夫VS赖浩俊"
+          "pID": "970208480",
+          "name": "山口茜VS辛杜"
         },
         {
           "pID": "970247833",
@@ -543,10 +547,6 @@
         {
           "pID": "970248426",
           "name": "智能字幕"
-        },
-        {
-          "pID": "970208480",
-          "name": "山口茜VS辛杜"
         },
         {
           "pID": "970208472",
@@ -619,6 +619,10 @@
         {
           "pID": "970173871",
           "name": "智能字幕"
+        },
+        {
+          "pID": "970208491",
+          "name": "小波波夫VS赖浩俊"
         }
       ]
     },
@@ -717,6 +721,10 @@
         "time": "12月10日18:00"
       },
       "nodes": [
+        {
+          "pID": "970258589",
+          "name": "蒯曼集锦"
+        },
         {
           "pID": "970120047",
           "name": "周冠达 侯英超 程靖淇"
