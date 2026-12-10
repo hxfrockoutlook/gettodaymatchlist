@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-10 16:01:55",
+  "updateTime": "2026-12-10 16:31:50",
   "data": [
     {
       "mgdbId": "120000590473",
@@ -294,7 +294,15 @@
       "nodes": [
         {
           "pID": "970261586",
-          "name": "2026WTT香港总决赛Day2午间场全场回放（张靖松）"
+          "name": "全场回放（张靖松）"
+        },
+        {
+          "pID": "970262218",
+          "name": "全场回放（智慧观赛）"
+        },
+        {
+          "pID": "970262164",
+          "name": "全场回放（AI智慧观赛）"
         }
       ]
     },
@@ -467,30 +475,6 @@
       ]
     },
     {
-      "mgdbId": "120000604035",
-      "pID": "970234096",
-      "title": "荷兰海伦芬站 2",
-      "keyword": "12月10日15:05",
-      "sportItemId": "8",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "速度滑冰世界杯",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png",
-      "pkInfoTitle": "荷兰海伦芬站 2",
-      "modifyTitle": "速度滑冰世界杯",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月10日15:05"
-      },
-      "nodes": [
-        {
-          "pID": "970234096",
-          "name": "解说"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000603012",
       "pID": "969943770",
       "title": "中国传承足球明星联赛",
@@ -549,15 +533,15 @@
     {
       "mgdbId": "120000603747",
       "pID": "970208429",
-      "title": "晚场梁王组合出战 王祉怡鏖战三局取胜",
+      "title": "梁王组合出战 王祉怡鏖战三局取胜",
       "keyword": "12月10日16:20",
       "sportItemId": "6",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/10/780149407LB7.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "晚场梁王组合出战 王祉怡鏖战三局取胜",
+      "pkInfoTitle": "梁王组合出战 王祉怡鏖战三局取胜",
       "modifyTitle": "BWF世界巡回赛总决赛第二日：晚场梁王组合出战 王祉怡鏖战三局取胜",
       "presenters": "高昉洁 鸿昆 余博洋 朱胤丞 孙宁智 王政 杨妮娜 轩子博",
       "matchInfo": {
@@ -750,8 +734,12 @@
           "name": "赛场原声"
         },
         {
-          "pID": "970195409",
+          "pID": "970120099",
           "name": "英文解说"
+        },
+        {
+          "pID": "970195409",
+          "name": "AI同声传译"
         }
       ]
     },
@@ -1236,6 +1224,27 @@
         {
           "pID": "970198077",
           "name": "AI智慧观赛"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002688",
+      "pID": "970177565",
+      "title": "《球你别说了》上海新冠军拼图到位？",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/10/78014P1CIR3M.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png",
+      "pkInfoTitle": "《球你别说了》上海新冠军拼图到位？",
+      "modifyTitle": "《球你别说了》上海新冠军拼图到位？",
+      "presenters": "庄宁宇 周鹏 马健",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "970177565",
+          "name": "庄宁宇 周鹏 马健"
         }
       ]
     },
