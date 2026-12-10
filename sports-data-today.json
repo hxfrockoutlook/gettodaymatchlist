@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-10 10:32:25",
+  "updateTime": "2026-12-10 11:02:00",
   "data": [
     {
       "mgdbId": "120000590473",
@@ -137,16 +137,16 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970249506",
+          "name": "全场回放（鹿中原）"
+        },
+        {
           "pID": "970246118",
           "name": "全场回放（AI观赛）"
         },
         {
           "pID": "970246112",
           "name": "全场回放（智能解说）"
-        },
-        {
-          "pID": "970249506",
-          "name": "全场回放（鹿中原）"
         }
       ]
     },
@@ -273,8 +273,8 @@
           "name": "王祉怡VS因达农"
         },
         {
-          "pID": "970208537",
-          "name": "安洗莹VS宫崎友花"
+          "pID": "970208532",
+          "name": "福岛由纪/松本麻佑VS许尹鏸/林芝昀"
         },
         {
           "pID": "970119019",
@@ -337,10 +337,6 @@
           "name": "保木卓朗/小林优吾VS伦加德/麦斯"
         },
         {
-          "pID": "970208532",
-          "name": "福岛由纪/松本麻佑VS许尹鏸/林芝昀"
-        },
-        {
           "pID": "970208547",
           "name": "陈雨菲VS李美妙"
         },
@@ -375,6 +371,10 @@
         {
           "pID": "970208569",
           "name": "吴世飞/伊祖丁VS本·莱恩/文迪"
+        },
+        {
+          "pID": "970208537",
+          "name": "安洗莹VS宫崎友花"
         }
       ]
     },
@@ -439,31 +439,12 @@
       ]
     },
     {
-      "mgdbId": "120000604033",
-      "pID": "970233893",
-      "title": "中国上海站 25分钟版",
-      "keyword": "12月10日10:00",
-      "sportItemId": "8",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "短道速滑世界巡回赛",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
-      "pkInfoTitle": "中国上海站 25分钟版",
-      "modifyTitle": "短道速滑世界巡回赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月10日10:00"
-      },
-      "nodes": []
-    },
-    {
       "mgdbId": "120000604003",
       "pID": "970220707",
       "title": "2026-2027国际雪联自由式滑雪U型场地世界杯",
       "keyword": "12月10日10:55",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "滑雪系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/780080D67RBE.png",
