@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-11 15:32:14",
+  "updateTime": "2026-12-11 16:02:25",
   "data": [
     {
       "mgdbId": "120000603872",
@@ -365,8 +365,8 @@
       },
       "nodes": [
         {
-          "pID": "970231480",
-          "name": "解说"
+          "pID": "970289635",
+          "name": "冠军之翼表演舞公开赛全场回放（官方解说）"
         }
       ]
     },
@@ -525,6 +525,10 @@
           "name": "【回放】金元浩/徐承宰2-0梁伟铿/王昶（杜玥、高昉洁、鸿昆）"
         },
         {
+          "pID": "970288582",
+          "name": "【回放】安洗莹0-2王祉怡（杜玥、高昉洁、鸿昆）"
+        },
+        {
           "pID": "970283689",
           "name": "【回放】阿尔菲安/菲克里0-2陈柏阳/刘毅（杜玥、高昉洁、鸿昆）"
         },
@@ -551,10 +555,6 @@
         {
           "pID": "970287728",
           "name": "【回放】宫崎友花2-1因达农（李珍）"
-        },
-        {
-          "pID": "970288582",
-          "name": "【回放】安洗莹0-2王祉怡（杜玥、高昉洁、鸿昆）"
         }
       ]
     },
@@ -790,7 +790,7 @@
         },
         {
           "pID": "970287108",
-          "name": "全场��放（英文原声）"
+          "name": "全场回放（英文原声）"
         },
         {
           "pID": "970281695",
@@ -829,6 +829,10 @@
       },
       "nodes": [
         {
+          "pID": "970289930",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970288235",
           "name": "全场回放（连睿、马健、周鹏、裴优）"
         },
@@ -860,7 +864,7 @@
       "title": "解锁播时任务 赢万份会员+限量周边",
       "keyword": "12月11日12:00",
       "sportItemId": "5",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "UFC格斗马拉松",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
@@ -1036,7 +1040,7 @@
       "title": "精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜",
       "keyword": "12月11日16:00",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/10/78015J6GTJDV.jpg",
@@ -1502,6 +1506,10 @@
           "name": "石楷文 王润陶"
         },
         {
+          "pID": "970173485",
+          "name": "同播山东vs上海"
+        },
+        {
           "pID": "970173167",
           "name": "王港"
         },
@@ -1602,6 +1610,10 @@
           "name": "邵化谦 杨鸣 季孟年"
         },
         {
+          "pID": "970173011",
+          "name": "同播广东vs新疆"
+        },
+        {
           "pID": "970173491",
           "name": "山东主队"
         },
@@ -1636,6 +1648,10 @@
         {
           "pID": "970173552",
           "name": "刘圳展"
+        },
+        {
+          "pID": "970173011",
+          "name": "同播广东vs新疆"
         },
         {
           "pID": "970173595",
@@ -1674,6 +1690,10 @@
           "name": "姜帆 王仕鹏"
         },
         {
+          "pID": "970173011",
+          "name": "同播广东vs新疆"
+        },
+        {
           "pID": "970173691",
           "name": "赵天熠"
         },
@@ -1691,7 +1711,7 @@
       "mgdbId": "120000593882",
       "pID": "970173011",
       "title": "CBA常规赛第12轮",
-      "keyword": "12月11日20:00",
+      "keyword": "12��11日20:00",
       "sportItemId": "2",
       "matchStatus": "0",
       "matchField": "东莞银行篮球中心",
@@ -1702,7 +1722,7 @@
       "modifyTitle": "CBA常规赛第12轮",
       "presenters": "李天宇 于德豪 陈正昊",
       "matchInfo": {
-        "time": "12月11日20:00"
+        "time": "12��11日20:00"
       },
       "nodes": [
         {
@@ -1768,6 +1788,30 @@
         {
           "pID": "970023471",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604181",
+      "pID": "970288689",
+      "title": "半决赛抽签仪式",
+      "keyword": "12月11日20:30",
+      "sportItemId": "6",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "BWF",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
+      "pkInfoTitle": "半决赛抽签仪式",
+      "modifyTitle": "BWF世界巡回赛总决赛 半决赛抽签仪式",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月11日20:30"
+      },
+      "nodes": [
+        {
+          "pID": "970288689",
+          "name": "清流播出"
         }
       ]
     },
