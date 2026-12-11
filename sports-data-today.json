@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-11 20:02:37",
+  "updateTime": "2026-12-11 20:32:48",
   "data": [
     {
       "mgdbId": "120000603872",
@@ -905,20 +905,20 @@
       },
       "nodes": [
         {
-          "pID": "970292196",
-          "name": "全场回放（AI同声传译）"
-        },
-        {
           "pID": "970294839",
-          "name": "2026WTT香港总决赛Day3午间场全场回放（徐晨皓）"
+          "name": "全场回放（徐晨皓）"
         },
         {
           "pID": "970295641",
-          "name": "2026WTT香港总决赛Day3午间场全场回放（英文解说）"
+          "name": "全场回放（英文解说）"
         },
         {
           "pID": "970295745",
-          "name": "2026WTT香港总决赛Day3午间场全场回放（CCTV5+）"
+          "name": "全场回放（CCTV5+）"
+        },
+        {
+          "pID": "970292196",
+          "name": "全场回放（AI同声传译）"
         }
       ]
     },
@@ -1035,7 +1035,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
       "pkInfoTitle": "圣坛组合、陈雨菲锁定四强",
       "modifyTitle": "BWF世界巡回赛总决赛第三日夜场：圣坛组合、陈雨菲锁定四强",
-      "presenters": "轩子博 杨妮娜 朱胤丞 孙宁智",
+      "presenters": "轩子博 杨妮娜 孙宁智 朱胤丞",
       "matchInfo": {
         "time": "12月11日17:00"
       },
@@ -1045,8 +1045,8 @@
           "name": "小波波夫VS法汉"
         },
         {
-          "pID": "970278137",
-          "name": "许尹鏸/林芝昀VS加夫列拉/斯蒂法尼"
+          "pID": "970278141",
+          "name": "赖浩俊VS周天成"
         },
         {
           "pID": "970277708",
@@ -1063,10 +1063,6 @@
         {
           "pID": "970277861",
           "name": "2号场地英文视角"
-        },
-        {
-          "pID": "970278141",
-          "name": "赖浩俊VS周天成"
         },
         {
           "pID": "970278103",
@@ -1099,6 +1095,10 @@
         {
           "pID": "970278068",
           "name": "安东森VS昆拉武特"
+        },
+        {
+          "pID": "970278137",
+          "name": "许尹鏸/林芝昀VS加夫列拉/斯蒂法尼"
         }
       ]
     },
@@ -1217,8 +1217,8 @@
       },
       "nodes": [
         {
-          "pID": "970023449",
-          "name": "赛场原声"
+          "pID": "970297385",
+          "name": "26/27赛季CBDL永城赛区第8轮全场回放：福建vs浙江（赛场原声）"
         }
       ]
     },
@@ -1796,30 +1796,6 @@
       ]
     },
     {
-      "mgdbId": "120000604181",
-      "pID": "970288689",
-      "title": "半决赛抽签仪式",
-      "keyword": "12月11日20:30",
-      "sportItemId": "6",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/11/78021S2B7U65.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "半决赛抽签仪式",
-      "modifyTitle": "BWF世界巡回赛总决赛 半决赛抽签仪式",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月11日20:30"
-      },
-      "nodes": [
-        {
-          "pID": "970288689",
-          "name": "清流播出"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000603873",
       "pID": "970198202",
       "title": "白雨露、张安达出战 斯佳辉vs雷佩凡",
@@ -1848,6 +1824,30 @@
         {
           "pID": "970198224",
           "name": "AI智慧观赛"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604181",
+      "pID": "970288689",
+      "title": "半决赛抽签仪式",
+      "keyword": "12月11日21:30",
+      "sportItemId": "6",
+      "matchStatus": "1",
+      "matchField": "",
+      "competitionName": "BWF",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/11/78021S2B7U65.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
+      "pkInfoTitle": "半决赛抽签仪式",
+      "modifyTitle": "BWF世界巡回赛总决赛 半决赛抽签仪式",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月11日21:30"
+      },
+      "nodes": [
+        {
+          "pID": "970288689",
+          "name": "清流播出"
         }
       ]
     },
