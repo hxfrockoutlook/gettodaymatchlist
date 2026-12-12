@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-12 12:02:52",
+  "updateTime": "2026-12-12 12:32:40",
   "data": [
     {
       "mgdbId": "120000604175",
@@ -332,7 +332,7 @@
     },
     {
       "mgdbId": "120000589580",
-      "pID": "970316103",
+      "pID": "970317712",
       "title": "NBANBA杯",
       "keyword": "12月12日09:00",
       "sportItemId": "2",
@@ -349,6 +349,10 @@
       },
       "nodes": [
         {
+          "pID": "970317712",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970313797",
           "name": "第一节"
         },
@@ -359,6 +363,10 @@
         {
           "pID": "970315438",
           "name": "第三节"
+        },
+        {
+          "pID": "970317517",
+          "name": "第四节"
         }
       ]
     },
@@ -413,16 +421,16 @@
     {
       "mgdbId": "120000603749",
       "pID": "970304250",
-      "title": "王祉怡PK山口茜 陈雨菲迎战宫崎友花",
+      "title": "王祉怡力克山口茜 陈雨菲迎战宫崎友花",
       "keyword": "12月12日09:30",
       "sportItemId": "6",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/780310DJCO8F.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/780319QGKMTK.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "王祉怡PK山口茜 陈雨菲迎战宫崎友花",
-      "modifyTitle": "BWF世界巡回赛总决赛第四日日场：王祉怡PK山口茜 陈雨菲迎战宫崎友花",
+      "pkInfoTitle": "王祉怡力克山口茜 陈雨菲迎战宫崎友花",
+      "modifyTitle": "BWF世界巡回赛总决赛第四日日场：王祉怡力克山口茜 陈雨菲迎战宫崎友花",
       "presenters": "高昉洁 杜玥 鸿昆 石宇奇",
       "matchInfo": {
         "time": "12月12日09:30"
@@ -551,7 +559,7 @@
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "WTT",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030R028U4T.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78031999B6KQ.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png",
       "pkInfoTitle": "孙颖莎对决桥本！王楚钦vs邱党",
       "modifyTitle": "WTT香港总决赛男女单打1/4决赛",
@@ -560,6 +568,10 @@
         "time": "12月12日11:00"
       },
       "nodes": [
+        {
+          "pID": "970318279",
+          "name": "张本美和4-3石洵瑶"
+        },
         {
           "pID": "970119556",
           "name": "王政"
@@ -1135,6 +1147,30 @@
       ]
     },
     {
+      "mgdbId": "120000604008",
+      "pID": "970230997",
+      "title": "NBA精彩重播：马刺vs凯尔特人",
+      "keyword": "12月12日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：马刺vs凯尔特人",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "刘圳展 于德豪 陈正昊",
+      "matchInfo": {
+        "time": "12月12日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970230997",
+          "name": "刘圳展 于德豪 陈正昊"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000603398",
       "pID": "970009646",
       "title": "川超",
@@ -1618,7 +1654,7 @@
       "matchStatus": "0",
       "matchField": "义乌梅湖体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/11/78023IRICBB9.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/780319JNBPEB.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "浙江稠州金租vs辽宁本钢",
       "modifyTitle": "CBA常规赛第12轮",
