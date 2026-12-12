@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-13 01:05:21",
+  "updateTime": "2026-12-13 01:32:41",
   "data": [
     {
       "mgdbId": "120000604002",
@@ -71,7 +71,7 @@
       "matchStatus": "1",
       "matchField": "维亚德马雷市政体育场",
       "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584755/202607231652_379198_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584755/202612130127_735194_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "莱切 vs 萨索洛",
       "modifyTitle": "意甲联赛",
@@ -117,24 +117,12 @@
           "name": "娄一晨 赵鹏"
         },
         {
-          "pID": "970255779",
-          "name": "4K赛场原声"
-        },
-        {
           "pID": "970255846",
           "name": "陆毅隽 何辉"
         },
         {
           "pID": "970264424",
           "name": "球星视角"
-        },
-        {
-          "pID": "970264412",
-          "name": "飞猫视角"
-        },
-        {
-          "pID": "970264431",
-          "name": "Xtra数据视角"
         },
         {
           "pID": "970255862",
@@ -145,16 +133,28 @@
           "name": "陈渤胄"
         },
         {
-          "pID": "970256249",
-          "name": "智能原声中字"
-        },
-        {
           "pID": "970255886",
           "name": "英文原声"
         },
         {
           "pID": "970280858",
           "name": "智能解说"
+        },
+        {
+          "pID": "970264431",
+          "name": "Xtra数据视角"
+        },
+        {
+          "pID": "970264412",
+          "name": "飞猫视角"
+        },
+        {
+          "pID": "970255779",
+          "name": "4K赛场原声"
+        },
+        {
+          "pID": "970256249",
+          "name": "智能原声中字"
         }
       ]
     },
@@ -164,7 +164,7 @@
       "title": "西甲联赛",
       "keyword": "12月13日01:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "玫瑰园球场",
       "competitionName": "西甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586322/973626_H169_sc.jpg",
@@ -196,7 +196,7 @@
       "title": "德甲联赛",
       "keyword": "12月13日01:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "普鲁士公园球场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588116/972383_H169_sc.jpg",
@@ -220,29 +220,29 @@
     },
     {
       "mgdbId": "120000603876",
-      "pID": "970198509",
-      "title": "决出冠军",
+      "pID": "970198520",
+      "title": "冲击八强！张安达、龙泽煌出战",
       "keyword": "12月13日03:00",
       "sportItemId": "8",
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "斯诺克",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803R755PLNM.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "决出冠军",
-      "modifyTitle": "斯诺克单局限时赛",
+      "pkInfoTitle": "冲击八强！张安达、龙泽煌出战",
+      "modifyTitle": "斯诺克单局限时赛：冲击八强！张安达、龙泽煌出战",
       "presenters": "卢正浩",
       "matchInfo": {
         "time": "12月13日03:00"
       },
       "nodes": [
         {
-          "pID": "970198509",
-          "name": "现场原声"
-        },
-        {
           "pID": "970198520",
           "name": "卢正浩"
+        },
+        {
+          "pID": "970198509",
+          "name": "现场原声"
         },
         {
           "pID": "970198563",
@@ -355,7 +355,16 @@
       "matchInfo": {
         "time": "12月13日03:45"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970257215",
+          "name": "张天翼"
+        },
+        {
+          "pID": "970257163",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000585108",
@@ -1042,7 +1051,16 @@
       "matchInfo": {
         "time": "12月13日14:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "969944192",
+          "name": "解说"
+        },
+        {
+          "pID": "969944219",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000596456",
