@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-12 22:03:28",
+  "updateTime": "2026-12-12 22:32:49",
   "data": [
     {
       "mgdbId": "120000604175",
@@ -510,7 +510,7 @@
         },
         {
           "pID": "970326803",
-          "name": "2026BWF世界巡回赛总决赛day4全场回放（石宇���、马晋、杜玥、高昉洁）（明星视角）"
+          "name": "2026BWF世界巡回赛总决赛day4全场回放（石宇奇、马晋、杜玥、高昉洁）（明星视角）"
         }
       ]
     },
@@ -595,6 +595,10 @@
         {
           "pID": "970326411",
           "name": "全场回放（AI同声传译）"
+        },
+        {
+          "pID": "970331994",
+          "name": "2026WTT香港总决赛Day4午间场全场回放（赛场原声）"
         }
       ]
     },
@@ -1082,7 +1086,7 @@
       "nodes": [
         {
           "pID": "970331066",
-          "name": "2026WTT香港总决赛混双决赛回放 ：王楚钦/孙颖莎3-1林昀儒/郑怡静（周冠达、侯英超、程靖淇）（50帧原画）"
+          "name": "【混双决赛】王楚钦/孙颖莎3-1林昀儒/郑怡静"
         }
       ]
     },
@@ -1313,12 +1317,8 @@
       },
       "nodes": [
         {
-          "pID": "969943987",
-          "name": "解说"
-        },
-        {
-          "pID": "969944004",
-          "name": "赛场原声"
+          "pID": "970331322",
+          "name": "全场回放（官方解说）"
         }
       ]
     },
@@ -1349,28 +1349,68 @@
     {
       "mgdbId": "120000603922",
       "pID": "970218987",
-      "title": "JCK觉城之夜N127：阿伊丁VS乌尔基萨",
+      "title": "阿伊丁TKO乌尔基萨 阿扎特别克终结莫拉",
       "keyword": "12月12日19:00",
       "sportItemId": "5",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "JCK",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/3/31/10000000103110616c76.png",
-      "pkInfoTitle": "JCK觉城之夜N127：阿伊丁VS乌尔基萨",
-      "modifyTitle": "JCK觉城之夜N127：阿伊丁VS乌尔基萨",
+      "pkInfoTitle": "阿伊丁TKO乌尔基萨 阿扎特别克终结莫拉",
+      "modifyTitle": "阿伊丁TKO乌尔基萨 阿扎特别克终结莫拉",
       "presenters": "",
       "matchInfo": {
         "time": "12月12日19:00"
       },
       "nodes": [
         {
-          "pID": "970218987",
-          "name": "清流播出"
+          "pID": "970331300",
+          "name": "【全场终结集锦】"
         },
         {
-          "pID": "970218999",
-          "name": "英文解说"
+          "pID": "970331762",
+          "name": "阿伊丁VS乔丹"
+        },
+        {
+          "pID": "970331108",
+          "name": "阿扎特别克VS爱德华多"
+        },
+        {
+          "pID": "970331716",
+          "name": "阿曼VS哈立德"
+        },
+        {
+          "pID": "970330329",
+          "name": "巴克特古丽VS康塞桑"
+        },
+        {
+          "pID": "970329039",
+          "name": "森巴提VS瓦希德"
+        },
+        {
+          "pID": "970329594",
+          "name": "副赛全场回放（赛场原声）"
+        },
+        {
+          "pID": "970328939",
+          "name": "撇依力VS阿依多斯"
+        },
+        {
+          "pID": "970328308",
+          "name": "高浣珺VS贾斯敏"
+        },
+        {
+          "pID": "970327816",
+          "name": "杨彬宸VS陈家琦"
+        },
+        {
+          "pID": "970327769",
+          "name": "阿合江VS谭祥"
+        },
+        {
+          "pID": "970327577",
+          "name": "叶尔道列提VS罗小平"
         }
       ]
     },
@@ -1393,8 +1433,8 @@
       },
       "nodes": [
         {
-          "pID": "970219490",
-          "name": "王琰博 郝俊"
+          "pID": "970331721",
+          "name": "聚焦八角笼：UFC335特辑全场回放（王琰博、郝俊）"
         }
       ]
     },
@@ -1443,12 +1483,16 @@
         {
           "pID": "970330516",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970332102",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
     {
       "mgdbId": "120000600605",
-      "pID": "970205669",
+      "pID": "970331115",
       "title": "WCBA常规赛A组",
       "keyword": "12月12日19:30",
       "sportItemId": "2",
@@ -1472,7 +1516,7 @@
     },
     {
       "mgdbId": "120000600620",
-      "pID": "970205625",
+      "pID": "970330351",
       "title": "WCBA常规赛A组",
       "keyword": "12月12日19:30",
       "sportItemId": "2",
@@ -1489,12 +1533,8 @@
       },
       "nodes": [
         {
-          "pID": "970205625",
-          "name": "解说"
-        },
-        {
-          "pID": "970205655",
-          "name": "赛场原声"
+          "pID": "970330351",
+          "name": "全场集锦"
         }
       ]
     },
@@ -1605,7 +1645,7 @@
           "name": "全场回放（房峰浩）"
         },
         {
-          "pID": "970330728",
+          "pID": "970331208",
           "name": "全场回放（赛场原声）"
         },
         {
@@ -1627,20 +1667,16 @@
         {
           "pID": "970330033",
           "name": "第四节"
-        },
-        {
-          "pID": "970331023",
-          "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000593884",
-      "pID": "970173639",
+      "pID": "970329382",
       "title": "CBA常规赛第12轮",
       "keyword": "12月12日19:35",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "首钢园冰球馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030GL77M1F.png",
@@ -1653,24 +1689,32 @@
       },
       "nodes": [
         {
-          "pID": "970173639",
-          "name": "连睿 刘铁 王仕鹏"
+          "pID": "970329382",
+          "name": "全场集锦"
         },
         {
-          "pID": "970173763",
-          "name": "同看浙江vs辽宁"
+          "pID": "970331819",
+          "name": "全场回放（贾磊）"
         },
         {
-          "pID": "970173588",
-          "name": "北京主队"
+          "pID": "970331785",
+          "name": "全场精华"
         },
         {
-          "pID": "970173544",
-          "name": "天津主队"
+          "pID": "970328499",
+          "name": "第一节"
         },
         {
-          "pID": "970173531",
-          "name": "赛场原声"
+          "pID": "970329042",
+          "name": "第二节"
+        },
+        {
+          "pID": "970329897",
+          "name": "第三节"
+        },
+        {
+          "pID": "970331138",
+          "name": "第四节"
         }
       ]
     },
@@ -1697,6 +1741,10 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970332008",
+          "name": "全场回放（哈秋）"
+        },
+        {
           "pID": "970328376",
           "name": "第一节"
         },
@@ -1707,6 +1755,10 @@
         {
           "pID": "970329672",
           "name": "第三节"
+        },
+        {
+          "pID": "970331545",
+          "name": "第四节"
         }
       ]
     },
@@ -1856,7 +1908,7 @@
     },
     {
       "mgdbId": "120000603503",
-      "pID": "970023507",
+      "pID": "970331150",
       "title": "福建61-80浙证",
       "keyword": "12月12日20:00",
       "sportItemId": "2",
@@ -1874,7 +1926,7 @@
       "nodes": [
         {
           "pID": "970331150",
-          "name": "26/27赛季CBDL海城赛区第9轮全场回放：北京vs吉林（赛场原声）"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -1971,7 +2023,7 @@
       "matchStatus": "1",
       "matchField": "撒丁岛竞技场",
       "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584760/202607231653_200213_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584760/202612122224_988374_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "卡利亚里 vs 威尼斯",
       "modifyTitle": "意甲联赛",
@@ -2017,7 +2069,7 @@
       "title": "德甲联赛",
       "keyword": "12月12日22:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "本特勒竞技场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000588112/202612111450_551203_H169_1080.webp",
@@ -2045,7 +2097,7 @@
       "title": "德甲联赛",
       "keyword": "12月12日22:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "科隆球场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588114/611154_H169_sc.jpg",
@@ -2073,7 +2125,7 @@
       "title": "德甲联赛",
       "keyword": "12月12日22:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "斯图加特体育场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588119/636003_H169_sc.jpg",
@@ -2101,7 +2153,7 @@
       "title": "德甲联赛",
       "keyword": "12月12日22:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "多特蒙德球场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588120/163113_H169_sc.jpg",
@@ -2129,7 +2181,7 @@
       "title": "英超联赛",
       "keyword": "12月12日23:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "安菲尔德球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584135/996335_H169_sc.jpg",
