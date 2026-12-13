@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-13 13:32:34",
+  "updateTime": "2026-12-13 14:02:58",
   "data": [
     {
       "mgdbId": "120000604002",
@@ -635,6 +635,26 @@
         {
           "pID": "970348323",
           "name": "孔塞桑VS罗哈斯"
+        },
+        {
+          "pID": "970363898",
+          "name": "UFC第335期主赛全场回放（陈瑞阳、郑文祺）（50帧原画）"
+        },
+        {
+          "pID": "970364023",
+          "name": "UFC第335期主赛全场回放（AI智慧观赛）"
+        },
+        {
+          "pID": "970364116",
+          "name": "UFC第335期主赛全场回放（英文原声）（50帧原画）"
+        },
+        {
+          "pID": "970364171",
+          "name": "UFC第335期主赛全场回放（赛场原声）（50帧原画）"
+        },
+        {
+          "pID": "970364391",
+          "name": "UFC第335期主赛全场回放（智能字幕）"
         }
       ]
     },
@@ -1005,12 +1025,8 @@
       },
       "nodes": [
         {
-          "pID": "970362853",
-          "name": "全场回放"
-        },
-        {
           "pID": "970363384",
-          "name": "全场回放"
+          "name": "全场回放（官方解说）"
         }
       ]
     },
@@ -1032,10 +1048,6 @@
         "time": "12月13日10:00"
       },
       "nodes": [
-        {
-          "pID": "970361314",
-          "name": "全场回放（赛场原声）"
-        },
         {
           "pID": "970363268",
           "name": "全场回放（官方解说）"
@@ -1098,21 +1110,25 @@
         },
         {
           "pID": "970362967",
-          "name": "全场回放"
+          "name": "第四节"
         },
         {
           "pID": "970363659",
           "name": "全场回放（金哲豪）"
+        },
+        {
+          "pID": "970364018",
+          "name": "全场回放（英文原声）"
         }
       ]
     },
     {
       "mgdbId": "120000588520",
-      "pID": "970055499",
+      "pID": "970363548",
       "title": "NBA常规赛",
       "keyword": "12月13日11:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "摩达中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803R64FSCQ5.jpg",
@@ -1125,16 +1141,24 @@
       },
       "nodes": [
         {
-          "pID": "970055499",
-          "name": "连睿 刘铁 周鹏"
+          "pID": "970364769",
+          "name": "全场集锦"
         },
         {
-          "pID": "970055614",
-          "name": "邢晨"
+          "pID": "970359046",
+          "name": "第一节"
         },
         {
-          "pID": "970055563",
-          "name": "英文原声"
+          "pID": "970360599",
+          "name": "第二节"
+        },
+        {
+          "pID": "970362478",
+          "name": "第三节"
+        },
+        {
+          "pID": "970363888",
+          "name": "第四节"
         }
       ]
     },
@@ -1280,9 +1304,9 @@
       "title": "中国传承足球明星联赛",
       "keyword": "12月13日14:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
-      "competitionName": "中国传承足球���星联赛",
+      "competitionName": "中国传承足球明星联赛",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603021/202612051355_518622_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
       "pkInfoTitle": "佛山传承足球队vs陕西佳鑫伟业足球队",
@@ -1308,7 +1332,7 @@
       "title": "中国传承足球明星联赛5-6名",
       "keyword": "12月13日14:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "中国传承足球明星联赛",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603039/202612130915_366303_H169_1080.webp",
