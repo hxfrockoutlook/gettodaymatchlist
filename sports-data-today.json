@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-13 08:32:24",
+  "updateTime": "2026-12-13 09:02:22",
   "data": [
     {
       "mgdbId": "120000604002",
@@ -488,7 +488,7 @@
     },
     {
       "mgdbId": "120000588513",
-      "pID": "970350170",
+      "pID": "970351421",
       "title": "NBA常规赛",
       "keyword": "12月13日06:00",
       "sportItemId": "2",
@@ -504,6 +504,14 @@
         "time": "12月13日06:00"
       },
       "nodes": [
+        {
+          "pID": "970351421",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970351230",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970348629",
           "name": "第一节"
@@ -591,7 +599,7 @@
       "pID": "969918618",
       "title": "咪咕体育日报 第270期",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "咪咕体育日报",
       "padImg": "",
@@ -627,6 +635,10 @@
         {
           "pID": "970054698",
           "name": "徐秦威 于德豪 陈正昊"
+        },
+        {
+          "pID": "970054867",
+          "name": "同看勇士vs骑士"
         },
         {
           "pID": "970054769",
@@ -681,6 +693,10 @@
           "name": "邵化谦 霍楠 季孟年"
         },
         {
+          "pID": "970054698",
+          "name": "同看魔术vs76人"
+        },
+        {
           "pID": "970054993",
           "name": "董倡硕"
         },
@@ -708,7 +724,7 @@
       "title": "分站赛·广东东莞站Day2",
       "keyword": "12月13日09:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "江湖狂想·咪咕自制垂钓IP",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030HHBROCC.jpg",
@@ -732,7 +748,7 @@
       "title": "世界跆拳道大满贯冠军系列赛",
       "keyword": "12月13日09:00",
       "sportItemId": "5",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "世界跆拳道大满贯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/7802VRBV9H4B.png",
@@ -760,7 +776,7 @@
       "title": "NBA常规赛",
       "keyword": "12月13日09:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "卡西亚中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/7802UEIG3BMO.png",
@@ -1455,7 +1471,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "拉齐奥 vs 罗马",
       "modifyTitle": "意甲联赛",
-      "presenters": "鲁靖明 赵鹏",
+      "presenters": "鲁靖明 ���鹏",
       "matchInfo": {
         "time": "12月13日19:30"
       },
