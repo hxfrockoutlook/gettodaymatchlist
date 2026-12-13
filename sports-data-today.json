@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-13 12:32:35",
+  "updateTime": "2026-12-13 13:03:43",
   "data": [
     {
       "mgdbId": "120000604002",
@@ -853,6 +853,10 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970361344",
+          "name": "全场回放（孙博、马健、盛哲、李雨桐）"
+        },
+        {
           "pID": "970360549",
           "name": "全场回放（英文原声）"
         },
@@ -876,14 +880,14 @@
     },
     {
       "mgdbId": "120000588518",
-      "pID": "970055230",
+      "pID": "970357591",
       "title": "NBA常规赛",
       "keyword": "12月13日10:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "凤凰城竞技场",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/7802UEL08QF7.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803UEPKMGTO.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "森林狼VS太阳",
       "modifyTitle": "NBA常规赛",
@@ -893,12 +897,28 @@
       },
       "nodes": [
         {
-          "pID": "970055230",
-          "name": "李嘉伟"
+          "pID": "970362364",
+          "name": "全场集锦"
         },
         {
-          "pID": "970055315",
-          "name": "英文原声"
+          "pID": "970362205",
+          "name": "全场回放（李嘉伟）"
+        },
+        {
+          "pID": "970356187",
+          "name": "第一节"
+        },
+        {
+          "pID": "970357202",
+          "name": "第二节"
+        },
+        {
+          "pID": "970359440",
+          "name": "第三节"
+        },
+        {
+          "pID": "970361510",
+          "name": "第四节"
         }
       ]
     },
@@ -949,12 +969,8 @@
       },
       "nodes": [
         {
-          "pID": "969944140",
-          "name": "解说"
-        },
-        {
-          "pID": "969944169",
-          "name": "赛场原声"
+          "pID": "970361314",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -1144,7 +1160,7 @@
       "title": "女单包揽金银！王祉怡PK陈雨菲",
       "keyword": "12月13日13:00",
       "sportItemId": "6",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N14PHB6.png",
@@ -2374,7 +2390,7 @@
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000592102/202609020955_277261_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001333106f7427.jpg",
       "pkInfoTitle": "伯明翰 vs 利物浦",
-      "modifyTitle": "英女超联赛",
+      "modifyTitle": "英女超��赛",
       "presenters": "涂远",
       "matchInfo": {
         "time": "12月13日22:00"
