@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-13 10:32:38",
+  "updateTime": "2026-12-13 11:02:35",
   "data": [
     {
       "mgdbId": "120000604002",
@@ -303,6 +303,10 @@
         {
           "pID": "970355102",
           "name": "2026斯诺克单局限时赛day4凌晨场全场回放（赛场原声）"
+        },
+        {
+          "pID": "970355817",
+          "name": "2026斯诺克单局限时赛day4凌晨场全场回放（智慧观赛）"
         }
       ]
     },
@@ -576,14 +580,14 @@
     },
     {
       "mgdbId": "120000588514",
-      "pID": "970055423",
+      "pID": "970353844",
       "title": "NBA常规赛",
       "keyword": "12月13日08:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "第一资本体育馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/7802UEB1ME3N.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803TRJMAURV.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "黄蜂VS奇才",
       "modifyTitle": "NBA常规赛",
@@ -593,12 +597,24 @@
       },
       "nodes": [
         {
-          "pID": "970055423",
-          "name": "贾磊"
+          "pID": "970356429",
+          "name": "全场集锦"
         },
         {
-          "pID": "970055473",
-          "name": "英文原声"
+          "pID": "970351856",
+          "name": "第一节"
+        },
+        {
+          "pID": "970352887",
+          "name": "第二节"
+        },
+        {
+          "pID": "970354125",
+          "name": "第三节"
+        },
+        {
+          "pID": "970355877",
+          "name": "第四节"
         }
       ]
     },
@@ -980,7 +996,7 @@
       "title": "孙颖莎vs蒯曼 王楚钦对决雨果",
       "keyword": "12月13日11:00",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WTT",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/7802V8NUO8V4.png",
@@ -1020,7 +1036,7 @@
       "title": "FWT中国系列赛事",
       "keyword": "12月13日11:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "滑雪系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/7802VHKJGCQO.png",
