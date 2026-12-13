@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-14 06:31:29",
+  "updateTime": "2026-12-14 07:01:41",
   "data": [
     {
       "mgdbId": "120000604248",
@@ -271,6 +271,10 @@
         {
           "pID": "970393986",
           "name": "全场回放（盛斌）"
+        },
+        {
+          "pID": "970257553",
+          "name": "全场回放"
         }
       ]
     },
@@ -293,22 +297,26 @@
       },
       "nodes": [
         {
+          "pID": "970393882",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970394256",
           "name": "全场回放（涂远、李彦）"
         },
         {
           "pID": "970394529",
-          "name": "全场回放"
+          "name": "全场回放（AI观赛）"
         }
       ]
     },
     {
       "mgdbId": "120000588521",
-      "pID": "970287255",
+      "pID": "970394960",
       "title": "NBA常规赛",
       "keyword": "12月14日04:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "巴克莱中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804POOOI0N8.jpg",
@@ -321,12 +329,28 @@
       },
       "nodes": [
         {
-          "pID": "970287255",
-          "name": "李嘉伟"
+          "pID": "970394960",
+          "name": "全场集锦"
         },
         {
-          "pID": "970287219",
-          "name": "英文原声"
+          "pID": "970391655",
+          "name": "第一节"
+        },
+        {
+          "pID": "970392477",
+          "name": "第二节"
+        },
+        {
+          "pID": "970393951",
+          "name": "第三节"
+        },
+        {
+          "pID": "970394767",
+          "name": "第四节"
+        },
+        {
+          "pID": "970395083",
+          "name": "全场回放（李嘉伟）"
         }
       ]
     },
@@ -339,7 +363,7 @@
       "matchStatus": "1",
       "matchField": "Paycom中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803SB7EUAJT.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PRKJAJI9.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "猛龙VS雷霆",
       "modifyTitle": "NBA常规赛",
@@ -392,7 +416,7 @@
       "title": "NBA常规赛",
       "keyword": "12月14日07:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "联合中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803SBNQAI9J.jpg",
