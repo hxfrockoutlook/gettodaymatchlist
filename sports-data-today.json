@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-14 03:02:16",
+  "updateTime": "2026-12-14 03:31:33",
   "data": [
     {
       "mgdbId": "120000604248",
@@ -20,6 +20,10 @@
         "time": "12月14日00:00"
       },
       "nodes": [
+        {
+          "pID": "970389137",
+          "name": "全场集锦"
+        },
         {
           "pID": "970368208",
           "name": "全场回放"
@@ -45,6 +49,14 @@
       },
       "nodes": [
         {
+          "pID": "970388701",
+          "name": "全场回放（鹿中原）"
+        },
+        {
+          "pID": "970388773",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970257432",
           "name": "全场回放"
         }
@@ -69,20 +81,12 @@
       },
       "nodes": [
         {
-          "pID": "970255999",
-          "name": "刘焕"
+          "pID": "970389187",
+          "name": "全场集锦"
         },
         {
-          "pID": "970256024",
-          "name": "赛场原声"
-        },
-        {
-          "pID": "970256009",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970256273",
-          "name": "智能原声中字"
+          "pID": "970388891",
+          "name": "全场回放（刘焕）"
         }
       ]
     },
@@ -129,12 +133,8 @@
       },
       "nodes": [
         {
-          "pID": "970261471",
-          "name": "乔迁"
-        },
-        {
-          "pID": "970261427",
-          "name": "赛场原声"
+          "pID": "970389022",
+          "name": "全场集锦"
         }
       ]
     },
@@ -147,7 +147,7 @@
       "matchStatus": "1",
       "matchField": "阿诺埃塔球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586095/577907_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586095/355512_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
       "pkInfoTitle": "皇家社会 vs 赫塔费",
       "modifyTitle": "西甲联赛",
@@ -240,7 +240,7 @@
       "title": "法甲联赛",
       "keyword": "12月14日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "Groupama Stadium",
       "competitionName": "法甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584423/908125_H169_sc.jpg",
@@ -268,7 +268,7 @@
       "title": "意甲联赛",
       "keyword": "12月14日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "圣保罗球场",
       "competitionName": "意甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584754/755380_H169_sc.jpg",
