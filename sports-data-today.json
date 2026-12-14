@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-14 21:02:00",
+  "updateTime": "2026-12-14 21:31:45",
   "data": [
     {
       "mgdbId": "120000604248",
@@ -194,7 +194,7 @@
       "nodes": [
         {
           "pID": "970391684",
-          "name": "全场集��"
+          "name": "全场集锦"
         },
         {
           "pID": "970393227",
@@ -779,6 +779,10 @@
         {
           "pID": "970418311",
           "name": "【回放】克里斯·韦克林4-1查察鹏·纳萨（赛场原声）"
+        },
+        {
+          "pID": "970419214",
+          "name": "26/27赛季斯诺克苏格兰公开赛第1轮回放：斯佳辉4:1安东尼·麦克吉尔（赛场原声）"
         }
       ]
     },
@@ -857,7 +861,7 @@
     {
       "mgdbId": "120000603890",
       "pID": "970198952",
-      "title": "诸暨VS瑞安",
+      "title": "诸暨76-79瑞安",
       "keyword": "12月14日19:30",
       "sportItemId": "2",
       "matchStatus": "1",
@@ -865,8 +869,8 @@
       "competitionName": "浙BA",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/02/77N92ACGBBVQ.png",
-      "pkInfoTitle": "诸暨VS瑞安",
-      "modifyTitle": "诸暨VS瑞安",
+      "pkInfoTitle": "诸暨76-79瑞安",
+      "modifyTitle": "诸暨76-79瑞安",
       "presenters": "",
       "matchInfo": {
         "time": "12月14日19:30"
@@ -887,7 +891,7 @@
       "matchStatus": "1",
       "matchField": "顺德德胜体育中心",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804Q308EG4E.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804QL66JFD0.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "广东东阳光vs四川锦城",
       "modifyTitle": "CBA常规赛第13轮",
@@ -956,14 +960,14 @@
     },
     {
       "mgdbId": "120000593892",
-      "pID": "970250181",
+      "pID": "970417554",
       "title": "CBA常规赛第13轮",
       "keyword": "12月14日19:35",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "长春市体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803S4VA0DL5.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804QL07546V.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "长白山恩都里vs浙江浙商证券",
       "modifyTitle": "CBA常规赛第13轮",
@@ -973,20 +977,20 @@
       },
       "nodes": [
         {
-          "pID": "970250181",
-          "name": "徐秦威"
+          "pID": "970417554",
+          "name": "第一节"
         },
         {
-          "pID": "970250115",
-          "name": "吉林主队"
+          "pID": "970418057",
+          "name": "第二节"
         },
         {
-          "pID": "970250090",
-          "name": "浙证主队"
+          "pID": "970418744",
+          "name": "第三节"
         },
         {
-          "pID": "970250071",
-          "name": "赛场原声"
+          "pID": "970419418",
+          "name": "第四节"
         }
       ]
     },
@@ -1039,7 +1043,7 @@
       "matchStatus": "1",
       "matchField": "首钢园冰球馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803S3QLARLG.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804QLDUNC6E.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "北京首钢vs福建晋江文旅",
       "modifyTitle": "CBA常规赛第13轮",
@@ -1133,14 +1137,6 @@
           "name": "小罗"
         },
         {
-          "pID": "970315698",
-          "name": "秦正"
-        },
-        {
-          "pID": "970315713",
-          "name": "麦特威"
-        },
-        {
           "pID": "970315656",
           "name": "AI智慧观赛"
         },
@@ -1159,6 +1155,14 @@
         {
           "pID": "970315633",
           "name": "4号桌"
+        },
+        {
+          "pID": "970315698",
+          "name": "秦正"
+        },
+        {
+          "pID": "970315713",
+          "name": "麦特威"
         }
       ]
     },
@@ -1167,7 +1171,7 @@
       "pID": "970262121",
       "title": "《球你别说了》辽宁队怎么了？",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804P028IBSU.jpg",
