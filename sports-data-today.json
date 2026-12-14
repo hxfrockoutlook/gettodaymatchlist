@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-14 09:02:20",
+  "updateTime": "2026-12-14 09:31:29",
   "data": [
     {
       "mgdbId": "120000604248",
@@ -381,6 +381,10 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970398811",
+          "name": "全场回放（张泽欣）"
+        },
+        {
           "pID": "970398510",
           "name": "全场回放（英文原声）"
         },
@@ -404,7 +408,7 @@
     },
     {
       "mgdbId": "120000588523",
-      "pID": "970398301",
+      "pID": "970398786",
       "title": "NBA常规赛",
       "keyword": "12月14日06:00",
       "sportItemId": "2",
@@ -420,6 +424,18 @@
         "time": "12月14日06:00"
       },
       "nodes": [
+        {
+          "pID": "970398786",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970398804",
+          "name": "全场回放（王琰博）"
+        },
+        {
+          "pID": "970398888",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970394798",
           "name": "第一节"
@@ -440,14 +456,14 @@
     },
     {
       "mgdbId": "120000588524",
-      "pID": "970288380",
+      "pID": "970398873",
       "title": "NBA常规赛",
       "keyword": "12月14日07:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "联合中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803SBNQAI9J.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804QKQCCN2G.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "火箭VS公牛",
       "modifyTitle": "NBA常规赛",
@@ -457,40 +473,20 @@
       },
       "nodes": [
         {
-          "pID": "970288380",
-          "name": "李天宇 于德豪 陈正昊"
+          "pID": "970396908",
+          "name": "第一节"
         },
         {
-          "pID": "970288274",
-          "name": "周鹏"
+          "pID": "970397915",
+          "name": "第二节"
         },
         {
-          "pID": "970288493",
-          "name": "英文原声"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604247",
-      "pID": "970368314",
-      "title": "日本带广站1",
-      "keyword": "12月14日07:30",
-      "sportItemId": "8",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "速度滑冰世界杯",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png",
-      "pkInfoTitle": "日本带广站1",
-      "modifyTitle": "日本带广站1",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月14日07:30"
-      },
-      "nodes": [
+          "pID": "970398822",
+          "name": "第三节"
+        },
         {
-          "pID": "970368314",
-          "name": "解说"
+          "pID": "970399723",
+          "name": "第四节"
         }
       ]
     },
@@ -498,7 +494,7 @@
       "mgdbId": "120000588525",
       "pID": "970288600",
       "title": "NBA常规赛",
-      "keyword": "12月14日08:00",
+      "keyword": "12月14��08:00",
       "sportItemId": "2",
       "matchStatus": "1",
       "matchField": "冰霜银行中心",
@@ -509,7 +505,7 @@
       "modifyTitle": "NBA常规赛",
       "presenters": "孙博 丁彦雨航 王润陶 王晓晨",
       "matchInfo": {
-        "time": "12月14日08:00"
+        "time": "12月14��08:00"
       },
       "nodes": [
         {
@@ -639,7 +635,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "中国围棋甲级联赛",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804QKJ3M0CQ.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/5/27/100000001472106214f8.png",
       "pkInfoTitle": "2026中国围棋甲级联赛总决赛第三轮",
       "modifyTitle": "2026中国围棋甲级联赛总决赛第三轮",
