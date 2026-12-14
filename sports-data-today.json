@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-14 08:31:33",
+  "updateTime": "2026-12-14 09:02:20",
   "data": [
     {
       "mgdbId": "120000604248",
@@ -381,6 +381,10 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970398510",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970393111",
           "name": "第一节"
         },
@@ -400,14 +404,14 @@
     },
     {
       "mgdbId": "120000588523",
-      "pID": "970287707",
+      "pID": "970398301",
       "title": "NBA常规赛",
       "keyword": "12月14日06:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "盖恩布里奇体育馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PIB551QU.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804QBLS6EOL.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "活塞VS步行者",
       "modifyTitle": "NBA常规赛",
@@ -417,12 +421,20 @@
       },
       "nodes": [
         {
-          "pID": "970287707",
-          "name": "王琰博"
+          "pID": "970394798",
+          "name": "第一节"
         },
         {
-          "pID": "970287605",
-          "name": "英文原声"
+          "pID": "970395556",
+          "name": "第二节"
+        },
+        {
+          "pID": "970397434",
+          "name": "第三节"
+        },
+        {
+          "pID": "970398639",
+          "name": "第四节"
         }
       ]
     },
@@ -523,7 +535,7 @@
       "pID": "969918596",
       "title": "咪咕体育日报 第271期",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "咪咕体育日报",
       "padImg": "",
