@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-14 14:02:15",
+  "updateTime": "2026-12-14 14:31:41",
   "data": [
     {
       "mgdbId": "120000604248",
@@ -983,7 +983,24 @@
       "matchInfo": {
         "time": "12月14日19:35"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970250181",
+          "name": "徐秦威"
+        },
+        {
+          "pID": "970250115",
+          "name": "吉林主队"
+        },
+        {
+          "pID": "970250090",
+          "name": "浙证主队"
+        },
+        {
+          "pID": "970250071",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000593893",
@@ -1146,6 +1163,30 @@
         {
           "pID": "970315633",
           "name": "4号桌"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604290",
+      "pID": "970408240",
+      "title": "韩国首尔站 1",
+      "keyword": "12月14日23:05",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "短道速滑世界巡回赛",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
+      "pkInfoTitle": "韩国首尔站 1",
+      "modifyTitle": "短道速滑世界巡回赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月14日23:05"
+      },
+      "nodes": [
+        {
+          "pID": "970408240",
+          "name": "解说"
         }
       ]
     }
