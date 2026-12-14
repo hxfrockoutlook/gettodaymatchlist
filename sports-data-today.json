@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-15 07:01:51",
+  "updateTime": "2026-12-15 07:31:42",
   "data": [
     {
       "mgdbId": "120000584761",
@@ -67,6 +67,10 @@
         {
           "pID": "970425539",
           "name": "【回放】侯赛因·瓦菲4-0斯坦·穆迪（赛场原声）"
+        },
+        {
+          "pID": "970427737",
+          "name": "26/27赛季斯诺克苏格兰公开赛第1轮回放：雷佩凡4-3高阳（赛场原声）"
         }
       ]
     },
@@ -121,8 +125,12 @@
           "name": "全场回放（苏东、徐阳、程思钦）"
         },
         {
+          "pID": "970427665",
+          "name": "全场回放（AI智慧观赛）"
+        },
+        {
           "pID": "970427591",
-          "name": "全场回放"
+          "name": "全场回放（智能解说）"
         }
       ]
     },
@@ -145,16 +153,20 @@
       },
       "nodes": [
         {
-          "pID": "970257165",
-          "name": "周楚雄"
+          "pID": "970427540",
+          "name": "全场集锦"
         },
         {
-          "pID": "970257210",
-          "name": "赛场原声"
+          "pID": "970427643",
+          "name": "全场回放（周楚雄）"
         },
         {
-          "pID": "970281123",
-          "name": "智能解说"
+          "pID": "970427640",
+          "name": "全场回放（AI智慧观赛）"
+        },
+        {
+          "pID": "970427654",
+          "name": "全场回放（智能解说）"
         }
       ]
     },
@@ -164,7 +176,7 @@
       "title": "日本带广站 2",
       "keyword": "12月15日07:30",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "速度滑冰世界杯",
       "padImg": "",
@@ -188,7 +200,7 @@
       "title": "NBA常规赛",
       "keyword": "12月15日08:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "安利中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804OD9QI655.jpg",
