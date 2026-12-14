@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-14 10:31:28",
+  "updateTime": "2026-12-14 11:01:51",
   "data": [
     {
       "mgdbId": "120000604248",
@@ -246,7 +246,7 @@
         },
         {
           "pID": "970400633",
-          "name": "全场回放"
+          "name": "全场回放（英文原声）"
         }
       ]
     },
@@ -512,11 +512,11 @@
     },
     {
       "mgdbId": "120000588525",
-      "pID": "970288600",
+      "pID": "970403068",
       "title": "NBA常规赛",
       "keyword": "12月14日08:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "冰霜银行中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804QTE6PP5N.jpg",
@@ -529,20 +529,24 @@
       },
       "nodes": [
         {
-          "pID": "970288600",
-          "name": "孙博 丁彦雨航 王润陶"
+          "pID": "970398599",
+          "name": "第一节"
         },
         {
-          "pID": "970288519",
-          "name": "王晓晨"
+          "pID": "970399282",
+          "name": "第二节"
         },
         {
-          "pID": "970288491",
-          "name": "英文原声"
+          "pID": "970401148",
+          "name": "第三节"
         },
         {
-          "pID": "970354303",
-          "name": "智能字幕"
+          "pID": "970402506",
+          "name": "第四节"
+        },
+        {
+          "pID": "970403142",
+          "name": "加时1"
         }
       ]
     },
@@ -863,7 +867,7 @@
       "matchStatus": "0",
       "matchField": "顺德德胜体育中心",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803S1JJHM3D.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804QV6TOE1N.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "广东东阳光vs四川锦城",
       "modifyTitle": "CBA常规赛第13轮",
