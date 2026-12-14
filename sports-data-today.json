@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-14 11:01:51",
+  "updateTime": "2026-12-14 11:31:42",
   "data": [
     {
       "mgdbId": "120000604248",
@@ -512,7 +512,7 @@
     },
     {
       "mgdbId": "120000588525",
-      "pID": "970403068",
+      "pID": "970403679",
       "title": "NBA常规赛",
       "keyword": "12月14日08:00",
       "sportItemId": "2",
@@ -528,6 +528,18 @@
         "time": "12月14日08:00"
       },
       "nodes": [
+        {
+          "pID": "970403679",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970403936",
+          "name": "全场回放（王晓晨）"
+        },
+        {
+          "pID": "970404176",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970398599",
           "name": "第一节"
@@ -547,6 +559,10 @@
         {
           "pID": "970403142",
           "name": "加时1"
+        },
+        {
+          "pID": "970404350",
+          "name": "全场回放（孙博、丁彦雨航、王润陶、裴优）"
         }
       ]
     },
@@ -723,6 +739,30 @@
         {
           "pID": "970292334",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604010",
+      "pID": "970231001",
+      "title": "NBA精彩重播：火箭vs公牛",
+      "keyword": "12月14日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：火箭vs公牛",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月14日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970231001",
+          "name": "伪直播"
         }
       ]
     },
