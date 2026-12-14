@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-14 14:31:41",
+  "updateTime": "2026-12-14 15:01:43",
   "data": [
     {
       "mgdbId": "120000604248",
@@ -640,7 +640,7 @@
       "title": "精彩回顾：萨巴伦卡 vs 诺斯科娃",
       "keyword": "12月14日12:00",
       "sportItemId": "9",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/13/7803S54OFVO0.jpg",
@@ -653,12 +653,8 @@
       },
       "nodes": [
         {
-          "pID": "970292274",
-          "name": "萨巴伦卡 vs 诺斯科娃"
-        },
-        {
-          "pID": "970292304",
-          "name": "赛场原声"
+          "pID": "967440628",
+          "name": "【回放】萨巴伦卡2-1诺斯科娃"
         }
       ]
     },
@@ -1187,6 +1183,30 @@
         {
           "pID": "970408240",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "WY900018704",
+      "pID": "WY900018704",
+      "title": "天下足球",
+      "keyword": "12月14日18:30",
+      "sportItemId": "",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "天下足球",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2022/08/15/643U397N2GKV.jpg",
+      "competitionLogo": "",
+      "pkInfoTitle": "天下足球",
+      "modifyTitle": "天下足球丨12月14日专题",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月14日18:30"
+      },
+      "nodes": [
+        {
+          "pID": "970408115",
+          "name": "CCTV5"
         }
       ]
     }
