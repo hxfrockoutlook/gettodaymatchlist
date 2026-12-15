@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-15 22:04:58",
+  "updateTime": "2026-12-15 22:32:24",
   "data": [
     {
       "mgdbId": "120000584761",
@@ -908,7 +908,7 @@
     },
     {
       "mgdbId": "120000595583",
-      "pID": "968076228",
+      "pID": "970447728",
       "title": "东亚超级联赛A组常规赛",
       "keyword": "12月15日18:00",
       "sportItemId": "2",
@@ -931,6 +931,10 @@
         {
           "pID": "970447591",
           "name": "全场回放（邢晨）"
+        },
+        {
+          "pID": "970448297",
+          "name": "全场回放（英文解说）"
         }
       ]
     },
@@ -1085,8 +1089,8 @@
       },
       "nodes": [
         {
-          "pID": "970285944",
-          "name": "赛场原声"
+          "pID": "970448254",
+          "name": "2026全国青少年三大球运动会男足U16/1-8排位赛全场回放：浙江0:1山东（赛场原声）"
         }
       ]
     },
@@ -1153,8 +1157,8 @@
       },
       "nodes": [
         {
-          "pID": "970206003",
-          "name": "赛场原声"
+          "pID": "970448372",
+          "name": "全场回放"
         }
       ]
     },
@@ -1167,7 +1171,7 @@
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600623/202611091901_762418_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600623/202612152200_590786_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
       "pkInfoTitle": "陕西榆林天泽 VS 浙江稠州银行",
       "modifyTitle": "WCBA常规赛B组",
@@ -1212,6 +1216,10 @@
         "time": "12月15日19:30"
       },
       "nodes": [
+        {
+          "pID": "970448479",
+          "name": "全场回放"
+        },
         {
           "pID": "970447790",
           "name": "全场集锦"
@@ -1268,7 +1276,7 @@
     },
     {
       "mgdbId": "120000593896",
-      "pID": "970446309",
+      "pID": "970447268",
       "title": "CBA常规赛第14轮",
       "keyword": "12月15日19:35",
       "sportItemId": "2",
@@ -1284,6 +1292,10 @@
         "time": "12月15日19:35"
       },
       "nodes": [
+        {
+          "pID": "970447268",
+          "name": "全场集锦"
+        },
         {
           "pID": "970447908",
           "name": "全场回放（庄宁宇、刘炜、郭维盛、魏欣怡）"
@@ -1315,14 +1327,6 @@
         {
           "pID": "970447784",
           "name": "第四节"
-        },
-        {
-          "pID": "970447963",
-          "name": "全场回放"
-        },
-        {
-          "pID": "970448049",
-          "name": "全场回放"
         }
       ]
     },
@@ -1364,8 +1368,8 @@
     },
     {
       "mgdbId": "120000604221",
-      "pID": "970315946",
-      "title": "赵心童出战 范争一vs吉尔伯特",
+      "pID": "970316111",
+      "title": "范争一vs吉尔伯特 赵心童晋级",
       "keyword": "12月15日21:00",
       "sportItemId": "8",
       "matchStatus": "1",
@@ -1373,17 +1377,13 @@
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/15/7805NQ289S7G.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "赵心童出战 范争一vs吉尔伯特",
-      "modifyTitle": "斯诺克苏格兰公开赛第一轮：赵心童出战 范争一vs吉尔伯特",
-      "presenters": "秦正 麦特威 柏林 卢正浩",
+      "pkInfoTitle": "范争一vs吉尔伯特 赵心童晋级",
+      "modifyTitle": "斯诺克苏格兰公开赛第一轮：范争一vs吉尔伯特 赵心童晋级",
+      "presenters": "柏林 秦正 麦特威 卢正浩",
       "matchInfo": {
         "time": "12月15日21:00"
       },
       "nodes": [
-        {
-          "pID": "970315946",
-          "name": "1号桌"
-        },
         {
           "pID": "970316111",
           "name": "解说：柏林"
@@ -1391,6 +1391,10 @@
         {
           "pID": "970316037",
           "name": "AI智慧观赛"
+        },
+        {
+          "pID": "970315946",
+          "name": "1号桌"
         },
         {
           "pID": "970315962",
