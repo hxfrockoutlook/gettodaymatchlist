@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-15 15:31:53",
+  "updateTime": "2026-12-15 16:02:20",
   "data": [
     {
       "mgdbId": "120000584761",
@@ -542,7 +542,7 @@
         },
         {
           "pID": "970434817",
-          "name": "全场回放（吴博文���"
+          "name": "全场回放（���博文）"
         },
         {
           "pID": "970434842",
@@ -805,12 +805,8 @@
       },
       "nodes": [
         {
-          "pID": "970231096",
-          "name": "官方解说"
-        },
-        {
-          "pID": "970231136",
-          "name": "清流"
+          "pID": "970440626",
+          "name": "2026世界跆拳道团体世界杯锦标赛决赛全场回放（赛场原声）"
         }
       ]
     },
@@ -864,13 +860,14 @@
     },
     {
       "mgdbId": "120000604291",
+      "pID": "970440090",
       "title": "JCK战觉城王者系列018：赛前发布会",
       "keyword": "12月15日16:00",
       "sportItemId": "5",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "JCK",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/15/7805M3D7RF7R.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/3/31/10000000103110616c76.png",
       "pkInfoTitle": "JCK战觉城王者系列018：赛前发布会",
       "modifyTitle": "JCK战觉城王者系列018：赛前发布会",
@@ -878,7 +875,12 @@
       "matchInfo": {
         "time": "12月15日16:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970440090",
+          "name": "清流播出"
+        }
+      ]
     },
     {
       "mgdbId": "120000603896",
@@ -1001,6 +1003,30 @@
         {
           "pID": "970315897",
           "name": "AI智慧观赛"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604367",
+      "pID": "970438182",
+      "title": "NBA精彩重播：76人vs魔术",
+      "keyword": "12月15日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/15/7805M371351N.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：76人vs魔术",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "杨健 巩晓彬 曾令旭",
+      "matchInfo": {
+        "time": "12月15日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970438182",
+          "name": "杨健 巩晓彬 曾令旭"
         }
       ]
     },
@@ -1373,6 +1399,27 @@
         {
           "pID": "970316119",
           "name": "解说：卢正浩"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002722",
+      "pID": "970407416",
+      "title": "《球你别说了》三连胜的广东还能继续赢吗？",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/15/7805M358TGNQ.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png",
+      "pkInfoTitle": "《球你别说了》三连胜的广东还能继续赢吗？",
+      "modifyTitle": "《球你别说了》三连胜的广东还能继续赢吗？",
+      "presenters": "连睿 邵化谦 马健",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "970407416",
+          "name": "连睿 邵化谦 马健"
         }
       ]
     },
