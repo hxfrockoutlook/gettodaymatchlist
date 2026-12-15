@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-15 22:32:24",
+  "updateTime": "2026-12-15 23:02:12",
   "data": [
     {
       "mgdbId": "120000584761",
@@ -935,6 +935,10 @@
         {
           "pID": "970448297",
           "name": "全场回放（英文解说）"
+        },
+        {
+          "pID": "970448535",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -1158,17 +1162,17 @@
       "nodes": [
         {
           "pID": "970448372",
-          "name": "全场回放"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
     {
       "mgdbId": "120000600623",
-      "pID": "970205986",
+      "pID": "970448770",
       "title": "WCBA常规赛B组",
       "keyword": "12月15日19:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600623/202612152200_590786_H169_1080.webp",
@@ -1181,20 +1185,8 @@
       },
       "nodes": [
         {
-          "pID": "970205958",
-          "name": "同看山西vs山东"
-        },
-        {
-          "pID": "970315824",
-          "name": "同看CBA青岛vs新疆"
-        },
-        {
-          "pID": "970315899",
-          "name": "同看CBA深圳vs山东"
-        },
-        {
-          "pID": "970205986",
-          "name": "赛场原声"
+          "pID": "970448770",
+          "name": "全场集锦"
         }
       ]
     },
@@ -1217,12 +1209,12 @@
       },
       "nodes": [
         {
-          "pID": "970448479",
-          "name": "全场回放"
-        },
-        {
           "pID": "970447790",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970448479",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -1269,8 +1261,8 @@
       },
       "nodes": [
         {
-          "pID": "970198994",
-          "name": "赛场原声"
+          "pID": "970448793",
+          "name": "2026浙江省城市篮球联赛1/8决赛第2轮全场回放：安吉vs宁海（赛场原声）"
         }
       ]
     },
@@ -1313,6 +1305,10 @@
           "name": "全场回放（赛场原声）"
         },
         {
+          "pID": "970447964",
+          "name": "全场精华"
+        },
+        {
           "pID": "970446309",
           "name": "第一节"
         },
@@ -1332,7 +1328,7 @@
     },
     {
       "mgdbId": "120000593897",
-      "pID": "970315899",
+      "pID": "970447190",
       "title": "CBA常规赛第14轮",
       "keyword": "12月15日19:35",
       "sportItemId": "2",
@@ -1349,6 +1345,10 @@
       },
       "nodes": [
         {
+          "pID": "970447190",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970446555",
           "name": "第一节"
         },
@@ -1363,30 +1363,34 @@
         {
           "pID": "970447841",
           "name": "第四节"
+        },
+        {
+          "pID": "970448929",
+          "name": "全场回放（吕程、巩晓彬、周鹏）"
         }
       ]
     },
     {
       "mgdbId": "120000604221",
-      "pID": "970316111",
-      "title": "范争一vs吉尔伯特 赵心童晋级",
+      "pID": "970316119",
+      "title": "范争一VS吉尔伯特 赵心童、袁思俊晋级",
       "keyword": "12月15日21:00",
       "sportItemId": "8",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/15/7805NQ289S7G.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/15/7805O3UDA95Q.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "范争一vs吉尔伯特 赵心童晋级",
-      "modifyTitle": "斯诺克苏格兰公开赛第一轮：范争一vs吉尔伯特 赵心童晋级",
-      "presenters": "柏林 秦正 麦特威 卢正浩",
+      "pkInfoTitle": "范争一VS吉尔伯特 赵心童、袁思俊晋级",
+      "modifyTitle": "斯诺克苏格兰公开赛第一轮：范争一VS吉尔伯特 赵心童、袁思俊晋级",
+      "presenters": "卢正浩 秦正 麦特威 柏林",
       "matchInfo": {
         "time": "12月15日21:00"
       },
       "nodes": [
         {
-          "pID": "970316111",
-          "name": "解说：柏林"
+          "pID": "970316119",
+          "name": "解说：卢正浩"
         },
         {
           "pID": "970316037",
@@ -1417,8 +1421,8 @@
           "name": "粤语解说：麦特威"
         },
         {
-          "pID": "970316119",
-          "name": "解说：卢正浩"
+          "pID": "970316111",
+          "name": "解说：柏林"
         }
       ]
     },
@@ -1427,7 +1431,7 @@
       "pID": "970407416",
       "title": "《球你别说了》三连胜的广东还能继续赢吗？",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/15/7805M358TGNQ.jpg",
