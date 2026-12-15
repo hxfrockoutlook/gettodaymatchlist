@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-15 17:31:55",
+  "updateTime": "2026-12-15 18:01:51",
   "data": [
     {
       "mgdbId": "120000584761",
@@ -542,7 +542,7 @@
         },
         {
           "pID": "970434817",
-          "name": "全场回放���吴博文）"
+          "name": "全场回放（吴博文）"
         },
         {
           "pID": "970434842",
@@ -908,11 +908,11 @@
     },
     {
       "mgdbId": "120000595583",
-      "pID": "968075407",
+      "pID": "970431367",
       "title": "东亚超级联赛A组常规赛",
       "keyword": "12月15日18:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "东亚超级联赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PQBVLIL7.jpg",
@@ -925,16 +925,16 @@
       },
       "nodes": [
         {
+          "pID": "970431367",
+          "name": "邢晨"
+        },
+        {
           "pID": "968075407",
           "name": "英文解说"
         },
         {
           "pID": "968075470",
           "name": "赛场原声"
-        },
-        {
-          "pID": "970431367",
-          "name": "邢晨"
         }
       ]
     },
@@ -944,7 +944,7 @@
       "title": "精彩回顾：郑钦文 vs 莱巴金娜",
       "keyword": "12月15日18:00",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804Q1V5NKHE.jpg",
@@ -972,7 +972,7 @@
       "title": "常冰玉、加里·威尔逊出战",
       "keyword": "12月15日18:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/15/7805NPSLSPOP.png",
@@ -999,10 +999,6 @@
         {
           "pID": "970315896",
           "name": "AI智慧观赛"
-        },
-        {
-          "pID": "970315897",
-          "name": "AI智慧观赛"
         }
       ]
     },
@@ -1012,7 +1008,7 @@
       "title": "NBA精彩重播：76人vs魔术",
       "keyword": "12月15日18:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "NBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/15/7805M371351N.jpg",
@@ -1040,7 +1036,7 @@
       "title": "透过积分看乒坛！畅聊新旧两套世界排名",
       "keyword": "12月15日18:00",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "乒乓狂想",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PF91UUE0.png",
@@ -1427,6 +1423,10 @@
         {
           "pID": "970316016",
           "name": "4号桌"
+        },
+        {
+          "pID": "970316037",
+          "name": "AI智慧观赛"
         },
         {
           "pID": "970316119",
