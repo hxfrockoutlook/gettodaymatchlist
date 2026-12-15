@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-16 06:37:47",
+  "updateTime": "2026-12-16 07:02:03",
   "data": [
     {
       "mgdbId": "120000603851",
@@ -121,16 +121,20 @@
       },
       "nodes": [
         {
-          "pID": "970260253",
-          "name": "乔迁"
+          "pID": "970455638",
+          "name": "全场集锦"
         },
         {
-          "pID": "970260268",
-          "name": "赛场原声"
+          "pID": "970455682",
+          "name": "全场回放"
         },
         {
-          "pID": "970281146",
-          "name": "智能解说"
+          "pID": "970455687",
+          "name": "全场回放（乔迁）"
+        },
+        {
+          "pID": "970455690",
+          "name": "全场回放"
         }
       ]
     },
@@ -168,10 +172,10 @@
       "title": "国王杯1/16决赛",
       "keyword": "12月16日04:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "卡塔戈诺瓦市政体育场",
       "competitionName": "国王杯",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000603955/287619_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806K1RNJVH5.jpeg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCILTS5IV.png",
       "pkInfoTitle": "卡塔赫纳 vs 塞维利亚",
       "modifyTitle": "国王杯1/16决赛",
@@ -196,7 +200,7 @@
       "title": "国王杯1/16决赛",
       "keyword": "12月16日04:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Estadio El Maulí",
       "competitionName": "国王杯",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603956/202612081800_386522_H169_1080.webp",
@@ -209,12 +213,8 @@
       },
       "nodes": [
         {
-          "pID": "970290573",
-          "name": "张天翼"
-        },
-        {
-          "pID": "970290683",
-          "name": "赛场原声"
+          "pID": "970455745",
+          "name": "全场集锦"
         }
       ]
     },
@@ -755,7 +755,12 @@
       "matchInfo": {
         "time": "12月16日19:30"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970413716",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000593898",
