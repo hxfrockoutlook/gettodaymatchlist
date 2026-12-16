@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-16 22:32:13",
+  "updateTime": "2026-12-16 23:02:04",
   "data": [
     {
       "mgdbId": "120000603851",
@@ -692,7 +692,7 @@
     },
     {
       "mgdbId": "120000600672",
-      "pID": "970206028",
+      "pID": "970476899",
       "title": "WCBA常规赛B组",
       "keyword": "12月16日19:30",
       "sportItemId": "2",
@@ -709,12 +709,8 @@
       },
       "nodes": [
         {
-          "pID": "970206028",
-          "name": "解说"
-        },
-        {
-          "pID": "970206036",
-          "name": "赛场原声"
+          "pID": "970476899",
+          "name": "全场集锦"
         }
       ]
     },
@@ -883,7 +879,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "辽宁本钢vs北京首钢",
       "modifyTitle": "CBA常规赛第14轮",
-      "presenters": "连睿 巩晓彬 杨鸣",
+      "presenters": "连睿 巩晓彬 杨��",
       "matchInfo": {
         "time": "12月16日19:35"
       },
@@ -1044,7 +1040,7 @@
     },
     {
       "mgdbId": "120000593902",
-      "pID": "970475700",
+      "pID": "970476803",
       "title": "CBA常规赛第14轮",
       "keyword": "12月16日19:35",
       "sportItemId": "2",
@@ -1060,6 +1056,10 @@
         "time": "12月16日19:35"
       },
       "nodes": [
+        {
+          "pID": "970476803",
+          "name": "全场集锦"
+        },
         {
           "pID": "970476346",
           "name": "全场回放（石楷文）"
@@ -1077,6 +1077,10 @@
           "name": "全场回放（赛场原声）"
         },
         {
+          "pID": "970476883",
+          "name": "全场精华"
+        },
+        {
           "pID": "970474146",
           "name": "第一节"
         },
@@ -1087,6 +1091,10 @@
         {
           "pID": "970475060",
           "name": "第三节"
+        },
+        {
+          "pID": "970477160",
+          "name": "第四节"
         }
       ]
     },
@@ -1148,7 +1156,7 @@
     },
     {
       "mgdbId": "120000600526",
-      "pID": "970205796",
+      "pID": "970476757",
       "title": "WCBA常规赛A组",
       "keyword": "12月16日20:00",
       "sportItemId": "2",
@@ -1165,19 +1173,15 @@
       },
       "nodes": [
         {
-          "pID": "970205796",
-          "name": "解说"
-        },
-        {
-          "pID": "970205809",
-          "name": "赛场原声"
+          "pID": "970476757",
+          "name": "全场集锦"
         }
       ]
     },
     {
       "mgdbId": "120000604224",
-      "pID": "970463829",
-      "title": "吴宜泽迎战袁思俊 常冰玉PK张安达",
+      "pID": "970463872",
+      "title": "吴宜泽4-1袁思俊 常冰玉PK张安达",
       "keyword": "12月16日21:00",
       "sportItemId": "8",
       "matchStatus": "1",
@@ -1185,13 +1189,17 @@
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806LF6BEOLR.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "吴宜泽迎战袁思俊 常冰玉PK张安达",
-      "modifyTitle": "斯诺克苏格兰公开赛第二轮：吴宜泽迎战袁思俊 常冰玉PK张安达",
-      "presenters": "秦正 麦特威 杨江浩",
+      "pkInfoTitle": "吴宜泽4-1袁思俊 常冰玉PK张安达",
+      "modifyTitle": "斯诺克苏格兰公开赛第二轮：吴宜泽4-1袁思俊 常冰玉PK张安达",
+      "presenters": "杨江浩 秦正 麦特威",
       "matchInfo": {
         "time": "12月16日21:00"
       },
       "nodes": [
+        {
+          "pID": "970463872",
+          "name": "解说：杨江浩"
+        },
         {
           "pID": "970315143",
           "name": "AI智慧观赛"
@@ -1213,10 +1221,6 @@
           "name": "4号桌"
         },
         {
-          "pID": "970463872",
-          "name": "解说：杨江浩"
-        },
-        {
           "pID": "970463829",
           "name": "解说：秦正"
         },
@@ -1228,10 +1232,10 @@
     },
     {
       "mgdbId": "300000002723",
-      "pID": "970407433",
+      "pID": "970477063",
       "title": "《球你别说了》热议青岛刘维伟辞职",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806J4VEL5JA.jpg",
@@ -1241,6 +1245,10 @@
       "presenters": "王冠证 贾磊 霍楠",
       "matchInfo": {},
       "nodes": [
+        {
+          "pID": "970477063",
+          "name": "经济压力！贾磊谈赵嘉义：管理层教练不希望其离队但预算有限"
+        },
         {
           "pID": "970407433",
           "name": "王冠证 贾磊 霍楠"
