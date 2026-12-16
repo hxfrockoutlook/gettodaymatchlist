@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-16 16:01:50",
+  "updateTime": "2026-12-16 16:32:32",
   "data": [
     {
       "mgdbId": "120000603851",
@@ -396,7 +396,7 @@
     },
     {
       "mgdbId": "120000588539",
-      "pID": "970466421",
+      "pID": "970468335",
       "title": "NBA常规赛",
       "keyword": "12月16日12:00",
       "sportItemId": "2",
@@ -413,6 +413,22 @@
       },
       "nodes": [
         {
+          "pID": "970468335",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970468191",
+          "name": "全场回放（孙博、丁彦雨航、周鹏、秋童）"
+        },
+        {
+          "pID": "970468531",
+          "name": "全场回放（邢晨）"
+        },
+        {
+          "pID": "970468812",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970463020",
           "name": "第一节"
         },
@@ -427,10 +443,6 @@
         {
           "pID": "970466644",
           "name": "第四节"
-        },
-        {
-          "pID": "970468191",
-          "name": "全场回放（孙博、丁彦雨航、周鹏、秋童）"
         }
       ]
     },
@@ -603,7 +615,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "NBA经典赛事",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806JBG12ETU.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
       "pkInfoTitle": "NBA精彩重播：马刺vs骑士",
       "modifyTitle": "NBA经典赛事",
