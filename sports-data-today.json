@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-17 08:02:00",
+  "updateTime": "2026-12-17 08:31:51",
   "data": [
     {
       "mgdbId": "120000603857",
@@ -283,30 +283,6 @@
       ]
     },
     {
-      "mgdbId": "120000604259",
-      "pID": "970402976",
-      "title": "高尔夫尊中国公开赛Day1",
-      "keyword": "12月17日07:30",
-      "sportItemId": "8",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "高尔夫尊中国公开赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806JDGUG2V9.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/14/100000001613106111f3.png",
-      "pkInfoTitle": "高尔夫尊中国公开赛Day1",
-      "modifyTitle": "高尔夫尊中国公开赛Day1",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月17日07:30"
-      },
-      "nodes": [
-        {
-          "pID": "970402976",
-          "name": "清流播出"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000588540",
       "pID": "970289233",
       "title": "NBA常规赛",
@@ -477,10 +453,6 @@
           "name": "同看太阳vs活塞"
         },
         {
-          "pID": "970289450",
-          "name": "同播勇士vs步行者"
-        },
-        {
           "pID": "970289233",
           "name": "同看快船vs黄蜂"
         },
@@ -516,7 +488,7 @@
       "title": "中国上海站 2",
       "keyword": "12月17日08:03",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "短道速滑世界巡回赛",
       "padImg": "",
@@ -540,7 +512,7 @@
       "title": "NBA常规赛",
       "keyword": "12月17日08:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "巴克莱中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806IFQCIL3S.png",
@@ -568,7 +540,7 @@
       "title": "NBA常规赛",
       "keyword": "12月17日08:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "丰业银行球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806IG0BA6P5.png",
@@ -583,6 +555,10 @@
         {
           "pID": "970289849",
           "name": "王冠证"
+        },
+        {
+          "pID": "970289805",
+          "name": "同看独行侠vs篮网"
         },
         {
           "pID": "970287487",
@@ -907,6 +883,30 @@
         {
           "pID": "970354250",
           "name": "智能字幕"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604259",
+      "pID": "970402976",
+      "title": "高尔夫尊中国公开赛Day1",
+      "keyword": "12月17日11:00",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "高尔夫尊中国公开赛",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806JDGUG2V9.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/14/100000001613106111f3.png",
+      "pkInfoTitle": "高尔夫尊中国公开赛Day1",
+      "modifyTitle": "高尔夫尊中国公��赛Day1",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月17日11:00"
+      },
+      "nodes": [
+        {
+          "pID": "970402976",
+          "name": "清流播出"
         }
       ]
     },
