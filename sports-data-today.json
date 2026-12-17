@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-18 04:31:44",
+  "updateTime": "2026-12-18 05:01:50",
   "data": [
     {
       "mgdbId": "120000603921",
@@ -8,7 +8,7 @@
       "title": "国王杯1/16决赛",
       "keyword": "12月18日02:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Estadi Nacional",
       "competitionName": "国王杯",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603921/202612081445_523751_H169_1080.webp",
@@ -36,7 +36,7 @@
       "title": "国王杯1/16决赛",
       "keyword": "12月18日02:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "拉蒙·德卡兰萨体育场",
       "competitionName": "国王杯",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603949/202612081635_766963_H169_1080.webp",
@@ -49,56 +49,52 @@
       },
       "nodes": [
         {
-          "pID": "970287588",
-          "name": "梁祥宇"
-        },
-        {
-          "pID": "970287611",
-          "name": "赛场原声"
+          "pID": "970509185",
+          "name": "全场回放（梁祥宇）"
         }
       ]
     },
     {
       "mgdbId": "120000604227",
-      "pID": "970485302",
-      "title": "吴宜泽4-0张安达 赵心童VS斯佳辉",
+      "pID": "970315448",
+      "title": "吴宜泽4-0张安达 赵心童3-4斯佳辉",
       "keyword": "12月18日03:00",
       "sportItemId": "8",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807I2AST50U.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808DMP5HNIR.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "吴宜泽4-0张安达 赵心童VS斯佳辉",
-      "modifyTitle": "斯诺克苏格兰公开赛第三轮：吴宜泽4-0张安达 赵心童VS斯佳辉",
+      "pkInfoTitle": "吴宜泽4-0张安达 赵心童3-4斯佳辉",
+      "modifyTitle": "斯诺克苏格兰公开赛第三轮：吴宜泽4-0张安达 赵心童3-4斯佳辉",
       "presenters": "朱峰立 秦正 麦特威",
       "matchInfo": {
         "time": "12月18日03:00"
       },
       "nodes": [
         {
-          "pID": "970485302",
-          "name": "解说：朱峰立"
-        },
-        {
-          "pID": "970485285",
-          "name": "粤语解说：麦特威"
+          "pID": "970315448",
+          "name": "2号桌"
         },
         {
           "pID": "970315429",
           "name": "1号桌"
         },
         {
-          "pID": "970315448",
-          "name": "2号桌"
-        },
-        {
           "pID": "970315621",
           "name": "AI智慧观赛"
         },
         {
+          "pID": "970485302",
+          "name": "解说：朱峰立"
+        },
+        {
           "pID": "970485358",
           "name": "解说：秦正"
+        },
+        {
+          "pID": "970485285",
+          "name": "粤语解说：麦特威"
         }
       ]
     },
