@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-17 10:31:56",
+  "updateTime": "2026-12-17 11:01:55",
   "data": [
     {
       "mgdbId": "120000603857",
@@ -284,7 +284,7 @@
     },
     {
       "mgdbId": "120000588540",
-      "pID": "970483412",
+      "pID": "970485644",
       "title": "NBA常规赛",
       "keyword": "12月17日08:00",
       "sportItemId": "2",
@@ -300,6 +300,14 @@
         "time": "12月17日08:00"
       },
       "nodes": [
+        {
+          "pID": "970485644",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970485746",
+          "name": "全场回放（贾磊）"
+        },
         {
           "pID": "970481874",
           "name": "第一节"
@@ -320,7 +328,7 @@
     },
     {
       "mgdbId": "120000588541",
-      "pID": "970482302",
+      "pID": "970485775",
       "title": "NBA常规赛",
       "keyword": "12月17日08:00",
       "sportItemId": "2",
@@ -337,6 +345,10 @@
       },
       "nodes": [
         {
+          "pID": "970485775",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970481938",
           "name": "第一节"
         },
@@ -347,19 +359,23 @@
         {
           "pID": "970484086",
           "name": "第三节"
+        },
+        {
+          "pID": "970485404",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588542",
-      "pID": "970289669",
+      "pID": "970484670",
       "title": "NBA常规赛",
       "keyword": "12月17日08:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "安利中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806LQH6DM43.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807I99ETOUD.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "骑士VS魔术",
       "modifyTitle": "NBA常规赛",
@@ -369,30 +385,30 @@
       },
       "nodes": [
         {
-          "pID": "970289669",
-          "name": "姜帆 马健 闫宇峰"
+          "pID": "970481962",
+          "name": "第一节"
         },
         {
-          "pID": "970289450",
-          "name": "同看勇士vs步行者"
+          "pID": "970482565",
+          "name": "第二节"
         },
         {
-          "pID": "970289113",
-          "name": "同看奇才vs凯尔特人"
+          "pID": "970484106",
+          "name": "第三节"
         },
         {
-          "pID": "970289593",
-          "name": "英文原声"
+          "pID": "970485509",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588543",
-      "pID": "970289450",
+      "pID": "970483204",
       "title": "NBA常规赛",
       "keyword": "12月17日08:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "盖恩布里奇体育馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807I8596B28.png",
@@ -405,33 +421,37 @@
       },
       "nodes": [
         {
-          "pID": "970289450",
-          "name": "庄宁宇 刘炜 殷文玉"
+          "pID": "970485969",
+          "name": "全场回放（英文原声）"
         },
         {
-          "pID": "970289669",
-          "name": "同看骑士vs魔术"
+          "pID": "970481921",
+          "name": "第一节"
         },
         {
-          "pID": "970289431",
-          "name": "拜月宁"
+          "pID": "970482379",
+          "name": "第二节"
         },
         {
-          "pID": "970289504",
-          "name": "英文原声"
+          "pID": "970483832",
+          "name": "第三节"
+        },
+        {
+          "pID": "970485412",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588544",
-      "pID": "970289113",
+      "pID": "970481864",
       "title": "NBA常规赛",
       "keyword": "12月17日08:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "TD彼岸花园",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806IFKIA72H.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807IAIUF54O.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "奇才VS凯尔特人",
       "modifyTitle": "NBA常规赛",
@@ -441,20 +461,20 @@
       },
       "nodes": [
         {
-          "pID": "970289113",
-          "name": "蔡凯臣"
+          "pID": "970481945",
+          "name": "第一节"
         },
         {
-          "pID": "970289365",
-          "name": "同看太阳vs活塞"
+          "pID": "970483108",
+          "name": "第二节"
         },
         {
-          "pID": "970289233",
-          "name": "同看快船vs黄蜂"
+          "pID": "970484941",
+          "name": "第三节"
         },
         {
-          "pID": "970289038",
-          "name": "英文原声"
+          "pID": "970486256",
+          "name": "第四节"
         }
       ]
     },
@@ -512,14 +532,14 @@
     },
     {
       "mgdbId": "120000588546",
-      "pID": "970289849",
+      "pID": "970482607",
       "title": "NBA常规赛",
       "keyword": "12月17日08:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "丰业银行球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806IG0BA6P5.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807IB59MD7Q.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "马刺VS猛龙",
       "modifyTitle": "NBA常规赛",
@@ -529,20 +549,16 @@
       },
       "nodes": [
         {
-          "pID": "970289849",
-          "name": "王冠证"
+          "pID": "970483899",
+          "name": "第一节"
         },
         {
-          "pID": "970289805",
-          "name": "同看独行侠vs篮网"
+          "pID": "970483903",
+          "name": "第二节"
         },
         {
-          "pID": "970289865",
-          "name": "王晓晨"
-        },
-        {
-          "pID": "970287487",
-          "name": "英文原声"
+          "pID": "970485435",
+          "name": "第三节"
         }
       ]
     },
@@ -725,16 +741,16 @@
       },
       "nodes": [
         {
-          "pID": "970429814",
-          "name": "张靖松"
-        },
-        {
           "pID": "970429293",
           "name": "1号桌"
         },
         {
           "pID": "970429453",
           "name": "6号桌"
+        },
+        {
+          "pID": "970429814",
+          "name": "张靖松"
         },
         {
           "pID": "970429334",
@@ -745,24 +761,16 @@
           "name": "3号桌"
         },
         {
-          "pID": "970429501",
-          "name": "7号桌"
-        },
-        {
-          "pID": "970429578",
-          "name": "10号桌"
-        },
-        {
-          "pID": "970429601",
-          "name": "11号桌"
+          "pID": "970429397",
+          "name": "4号桌"
         },
         {
           "pID": "970429437",
           "name": "5号桌"
         },
         {
-          "pID": "970429397",
-          "name": "4号桌"
+          "pID": "970429501",
+          "name": "7号桌"
         },
         {
           "pID": "970429526",
@@ -771,6 +779,14 @@
         {
           "pID": "970429539",
           "name": "9号桌"
+        },
+        {
+          "pID": "970429578",
+          "name": "10号桌"
+        },
+        {
+          "pID": "970429601",
+          "name": "11号桌"
         },
         {
           "pID": "970429630",
@@ -868,7 +884,7 @@
       "title": "高尔夫尊中国公开赛Day1",
       "keyword": "12月17日11:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "高尔夫尊中国公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/16/7806JDGUG2V9.jpg",
@@ -1007,6 +1023,30 @@
         {
           "pID": "970286072",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604424",
+      "pID": "970483035",
+      "title": "中国篮球放映室：2018-2019赛季第45轮 辽粤大战",
+      "keyword": "12月17日15:30",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807IB7KMFCO.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png",
+      "pkInfoTitle": "中国篮球放映室：2018-2019赛季第45轮 辽粤大战",
+      "modifyTitle": "CBA经典赛事",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月17日15:30"
+      },
+      "nodes": [
+        {
+          "pID": "970483035",
+          "name": "伪直播"
         }
       ]
     },
@@ -1384,7 +1424,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "庞俊旭周跃龙出战 江俊PK凯伦·威尔逊",
       "modifyTitle": "斯诺克苏格兰公开赛第三轮：庞俊旭周跃龙出战 江俊PK凯伦·威尔逊",
-      "presenters": "柏林",
+      "presenters": "柏林 涂子轩",
       "matchInfo": {
         "time": "12月17日21:00"
       },
@@ -1396,6 +1436,10 @@
         {
           "pID": "970485275",
           "name": "柏林"
+        },
+        {
+          "pID": "970485409",
+          "name": "涂子轩"
         }
       ]
     },
