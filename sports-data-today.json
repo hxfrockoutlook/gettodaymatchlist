@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-17 16:02:03",
+  "updateTime": "2026-12-17 16:32:08",
   "data": [
     {
       "mgdbId": "120000603857",
@@ -122,7 +122,7 @@
         },
         {
           "pID": "970481030",
-          "name": "【回放】尼尔·罗伯逊4-0瑞恩·戴（赛场原声）"
+          "name": "【回放】尼尔·罗伯��4-0瑞恩·戴（赛场原声）"
         },
         {
           "pID": "970481052",
@@ -206,7 +206,7 @@
         },
         {
           "pID": "970480408",
-          "name": "全场回放（周楚雄）"
+          "name": "全���回放（周楚雄）"
         }
       ]
     },
@@ -1129,12 +1129,8 @@
       },
       "nodes": [
         {
-          "pID": "970287726",
-          "name": "涂远"
-        },
-        {
-          "pID": "970287758",
-          "name": "赛场原声"
+          "pID": "970495187",
+          "name": "全场回放（涂远）"
         }
       ]
     },
@@ -1220,7 +1216,7 @@
       "title": "广东四强赛-广东实验vs东莞光明",
       "keyword": "12月17日16:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "Jr. NBA",
       "padImg": "",
@@ -1372,6 +1368,30 @@
         {
           "pID": "970317266",
           "name": "篮色狂想"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604369",
+      "pID": "970438170",
+      "title": "NBA精彩重播：湖人vs森林狼",
+      "keyword": "12月17日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807GAEPVKEN.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：湖人vs森林狼",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "邵化谦 霍楠 季孟年",
+      "matchInfo": {
+        "time": "12月17日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970438170",
+          "name": "邵化谦 霍楠 季孟年"
         }
       ]
     },
