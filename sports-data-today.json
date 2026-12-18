@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-18 13:32:13",
+  "updateTime": "2026-12-18 14:02:03",
   "data": [
     {
       "mgdbId": "120000603921",
@@ -296,11 +296,11 @@
     },
     {
       "mgdbId": "120000604278",
-      "pID": "970432383",
+      "pID": "970517796",
       "title": "林高远、周启豪带队取胜 蒯曼率队夺开门红",
       "keyword": "12月18日09:00",
       "sportItemId": "7",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "全国乒乓球锦标赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808FSGU3E1B.png",
@@ -313,16 +313,12 @@
       },
       "nodes": [
         {
+          "pID": "970517796",
+          "name": "【集锦】广东男一队3-1山东男队"
+        },
+        {
           "pID": "970432383",
           "name": "14号桌"
-        },
-        {
-          "pID": "970431484",
-          "name": "4号桌"
-        },
-        {
-          "pID": "970432289",
-          "name": "11号桌"
         },
         {
           "pID": "970432503",
@@ -339,6 +335,10 @@
         {
           "pID": "970430723",
           "name": "3号桌"
+        },
+        {
+          "pID": "970431484",
+          "name": "4号桌"
         },
         {
           "pID": "970431514",
@@ -363,6 +363,10 @@
         {
           "pID": "970432261",
           "name": "10号桌"
+        },
+        {
+          "pID": "970432289",
+          "name": "11号桌"
         },
         {
           "pID": "970432330",
@@ -408,7 +412,7 @@
     },
     {
       "mgdbId": "120000588555",
-      "pID": "970518218",
+      "pID": "970519072",
       "title": "NBA常规赛",
       "keyword": "12月18日10:00",
       "sportItemId": "2",
@@ -424,6 +428,10 @@
         "time": "12月18日10:00"
       },
       "nodes": [
+        {
+          "pID": "970519072",
+          "name": "全场集锦"
+        },
         {
           "pID": "970518094",
           "name": "全场回放（王冠证、殷文玉）"
@@ -576,7 +584,7 @@
       "title": "羽毛球经典回顾-总决赛小组赛",
       "keyword": "12月18日14:00",
       "sportItemId": "6",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807FNKJVCL5.png",
@@ -759,6 +767,30 @@
         {
           "pID": "970433702",
           "name": "16号桌"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604370",
+      "pID": "970438160",
+      "title": "NBA精彩重播：独行侠vs76人",
+      "keyword": "12月18日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：独行侠vs76人",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "杨健 曾令旭 王润陶",
+      "matchInfo": {
+        "time": "12月18日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970438160",
+          "name": "杨健 曾令旭 王润陶"
         }
       ]
     },
