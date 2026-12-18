@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-19 07:02:51",
+  "updateTime": "2026-12-19 07:32:36",
   "data": [
     {
       "mgdbId": "120000604021",
@@ -190,7 +190,7 @@
       "mgdbId": "120000588111",
       "pID": "970466946",
       "title": "德甲联赛",
-      "keyword": "12月19日03:30",
+      "keyword": "12月19��03:30",
       "sportItemId": "1",
       "matchStatus": "2",
       "matchField": "慕尼黑竞技场",
@@ -201,7 +201,7 @@
       "modifyTitle": "德甲联赛",
       "presenters": "李霄 王宇",
       "matchInfo": {
-        "time": "12月19日03:30"
+        "time": "12月19��03:30"
       },
       "nodes": [
         {
@@ -241,6 +241,10 @@
       },
       "nodes": [
         {
+          "pID": "970539479",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970539341",
           "name": "全场回放（刘腾、贺宇）"
         },
@@ -260,7 +264,7 @@
       "title": "荷兰海伦芬站 2",
       "keyword": "12月19日07:30",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "速度滑冰世界杯",
       "padImg": "",
