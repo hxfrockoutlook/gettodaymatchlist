@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-18 14:02:03",
+  "updateTime": "2026-12-18 14:32:19",
   "data": [
     {
       "mgdbId": "120000603921",
@@ -437,6 +437,10 @@
           "name": "全场回放（王冠证、殷文玉）"
         },
         {
+          "pID": "970518988",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970514236",
           "name": "第一节"
         },
@@ -508,7 +512,7 @@
       "title": "精彩回顾：萨巴伦卡 vs 佩古拉",
       "keyword": "12月18日12:00",
       "sportItemId": "9",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807HAI0PPJH.jpg",
@@ -521,12 +525,8 @@
       },
       "nodes": [
         {
-          "pID": "970292475",
-          "name": "萨巴伦卡 vs 佩古拉"
-        },
-        {
-          "pID": "970292506",
-          "name": "赛场原声"
+          "pID": "967492771",
+          "name": "【回放】萨巴伦卡2-0佩古拉（李宁、王蔷）（50帧原画）"
         }
       ]
     },
@@ -560,7 +560,7 @@
       "title": "挪威斯塔万格站 2",
       "keyword": "12月18日13:30",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "速度滑冰世界杯",
       "padImg": "",
@@ -571,12 +571,7 @@
       "matchInfo": {
         "time": "12月18日13:30"
       },
-      "nodes": [
-        {
-          "pID": "970497792",
-          "name": "解说"
-        }
-      ]
+      "nodes": []
     },
     {
       "mgdbId": "120000604379",
@@ -1307,7 +1302,7 @@
     {
       "mgdbId": "120000604228",
       "pID": "970515037",
-      "title": "周跃龙PK囧哥 庞俊旭大战老马",
+      "title": "周跃龙VS凯伦·威尔逊 庞俊旭大战老马",
       "keyword": "12月18日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -1315,8 +1310,8 @@
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808F0JQR7SJ.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "周跃龙PK囧哥 庞俊旭大战老马",
-      "modifyTitle": "斯诺克苏格兰公开赛1/4决赛：周跃龙PK囧哥 庞俊旭大战老马",
+      "pkInfoTitle": "周跃龙VS凯伦·威尔逊 庞俊旭大战老马",
+      "modifyTitle": "斯诺克苏格兰公开赛1/4决赛：周跃龙VS凯伦·威尔逊 庞俊旭大战老马",
       "presenters": "小罗 麦特威 柏林",
       "matchInfo": {
         "time": "12月18日21:00"
@@ -1335,16 +1330,16 @@
           "name": "解说：柏林"
         },
         {
+          "pID": "970315677",
+          "name": "AI智慧观赛"
+        },
+        {
           "pID": "970315642",
           "name": "1号桌"
         },
         {
           "pID": "970315660",
           "name": "2号桌"
-        },
-        {
-          "pID": "970315677",
-          "name": "AI智慧观赛"
         }
       ]
     },
@@ -1357,7 +1352,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "ONE冠军赛",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808D0GFF6R7.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/7/16/1000000015101065ca9b.png",
       "pkInfoTitle": "ONE周五格斗夜183：贾拉猜VS博斯",
       "modifyTitle": "ONE周五格斗夜183：贾拉猜VS博斯",
