@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-18 10:01:50",
+  "updateTime": "2026-12-18 10:31:46",
   "data": [
     {
       "mgdbId": "120000603921",
@@ -20,6 +20,10 @@
         "time": "12月18日02:00"
       },
       "nodes": [
+        {
+          "pID": "970512909",
+          "name": "全场集锦"
+        },
         {
           "pID": "970509229",
           "name": "全场回放（洪宇青）"
@@ -44,6 +48,10 @@
         "time": "12月18日02:00"
       },
       "nodes": [
+        {
+          "pID": "970512477",
+          "name": "全场集锦"
+        },
         {
           "pID": "970509185",
           "name": "全场回放（梁祥宇）"
@@ -195,7 +203,7 @@
       "matchStatus": "1",
       "matchField": "康卡斯特移动球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807IQJN5MDR.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808FB0GS971.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "独行侠VS76人",
       "modifyTitle": "NBA常规赛",
@@ -277,10 +285,6 @@
           "name": "2号桌"
         },
         {
-          "pID": "970431484",
-          "name": "4号桌"
-        },
-        {
           "pID": "970431514",
           "name": "5号桌"
         },
@@ -335,6 +339,10 @@
         {
           "pID": "970432472",
           "name": "16号桌"
+        },
+        {
+          "pID": "970431484",
+          "name": "4号桌"
         }
       ]
     },
