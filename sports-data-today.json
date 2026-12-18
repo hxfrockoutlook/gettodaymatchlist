@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-18 18:02:00",
+  "updateTime": "2026-12-18 18:32:27",
   "data": [
     {
       "mgdbId": "120000603921",
@@ -190,7 +190,7 @@
         },
         {
           "pID": "970514898",
-          "name": "全���回放（邢晨）"
+          "name": "全场回放（邢晨）"
         },
         {
           "pID": "970514867",
@@ -622,11 +622,7 @@
       "nodes": [
         {
           "pID": "667845130",
-          "name": "19/20赛季CBA常规赛第24轮全场回放：辽宁95:105广东（小黑、陈正昊）"
-        },
-        {
-          "pID": "970483101",
-          "name": "解说"
+          "name": "全场回放（小黑、陈正昊）"
         }
       ]
     },
@@ -684,14 +680,14 @@
     },
     {
       "mgdbId": "120000604279",
-      "pID": "970432905",
+      "pID": "970432577",
       "title": "林高远领衔广东出战 黄友政率队争连胜",
       "keyword": "12月18日17:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国乒乓球锦标赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808DVGS7TN3.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808E6JNID3S.png",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png",
       "pkInfoTitle": "林高远领衔广东出战 黄友政率队争连胜",
       "modifyTitle": "全国乒乓球锦标赛男女团1/4决赛、男女单资格赛第3轮",
@@ -705,16 +701,16 @@
           "name": "徐儒叶"
         },
         {
+          "pID": "970432577",
+          "name": "3号桌"
+        },
+        {
           "pID": "970432905",
           "name": "5号桌"
         },
         {
           "pID": "970432991",
           "name": "6号桌"
-        },
-        {
-          "pID": "970432577",
-          "name": "3号桌"
         },
         {
           "pID": "970432562",
@@ -850,7 +846,7 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808FE1AN63O.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/08/21/77KVD4MV77K9.png",
       "pkInfoTitle": "蓝鹰奇迹因何而起 拆解曼联当下谜题",
-      "modifyTitle": "《绿茵狂想：联���季》第18期",
+      "modifyTitle": "《绿茵狂想：联赛季》第18期",
       "presenters": "",
       "matchInfo": {},
       "nodes": [
@@ -1403,6 +1399,21 @@
           "name": "解说"
         }
       ]
+    },
+    {
+      "mgdbId": "300000002740",
+      "title": "《球你别说了》没有三分的广东？",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
+      "pkInfoTitle": "《球你别说了》没有三分的广东？",
+      "modifyTitle": "《球你别说了》没有三分的广东？",
+      "presenters": "",
+      "matchInfo": {},
+      "nodes": []
     }
   ]
 }
