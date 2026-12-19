@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-19 12:32:43",
+  "updateTime": "2026-12-19 13:03:20",
   "data": [
     {
       "mgdbId": "120000604021",
@@ -688,7 +688,7 @@
     },
     {
       "mgdbId": "120000588564",
-      "pID": "970545670",
+      "pID": "970547301",
       "title": "NBA常规赛",
       "keyword": "12月19日09:00",
       "sportItemId": "2",
@@ -704,6 +704,10 @@
         "time": "12月19日09:00"
       },
       "nodes": [
+        {
+          "pID": "970547301",
+          "name": "全场集锦"
+        },
         {
           "pID": "970546587",
           "name": "全场回放（徐秦威、徐咏、郭维盛、王羽希）"
@@ -727,10 +731,6 @@
         {
           "pID": "970545775",
           "name": "第四节"
-        },
-        {
-          "pID": "970546775",
-          "name": "全场回放"
         }
       ]
     },
@@ -862,7 +862,7 @@
         },
         {
           "pID": "970546464",
-          "name": "全场回放（英文原声）"
+          "name": "全场回放（英文原���）"
         },
         {
           "pID": "970542298",
@@ -961,15 +961,15 @@
     {
       "mgdbId": "120000604280",
       "pID": "970429775",
-      "title": "蒯曼率队晋级女团决赛 牛冠凯vs王梓宁",
+      "title": "蒯曼率队晋级女团决赛 周雨vs李陆同",
       "keyword": "12月19日10:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国乒乓球锦标赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/19/7809D0DHDSUV.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/19/7809D2HHPH2S.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png",
-      "pkInfoTitle": "蒯曼率队晋级女团决赛 牛冠凯vs王梓宁",
+      "pkInfoTitle": "蒯曼率队晋级女团决赛 周雨vs李陆同",
       "modifyTitle": "全国乒乓球锦标赛女团半决赛、男单正赛第1轮",
       "presenters": "李柯鑫 王睿涓",
       "matchInfo": {
@@ -977,16 +977,12 @@
       },
       "nodes": [
         {
-          "pID": "970429775",
-          "name": "李柯鑫"
-        },
-        {
-          "pID": "970429495",
-          "name": "8号桌"
-        },
-        {
           "pID": "970429792",
           "name": "王睿涓"
+        },
+        {
+          "pID": "970429775",
+          "name": "李柯鑫"
         },
         {
           "pID": "970429314",
@@ -1047,6 +1043,10 @@
         {
           "pID": "970429763",
           "name": "16号桌"
+        },
+        {
+          "pID": "970429495",
+          "name": "8号桌"
         }
       ]
     },
@@ -1184,7 +1184,7 @@
       "title": "21-22赛季第17轮 辽粤大战",
       "keyword": "12月19日13:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808DIUVJGKH.jpg",
@@ -1450,7 +1450,7 @@
       "sportItemId": "1",
       "matchStatus": "0",
       "matchField": "",
-      "competitionName": "琼超",
+      "competitionName": "琼��",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604257/202612141015_154317_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png",
       "pkInfoTitle": "昌江VS乐东",
@@ -1475,7 +1475,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "CBA经典赛事",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808DL4BOAIP.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/19/7809D3RFR6NI.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png",
       "pkInfoTitle": "21-22赛季第22轮 辽粤大战",
       "modifyTitle": "CBA经典赛事",
@@ -2191,7 +2191,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "周跃龙 vs 庞俊旭",
       "modifyTitle": "斯诺克苏格兰公开赛半决赛：周跃龙 vs 庞俊旭",
-      "presenters": "",
+      "presenters": "小罗",
       "matchInfo": {
         "time": "12月19日21:00"
       },
@@ -2203,6 +2203,10 @@
         {
           "pID": "970315855",
           "name": "AI智慧观赛"
+        },
+        {
+          "pID": "970547280",
+          "name": "小罗"
         }
       ]
     },
