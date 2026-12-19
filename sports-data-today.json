@@ -1,11 +1,11 @@
 {
   "success": true,
-  "updateTime": "2026-12-20 06:02:37",
+  "updateTime": "2026-12-20 06:32:44",
   "data": [
     {
       "mgdbId": "120000604414",
       "pID": "970486504",
-      "title": "PFL里昂站：拉皮吕斯VS麦基",
+      "title": "拉皮吕斯KO麦基 巴特尔绞杀阿坦加纳",
       "keyword": "12月20日00:00",
       "sportItemId": "5",
       "matchStatus": "2",
@@ -13,13 +13,17 @@
       "competitionName": "PFL",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808FKJEVEVS.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/3/31/100000001408106a8f70.png",
-      "pkInfoTitle": "PFL里昂站：拉皮吕斯VS麦基",
+      "pkInfoTitle": "拉皮吕斯KO麦基 巴特尔绞杀阿坦加纳",
       "modifyTitle": "PFL里昂站：拉皮吕斯VS麦基",
       "presenters": "何鹏",
       "matchInfo": {
         "time": "12月20日00:00"
       },
       "nodes": [
+        {
+          "pID": "970577367",
+          "name": "拉皮吕斯VS麦基"
+        },
         {
           "pID": "970576437",
           "name": "阿坦加纳VS巴特尔"
@@ -233,15 +237,15 @@
     {
       "mgdbId": "120000604025",
       "pID": "970430926",
-      "title": "主场加持！普列戈皇家卡哈苏尔争胜",
+      "title": "大翻盘！普列戈金球盘2-0索卡霍博肯",
       "keyword": "12月20日02:00",
       "sportItemId": "7",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "乒乓球欧冠",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/19/7809CHGOR4TB.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png",
-      "pkInfoTitle": "主场加持！普列戈皇家卡哈苏尔争胜",
+      "pkInfoTitle": "大翻盘！普列戈金球盘2-0索卡霍博肯",
       "modifyTitle": "欧乒联男子欧冠联赛1/8决赛第二回合：普列戈皇家卡哈苏尔vs索卡霍博肯",
       "presenters": "李柯鑫",
       "matchInfo": {
@@ -249,12 +253,12 @@
       },
       "nodes": [
         {
-          "pID": "970430926",
-          "name": "李柯鑫"
-        },
-        {
           "pID": "970431264",
           "name": "赛场原声"
+        },
+        {
+          "pID": "970430926",
+          "name": "李柯鑫"
         }
       ]
     },
@@ -313,12 +317,16 @@
       },
       "nodes": [
         {
-          "pID": "970482861",
-          "name": "孙雨轩 刘腾"
+          "pID": "970577404",
+          "name": "超长版集锦"
         },
         {
-          "pID": "970482884",
-          "name": "赛场原声"
+          "pID": "970577411",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970577259",
+          "name": "全场回放（孙雨轩、刘腾）"
         }
       ]
     },
@@ -328,10 +336,10 @@
       "title": "西甲联赛",
       "keyword": "12月20日04:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "诺坎普球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586090/160668_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586090/937740_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
       "pkInfoTitle": "巴塞罗那 vs 皇家社会",
       "modifyTitle": "西甲联赛",
@@ -341,16 +349,12 @@
       },
       "nodes": [
         {
-          "pID": "970466372",
-          "name": "张昊泽 李欣"
+          "pID": "970577709",
+          "name": "全场回放"
         },
         {
-          "pID": "970466436",
-          "name": "赛场原声"
-        },
-        {
-          "pID": "970523422",
-          "name": "智能解说"
+          "pID": "970577726",
+          "name": "全场回放（张昊泽、李欣）"
         }
       ]
     },
@@ -714,7 +718,7 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/19/7809C7Q6KUBA.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png",
       "pkInfoTitle": "全国自由式滑雪空中技巧青少年锦标赛",
-      "modifyTitle": "全国自由式滑雪空中技巧青少年锦标赛",
+      "modifyTitle": "全国自由式滑雪空中技巧青少年锦��赛",
       "presenters": "",
       "matchInfo": {
         "time": "12月20日09:00"
