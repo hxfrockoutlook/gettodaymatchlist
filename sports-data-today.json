@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-20 00:02:48",
+  "updateTime": "2026-12-20 00:32:43",
   "data": [
     {
       "mgdbId": "120000604414",
@@ -88,7 +88,7 @@
       "title": "英超联赛",
       "keyword": "12月20日01:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "安菲尔德球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584126/114147_H169_sc.jpg",
@@ -702,11 +702,15 @@
       "nodes": [
         {
           "pID": "970518664",
-          "name": "陈瑞阳"
+          "name": "陈瑞���"
         },
         {
           "pID": "970518687",
           "name": "英文原声"
+        },
+        {
+          "pID": "970518664",
+          "name": "陈瑞阳"
         }
       ]
     },
