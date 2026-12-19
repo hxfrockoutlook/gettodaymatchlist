@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-19 08:32:44",
+  "updateTime": "2026-12-19 09:02:44",
   "data": [
     {
       "mgdbId": "120000604021",
@@ -143,6 +143,10 @@
         {
           "pID": "970539300",
           "name": "全场回放（李柯鑫）"
+        },
+        {
+          "pID": "970539834",
+          "name": "全场回放"
         }
       ]
     },
@@ -251,30 +255,6 @@
       ]
     },
     {
-      "mgdbId": "120000604472",
-      "pID": "970524993",
-      "title": "荷兰海伦芬站 2",
-      "keyword": "12月19日07:30",
-      "sportItemId": "8",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "速度滑冰世界杯",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png",
-      "pkInfoTitle": "荷兰海伦芬站 2",
-      "modifyTitle": "速度滑冰世界杯",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月19日07:30"
-      },
-      "nodes": [
-        {
-          "pID": "970524993",
-          "name": "解说"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000588556",
       "pID": "970287539",
       "title": "NBA常规赛",
@@ -283,7 +263,7 @@
       "matchStatus": "1",
       "matchField": "第一资本体育馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808D20E4J4F.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/19/7809BTAB39JT.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "尼克斯VS奇才",
       "modifyTitle": "NBA常规赛",
@@ -403,7 +383,7 @@
       "pID": "969918410",
       "title": "咪咕体育日报 第276期",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "咪咕体育日报",
       "padImg": "",
@@ -544,14 +524,14 @@
       "title": "NBA常规赛",
       "keyword": "12月19日09:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "卡西亚中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807G4TDPDME.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "快船VS热火",
       "modifyTitle": "NBA常规赛",
-      "presenters": "邵化谦",
+      "presenters": "邵化谦 徐秦威 连睿 吴博文 刘沛元 王琰博",
       "matchInfo": {
         "time": "12月19日09:00"
       },
@@ -563,6 +543,26 @@
         {
           "pID": "970287377",
           "name": "英文原声"
+        },
+        {
+          "pID": "970287466",
+          "name": "湖人vs森林狼"
+        },
+        {
+          "pID": "970287292",
+          "name": "火箭vs灰熊"
+        },
+        {
+          "pID": "970287655",
+          "name": "公牛vs马刺"
+        },
+        {
+          "pID": "970287553",
+          "name": "国王vs鹈鹕"
+        },
+        {
+          "pID": "970287381",
+          "name": "太阳vs雄鹿"
         }
       ]
     },
@@ -572,14 +572,14 @@
       "title": "NBA常规赛",
       "keyword": "12月19日09:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "冰沙国王中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807G0CBQFQR.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "国王VS鹈鹕",
       "modifyTitle": "NBA常规赛",
-      "presenters": "刘沛元",
+      "presenters": "刘沛元 徐秦威 连睿 邵化谦 吴博文 王琰博",
       "matchInfo": {
         "time": "12月19日09:00"
       },
@@ -591,6 +591,26 @@
         {
           "pID": "970287564",
           "name": "英文原声"
+        },
+        {
+          "pID": "970287466",
+          "name": "湖人vs森林狼"
+        },
+        {
+          "pID": "970287292",
+          "name": "火箭vs灰熊"
+        },
+        {
+          "pID": "970287444",
+          "name": "快船vs热火"
+        },
+        {
+          "pID": "970287655",
+          "name": "公牛vs马刺"
+        },
+        {
+          "pID": "970287381",
+          "name": "太阳vs雄鹿"
         }
       ]
     },
@@ -607,7 +627,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "湖人VS森林狼",
       "modifyTitle": "NBA常规赛",
-      "presenters": "徐秦威 徐咏 郭维盛",
+      "presenters": "徐秦威 徐咏 郭维盛 连睿 吴博文 邵化谦 刘沛元 王琰博",
       "matchInfo": {
         "time": "12月19日09:00"
       },
@@ -619,6 +639,26 @@
         {
           "pID": "970287508",
           "name": "英文原声"
+        },
+        {
+          "pID": "970287292",
+          "name": "火箭vs灰熊"
+        },
+        {
+          "pID": "970287655",
+          "name": "公牛vs马刺"
+        },
+        {
+          "pID": "970287444",
+          "name": "快船vs热火"
+        },
+        {
+          "pID": "970287553",
+          "name": "国王vs鹈鹕"
+        },
+        {
+          "pID": "970287381",
+          "name": "太阳vs雄鹿"
         }
       ]
     },
@@ -635,7 +675,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "火箭VS灰熊",
       "modifyTitle": "NBA常规赛",
-      "presenters": "连睿 刘铁 周鹏",
+      "presenters": "周鹏 徐秦威 吴博文 邵化谦 刘沛元 王琰博",
       "matchInfo": {
         "time": "12月19日09:00"
       },
@@ -647,6 +687,26 @@
         {
           "pID": "970287307",
           "name": "英文原声"
+        },
+        {
+          "pID": "970287466",
+          "name": "湖人vs森林狼"
+        },
+        {
+          "pID": "970287655",
+          "name": "公牛vs马刺"
+        },
+        {
+          "pID": "970287444",
+          "name": "快船vs热火"
+        },
+        {
+          "pID": "970287553",
+          "name": "国王vs鹈鹕"
+        },
+        {
+          "pID": "970287381",
+          "name": "太阳vs雄鹿"
         }
       ]
     },
@@ -656,14 +716,14 @@
       "title": "NBA常规赛",
       "keyword": "12月19日09:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "费哲论坛球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807G0I2F39T.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "太阳VS雄鹿",
       "modifyTitle": "NBA常规赛",
-      "presenters": "王琰博",
+      "presenters": "王琰博 徐秦威",
       "matchInfo": {
         "time": "12月19日09:00"
       },
@@ -675,6 +735,18 @@
         {
           "pID": "970287417",
           "name": "英文原声"
+        },
+        {
+          "pID": "970287466",
+          "name": "湖人vs森林狼"
+        },
+        {
+          "pID": "970287292",
+          "name": "火箭vs灰熊"
+        },
+        {
+          "pID": "970287655",
+          "name": "公牛vs马刺"
         }
       ]
     },
@@ -684,7 +756,7 @@
       "title": "NBA常规赛",
       "keyword": "12月19日09:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "冰霜银行中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807G0LP4CHI.jpg",
@@ -716,7 +788,7 @@
       "title": "分站赛·安徽全椒站Day1",
       "keyword": "12月19日09:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "江湖狂想·咪咕自制垂钓IP",
       "padImg": "",
@@ -2009,7 +2081,7 @@
     {
       "mgdbId": "120000604230",
       "pID": "970315844",
-      "title": "半决赛晚场",
+      "title": "斯诺克苏格兰公开赛半决赛：周跃龙 vs 庞俊旭",
       "keyword": "12月19日21:00",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -2017,13 +2089,22 @@
       "competitionName": "斯诺克",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "半决赛晚场",
-      "modifyTitle": "斯诺克苏格兰公开赛半决赛",
+      "pkInfoTitle": "周跃龙 vs 庞俊旭",
+      "modifyTitle": "斯诺克苏格兰公开赛半决赛：周跃龙 vs 庞俊旭",
       "presenters": "",
       "matchInfo": {
         "time": "12月19日21:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970315844",
+          "name": "现场原声"
+        },
+        {
+          "pID": "970315855",
+          "name": "AI智慧观赛"
+        }
+      ]
     },
     {
       "mgdbId": "120000604431",
