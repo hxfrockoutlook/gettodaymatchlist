@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-20 11:32:27",
+  "updateTime": "2026-12-20 12:02:44",
   "data": [
     {
       "mgdbId": "120000604414",
@@ -556,7 +556,7 @@
     },
     {
       "mgdbId": "120000588569",
-      "pID": "970584042",
+      "pID": "970586634",
       "title": "NBA常规赛",
       "keyword": "12月20日08:00",
       "sportItemId": "2",
@@ -572,6 +572,18 @@
         "time": "12月20日08:00"
       },
       "nodes": [
+        {
+          "pID": "970586634",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970586506",
+          "name": "全场回放（刘沛元）"
+        },
+        {
+          "pID": "970586537",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970580859",
           "name": "第一节"
@@ -636,7 +648,7 @@
     },
     {
       "mgdbId": "120000588570",
-      "pID": "970582600",
+      "pID": "970586728",
       "title": "NBA常规赛",
       "keyword": "12月20日09:00",
       "sportItemId": "2",
@@ -653,6 +665,18 @@
       },
       "nodes": [
         {
+          "pID": "970586728",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970586740",
+          "name": "全场回放（李嘉伟）"
+        },
+        {
+          "pID": "970586743",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970582816",
           "name": "第一节"
         },
@@ -663,6 +687,10 @@
         {
           "pID": "970584952",
           "name": "第三节"
+        },
+        {
+          "pID": "970586287",
+          "name": "第四节"
         }
       ]
     },
@@ -832,14 +860,14 @@
     },
     {
       "mgdbId": "120000604282",
-      "pID": "970430843",
+      "pID": "970429307",
       "title": "蒯曼、石洵瑶率江苏李宁女一队冲冠",
       "keyword": "12月20日10:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国乒乓球锦标赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/20/780A9PRJQRF4.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/20/780A9T0S7IBI.png",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png",
       "pkInfoTitle": "蒯曼、石洵瑶率江苏李宁女一队冲冠",
       "modifyTitle": "全国乒乓球锦标赛女团决赛",
@@ -849,12 +877,12 @@
       },
       "nodes": [
         {
-          "pID": "970430843",
-          "name": "徐晨皓"
-        },
-        {
           "pID": "970429307",
           "name": "赛场原声"
+        },
+        {
+          "pID": "970430843",
+          "name": "徐晨皓"
         }
       ]
     },
@@ -912,7 +940,7 @@
       "title": "精彩回顾：萨巴伦卡 vs 莱巴金娜",
       "keyword": "12月20日12:00",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "美国网球公开赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/19/7809CVRTDO3R.jpg",
