@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-21 03:31:50",
+  "updateTime": "2026-12-21 04:01:53",
   "data": [
     {
       "mgdbId": "120000604029",
@@ -35,7 +35,7 @@
       "matchStatus": "2",
       "matchField": "酋长球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584131/588449_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584131/838485_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "阿森纳 vs 曼联",
       "modifyTitle": "英超联赛",
@@ -46,11 +46,23 @@
       "nodes": [
         {
           "pID": "970611784",
+          "name": "超长版集锦"
+        },
+        {
+          "pID": "970612398",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970612116",
+          "name": "全场回放（詹俊、张路、李国旭、郭小仙儿）"
         },
         {
           "pID": "970612023",
           "name": "全场回放（洪荒）"
+        },
+        {
+          "pID": "970612524",
+          "name": "全场回放（AI智慧观赛）"
         }
       ]
     },
@@ -101,12 +113,16 @@
       },
       "nodes": [
         {
+          "pID": "970612758",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970611822",
           "name": "全场回放（吴奕博）"
         },
         {
           "pID": "970611852",
-          "name": "全场回放"
+          "name": "全场回放（AI智慧观赛）"
         }
       ]
     },
@@ -116,10 +132,10 @@
       "title": "西甲联赛",
       "keyword": "12月21日01:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "阿方索·佩雷斯球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586089/625756_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586089/407363_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
       "pkInfoTitle": "赫塔费 vs 莱万特",
       "modifyTitle": "西甲联赛",
@@ -129,12 +145,8 @@
       },
       "nodes": [
         {
-          "pID": "970466724",
-          "name": "洪宇青"
-        },
-        {
-          "pID": "970466736",
-          "name": "赛场原声"
+          "pID": "970612706",
+          "name": "全场回放（洪宇青）"
         }
       ]
     },
@@ -147,7 +159,7 @@
       "matchStatus": "2",
       "matchField": "门迪佐洛萨球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586093/317031_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586093/962229_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
       "pkInfoTitle": "阿拉维斯 vs 埃尔切",
       "modifyTitle": "西甲联赛",
@@ -157,12 +169,12 @@
       },
       "nodes": [
         {
-          "pID": "970466686",
-          "name": "孙雨轩"
+          "pID": "970612438",
+          "name": "全场集锦"
         },
         {
-          "pID": "970466696",
-          "name": "赛场原声"
+          "pID": "970612638",
+          "name": "全场回放（孙雨轩）"
         }
       ]
     },
@@ -264,7 +276,7 @@
       "title": "NBA常规赛",
       "keyword": "12月21日04:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "巴克莱中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/20/780A900ESJ5L.jpg",
