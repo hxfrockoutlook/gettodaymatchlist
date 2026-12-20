@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-20 16:03:20",
+  "updateTime": "2026-12-20 16:32:26",
   "data": [
     {
       "mgdbId": "120000604414",
@@ -621,8 +621,8 @@
       },
       "nodes": [
         {
-          "pID": "970278244",
-          "name": "解说"
+          "pID": "970591003",
+          "name": "2026“环云南”国际公路自行车赛大理站全场回放（官方解说）"
         }
       ]
     },
@@ -843,6 +843,10 @@
         {
           "pID": "970582307",
           "name": "斯特林VS阿丘莱塔"
+        },
+        {
+          "pID": "970590940",
+          "name": "RAF16：奇马耶夫VS埃文斯全场回放（英文原声）"
         }
       ]
     },
@@ -1036,11 +1040,11 @@
     },
     {
       "mgdbId": "120000604432",
-      "pID": "970483222",
+      "pID": "879585480",
       "title": "23-24赛季第4轮 辽粤大战",
       "keyword": "12月20日13:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/19/7809AMRKVDQ3.png",
@@ -1054,11 +1058,7 @@
       "nodes": [
         {
           "pID": "879585480",
-          "name": "23/24赛季CBA常规赛第4轮全场回放：辽宁vs广东（杨健、苏群、李根、金佳悦）"
-        },
-        {
-          "pID": "970483222",
-          "name": "解说"
+          "name": "全场回放（杨健、苏群、李根、金佳悦）"
         }
       ]
     },
@@ -2076,7 +2076,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "都灵 vs 卡利亚里",
       "modifyTitle": "意甲联赛",
-      "presenters": "���焕",
+      "presenters": "刘焕",
       "matchInfo": {
         "time": "12月20日22:00"
       },
@@ -2228,6 +2228,62 @@
         {
           "pID": "970466635",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000584131",
+      "pID": "120000584131",
+      "title": "阿森纳 vs 曼联",
+      "keyword": "12月20日23:30",
+      "sportItemId": "",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "英超",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/trans_img/2025/08/22/11005/fd55a50df76749f0b4bdb745927a3e8e/fd55a50df76749f0b4bdb745927a3e8e_H169_P1080_WEBP.webp",
+      "competitionLogo": "",
+      "pkInfoTitle": "阿森纳 vs 曼联",
+      "modifyTitle": "阿森纳 vs 曼联",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月20日23:30"
+      },
+      "nodes": [
+        {
+          "pID": "970467382",
+          "name": "詹俊 张路 李国旭 郭小仙儿"
+        },
+        {
+          "pID": "970467385",
+          "name": "娄一晨 徐阳 丁伟杰"
+        },
+        {
+          "pID": "970467394",
+          "name": "石庆圣 刘越 姚安妮"
+        },
+        {
+          "pID": "970467408",
+          "name": "陈凯冬 何辉"
+        },
+        {
+          "pID": "970467444",
+          "name": "4K赛场原声"
+        },
+        {
+          "pID": "970468412",
+          "name": "智能英文中字"
+        },
+        {
+          "pID": "970467455",
+          "name": "英文原声"
+        },
+        {
+          "pID": "970467472",
+          "name": "洪荒"
+        },
+        {
+          "pID": "970522228",
+          "name": "智能解说"
         }
       ]
     }
