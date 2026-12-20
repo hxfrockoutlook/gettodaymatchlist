@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-21 00:36:49",
+  "updateTime": "2026-12-21 01:01:59",
   "data": [
     {
       "mgdbId": "120000604029",
@@ -115,36 +115,12 @@
       ]
     },
     {
-      "mgdbId": "120000604512",
-      "pID": "970591751",
-      "title": "中国上海站 25分钟版",
-      "keyword": "12月21日00:35",
-      "sportItemId": "8",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "短道速滑世界巡回赛",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
-      "pkInfoTitle": "中国上海站 25分钟版",
-      "modifyTitle": "短道速滑世界巡回赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月21日00:35"
-      },
-      "nodes": [
-        {
-          "pID": "970591751",
-          "name": "解说"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000584748",
       "pID": "970483019",
       "title": "意甲联赛",
       "keyword": "12月21日01:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "费拉里斯球场",
       "competitionName": "意甲",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584748/202607231651_404081_H169_1080.webp",
@@ -183,7 +159,16 @@
       "matchInfo": {
         "time": "12月21日01:30"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970466724",
+          "name": "洪宇青"
+        },
+        {
+          "pID": "970466736",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000586093",
@@ -737,7 +722,7 @@
       "sportItemId": "4",
       "matchStatus": "0",
       "matchField": "",
-      "competitionName": "全国青少年三大球��动会",
+      "competitionName": "全国青少年三大球运动会",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png",
       "pkInfoTitle": "男篮 8进4",
