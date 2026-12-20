@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-21 03:02:36",
+  "updateTime": "2026-12-21 03:31:50",
   "data": [
     {
       "mgdbId": "120000604029",
@@ -45,8 +45,12 @@
       },
       "nodes": [
         {
-          "pID": "970610314",
+          "pID": "970611784",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970612023",
+          "name": "全场回放（洪荒）"
         }
       ]
     },
@@ -75,10 +79,6 @@
         {
           "pID": "970610595",
           "name": "全场回放（赵宇）"
-        },
-        {
-          "pID": "970610682",
-          "name": "全场回放"
         }
       ]
     },
@@ -101,12 +101,12 @@
       },
       "nodes": [
         {
-          "pID": "970483019",
-          "name": "吴奕博"
+          "pID": "970611822",
+          "name": "全场回放（吴奕博）"
         },
         {
-          "pID": "970483031",
-          "name": "赛场原声"
+          "pID": "970611852",
+          "name": "全场回放"
         }
       ]
     },
@@ -144,7 +144,7 @@
       "title": "西甲联赛",
       "keyword": "12月21日01:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "门迪佐洛萨球场",
       "competitionName": "西甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586093/317031_H169_sc.jpg",
@@ -232,7 +232,7 @@
       "title": "意甲联赛",
       "keyword": "12月21日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "蓝色意大利竞技场",
       "competitionName": "意甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807HDKDR3H6.png",
@@ -614,7 +614,7 @@
         },
         {
           "pID": "970432197",
-          "name": "5号���"
+          "name": "5号桌"
         },
         {
           "pID": "970432221",
@@ -627,10 +627,6 @@
         {
           "pID": "970432256",
           "name": "8号桌"
-        },
-        {
-          "pID": "970432197",
-          "name": "5号桌"
         }
       ]
     },
@@ -713,7 +709,7 @@
     {
       "mgdbId": "120000604483",
       "pID": "970544200",
-      "title": "21-22年赛季半决赛G1 ���粤大战",
+      "title": "21-22年赛季半决赛G1 辽粤大战",
       "keyword": "12月21日13:00",
       "sportItemId": "2",
       "matchStatus": "0",
