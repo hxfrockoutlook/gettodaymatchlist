@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-21 07:01:50",
+  "updateTime": "2026-12-21 07:31:50",
   "data": [
     {
       "mgdbId": "120000604029",
@@ -50,7 +50,7 @@
       "nodes": [
         {
           "pID": "970611784",
-          "name": "超长版��锦"
+          "name": "超长版集锦"
         },
         {
           "pID": "970612398",
@@ -75,6 +75,10 @@
         {
           "pID": "970612524",
           "name": "全场回放（AI智慧观赛）"
+        },
+        {
+          "pID": "970617920",
+          "name": "全场回放（娄一晨、徐阳、丁伟杰）"
         }
       ]
     },
@@ -235,18 +239,14 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
       "pkInfoTitle": "周跃龙 3-9 吴宜泽",
       "modifyTitle": "斯诺克苏格兰公开赛决赛第二阶段：周跃龙 3-9 吴宜泽",
-      "presenters": "朱峰立",
+      "presenters": "",
       "matchInfo": {
         "time": "12月21日03:00"
       },
       "nodes": [
         {
-          "pID": "970614542",
-          "name": "【回放】周跃龙3-9吴宜泽（朱峰立）"
-        },
-        {
           "pID": "970617133",
-          "name": "26/27赛季斯诺克苏格兰公开赛决赛第二阶段回放：周跃龙3-9吴宜泽（赛场原声）"
+          "name": "【回放】周跃龙3-9吴宜泽（第二阶段）（赛场原声）"
         }
       ]
     },
@@ -288,7 +288,7 @@
     },
     {
       "mgdbId": "120000588572",
-      "pID": "970616697",
+      "pID": "970617669",
       "title": "NBA常规赛",
       "keyword": "12月21日04:00",
       "sportItemId": "2",
@@ -304,6 +304,18 @@
         "time": "12月21日04:00"
       },
       "nodes": [
+        {
+          "pID": "970617669",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970617207",
+          "name": "全场回放（张泽欣）"
+        },
+        {
+          "pID": "970617303",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970614438",
           "name": "第一节"
@@ -324,11 +336,11 @@
     },
     {
       "mgdbId": "120000588573",
-      "pID": "970521221",
+      "pID": "970615767",
       "title": "NBA常规赛",
       "keyword": "12月21日04:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "丰业银行球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/21/780B5GI4MH6S.jpg",
@@ -341,25 +353,33 @@
       },
       "nodes": [
         {
-          "pID": "970521221",
-          "name": "周鹏"
+          "pID": "970615112",
+          "name": "第一节"
         },
         {
-          "pID": "970520314",
-          "name": "英文原声"
+          "pID": "970615863",
+          "name": "第二节"
+        },
+        {
+          "pID": "970616819",
+          "name": "第三节"
+        },
+        {
+          "pID": "970617678",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588574",
-      "pID": "970520420",
+      "pID": "970617438",
       "title": "NBA常规赛",
       "keyword": "12月21日05:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "联邦快递球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/20/780A90GVT0RB.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/21/780B5PHQ72I2.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "太阳VS灰熊",
       "modifyTitle": "NBA常规赛",
@@ -369,12 +389,16 @@
       },
       "nodes": [
         {
-          "pID": "970520420",
-          "name": "刘芳宇"
+          "pID": "970616139",
+          "name": "第一节"
         },
         {
-          "pID": "970520451",
-          "name": "英文原声"
+          "pID": "970616447",
+          "name": "第二节"
+        },
+        {
+          "pID": "970617257",
+          "name": "第三节"
         }
       ]
     },
@@ -465,6 +489,10 @@
           "name": "王凯"
         },
         {
+          "pID": "970520209",
+          "name": "同看马刺vs鹈鹕"
+        },
+        {
           "pID": "970520945",
           "name": "英文原声"
         }
@@ -491,6 +519,10 @@
         {
           "pID": "970520209",
           "name": "王冠证 殷文玉"
+        },
+        {
+          "pID": "970520920",
+          "name": "同看雷霆vs老鹰"
         },
         {
           "pID": "970520265",
@@ -1118,7 +1150,7 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/20/780A7SFHFLOI.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "四川锦城vs广东东阳光",
-      "modifyTitle": "CBA常规赛第16轮",
+      "modifyTitle": "CBA���规赛第16轮",
       "presenters": "庄宁宇 刘炜 陈正昊",
       "matchInfo": {
         "time": "12月21日19:35"
