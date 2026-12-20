@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-21 05:32:54",
+  "updateTime": "2026-12-21 06:01:53",
   "data": [
     {
       "mgdbId": "120000604029",
@@ -75,6 +75,10 @@
         {
           "pID": "970614885",
           "name": "全场回放（石庆圣、刘越、姚安妮）"
+        },
+        {
+          "pID": "970615698",
+          "name": "全场回放"
         }
       ]
     },
@@ -224,7 +228,7 @@
     },
     {
       "mgdbId": "120000604233",
-      "pID": "970547231",
+      "pID": "970316011",
       "title": "斯诺克苏格兰公开赛决赛第二阶段：周跃龙 3-9 吴宜泽",
       "keyword": "12月21日03:00",
       "sportItemId": "8",
@@ -252,10 +256,10 @@
       "title": "意甲联赛",
       "keyword": "12月21日03:45",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "蓝色意大利竞技场",
       "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807HDKDR3H6.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584751/581741_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "亚特兰大 vs 那不勒斯",
       "modifyTitle": "意甲联赛",
@@ -383,7 +387,16 @@
       "matchInfo": {
         "time": "12月21日07:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970521269",
+          "name": "盛哲"
+        },
+        {
+          "pID": "970520724",
+          "name": "英文原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000588576",
@@ -486,7 +499,12 @@
       "modifyTitle": "咪咕体育日报 第278期",
       "presenters": "",
       "matchInfo": {},
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "969921307",
+          "name": "咪咕体育日报 第278期"
+        }
+      ]
     },
     {
       "mgdbId": "120000604513",
@@ -529,7 +547,24 @@
       "matchInfo": {
         "time": "12月21日09:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970520655",
+          "name": "李天宇 陈正昊 刘潇涵"
+        },
+        {
+          "pID": "970520757",
+          "name": "拜月宁"
+        },
+        {
+          "pID": "970520808",
+          "name": "英文原声"
+        },
+        {
+          "pID": "970520943",
+          "name": "智能字幕"
+        }
+      ]
     },
     {
       "mgdbId": "120000588580",
@@ -1067,8 +1102,8 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/20/780A7SFHFLOI.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "四川锦城vs广东东阳光",
-      "modifyTitle": "CBA常规赛第16轮",
-      "presenters": "庄��宇 刘炜 陈正昊",
+      "modifyTitle": "CBA常规赛第16��",
+      "presenters": "庄宁宇 刘炜 陈正昊",
       "matchInfo": {
         "time": "12月21日19:35"
       },
