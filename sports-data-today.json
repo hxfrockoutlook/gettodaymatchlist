@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-21 19:03:02",
+  "updateTime": "2026-12-21 19:33:19",
   "data": [
     {
       "mgdbId": "120000604029",
@@ -1016,7 +1016,7 @@
       "title": "男篮 1/4决赛 吉林vs四川",
       "keyword": "12月21日17:00",
       "sportItemId": "4",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -1043,7 +1043,7 @@
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国乒乓球锦标赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/21/780B5I551FHS.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/21/780B5PK75L5C.png",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png",
       "pkInfoTitle": "蒯曼横扫晋级 黄友政、林高远接连出战",
       "modifyTitle": "全国乒乓球锦标赛男女单1/16决赛",
@@ -1057,12 +1057,16 @@
           "name": "高文清"
         },
         {
-          "pID": "970432387",
-          "name": "5号桌"
-        },
-        {
           "pID": "970432328",
           "name": "2号桌"
+        },
+        {
+          "pID": "970432452",
+          "name": "6号桌"
+        },
+        {
+          "pID": "970432387",
+          "name": "5号桌"
         },
         {
           "pID": "970432685",
@@ -1071,10 +1075,6 @@
         {
           "pID": "970432360",
           "name": "3号桌"
-        },
-        {
-          "pID": "970432452",
-          "name": "6号桌"
         },
         {
           "pID": "970432480",
@@ -1096,7 +1096,7 @@
       "title": "羽毛球经典回顾-总决赛小组赛",
       "keyword": "12月21日18:00",
       "sportItemId": "6",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/20/780A9A4B1VBF.png",
@@ -1140,7 +1140,7 @@
     },
     {
       "mgdbId": "120000604504",
-      "pID": "970547508",
+      "pID": "970547560",
       "title": "冠军联赛邀请赛第一小组循环赛",
       "keyword": "12月21日19:00",
       "sportItemId": "8",
@@ -1157,12 +1157,12 @@
       },
       "nodes": [
         {
-          "pID": "970547508",
-          "name": "1号桌"
-        },
-        {
           "pID": "970547560",
           "name": "2号桌"
+        },
+        {
+          "pID": "970547508",
+          "name": "1号桌"
         },
         {
           "pID": "970547620",
@@ -1176,7 +1176,7 @@
       "title": "WCBA常规赛A组",
       "keyword": "12月21日19:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/20/780A7T7M0IUA.png",
@@ -1204,7 +1204,7 @@
       "title": "男篮 1/4决赛 北京vs辽宁",
       "keyword": "12月21日19:30",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -1228,13 +1228,13 @@
       "title": "苍南VS宁波",
       "keyword": "12月21日19:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "浙BA",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/02/77N92ACGBBVQ.png",
       "pkInfoTitle": "苍南VS宁波",
-      "modifyTitle": "浙BA8进4",
+      "modifyTitle": "苍南VS宁波",
       "presenters": "",
       "matchInfo": {
         "time": "12月21日19:30"
@@ -1296,7 +1296,7 @@
       "title": "CBA常规赛第16轮",
       "keyword": "12月21日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "晋江祖昌体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/21/780B42UULLD1.jpg",
@@ -1424,7 +1424,7 @@
       "title": "CBA常规赛第16轮",
       "keyword": "12月21日20:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "乌鲁木齐奥体中心体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/20/780A81VNU78K.png",
@@ -1528,30 +1528,6 @@
         {
           "pID": "970467210",
           "name": "连睿 周鹏 马健"
-        }
-      ]
-    },
-    {
-      "mgdbId": "WY900018715",
-      "pID": "WY900018715",
-      "title": "聚焦枪魔大战！正播天下足球",
-      "keyword": "12月21日18:30",
-      "sportItemId": "",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "天下足球",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2022/08/15/643U397N2GKV.jpg",
-      "competitionLogo": "",
-      "pkInfoTitle": "聚焦枪魔大战！正播天下足球",
-      "modifyTitle": "聚焦枪魔大战！18:30播天下足球",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月21日18:30"
-      },
-      "nodes": [
-        {
-          "pID": "970630308",
-          "name": "CCTV5"
         }
       ]
     }
