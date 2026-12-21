@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-21 14:01:52",
+  "updateTime": "2026-12-21 14:32:52",
   "data": [
     {
       "mgdbId": "120000604029",
@@ -844,7 +844,7 @@
     },
     {
       "mgdbId": "120000588581",
-      "pID": "970628315",
+      "pID": "970631894",
       "title": "NBA常规赛",
       "keyword": "12月21日11:00",
       "sportItemId": "2",
@@ -861,6 +861,18 @@
       },
       "nodes": [
         {
+          "pID": "970631894",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970631599",
+          "name": "全场回放（徐秦威）"
+        },
+        {
+          "pID": "970631698",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970628188",
           "name": "第一节"
         },
@@ -875,10 +887,6 @@
         {
           "pID": "970631209",
           "name": "第四节"
-        },
-        {
-          "pID": "970631599",
-          "name": "全场回放（徐秦威）"
         }
       ]
     },
@@ -960,7 +968,7 @@
       "title": "男篮 1/4决赛 重庆vs湖南",
       "keyword": "12月21日14:30",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -998,7 +1006,7 @@
       "nodes": [
         {
           "pID": "970544275",
-          "name": "伪直播"
+          "name": "解说"
         }
       ]
     },
@@ -1029,7 +1037,7 @@
     {
       "mgdbId": "120000604285",
       "pID": "970432645",
-      "title": "周雨一日迎双赛 孙铭阳、范思琦出战",
+      "title": "男女单1/16决赛",
       "keyword": "12月21日18:00",
       "sportItemId": "7",
       "matchStatus": "0",
@@ -1037,7 +1045,7 @@
       "competitionName": "全国乒乓球锦标赛",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png",
-      "pkInfoTitle": "周雨一日迎双赛 孙铭阳、范思琦出战",
+      "pkInfoTitle": "男女单1/16决赛",
       "modifyTitle": "全国乒乓球锦标赛男女单1/16决赛",
       "presenters": "高文清",
       "matchInfo": {
@@ -1438,7 +1446,7 @@
       "nodes": [
         {
           "pID": "970544283",
-          "name": "伪直播"
+          "name": "解说"
         }
       ]
     }
