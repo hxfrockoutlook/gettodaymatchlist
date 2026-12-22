@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-22 15:31:38",
+  "updateTime": "2026-12-22 16:02:21",
   "data": [
     {
       "mgdbId": "120000604505",
@@ -752,11 +752,11 @@
     },
     {
       "mgdbId": "120000604486",
-      "pID": "970544295",
+      "pID": "755344367",
       "title": "2022-2023赛季第13轮 辽粤大战",
       "keyword": "12月22日13:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/21/780B4LLB5SR8.jpg",
@@ -769,8 +769,8 @@
       },
       "nodes": [
         {
-          "pID": "970544295",
-          "name": "解说"
+          "pID": "755344367",
+          "name": "全场回放：（孙博、霍楠、杨毅）"
         }
       ]
     },
@@ -1304,6 +1304,27 @@
         {
           "pID": "970544353",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002745",
+      "pID": "970654611",
+      "title": "《球你别说了》杜兰特解约！？",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/22/780C1PHSOF0A.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png",
+      "pkInfoTitle": "《球你别说了》杜兰特解约！？",
+      "modifyTitle": "《球你别说了》杜兰特解约！？",
+      "presenters": "连睿 周鹏 马健",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "970654611",
+          "name": "连睿 周鹏 马健"
         }
       ]
     }
