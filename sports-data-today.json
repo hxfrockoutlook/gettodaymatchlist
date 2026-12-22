@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-22 12:01:50",
+  "updateTime": "2026-12-22 12:31:44",
   "data": [
     {
       "mgdbId": "120000604505",
@@ -377,8 +377,16 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970657156",
+          "name": "全场回放（姜帆、周赫）"
+        },
+        {
           "pID": "970656999",
           "name": "全场回放（邢晨）"
+        },
+        {
+          "pID": "970657013",
+          "name": "全场回放（英文原声）"
         },
         {
           "pID": "970651802",
@@ -472,7 +480,7 @@
     },
     {
       "mgdbId": "120000588589",
-      "pID": "970655538",
+      "pID": "970658112",
       "title": "NBA常规赛",
       "keyword": "12月22日09:00",
       "sportItemId": "2",
@@ -491,6 +499,14 @@
         {
           "pID": "970657111",
           "name": "全场回放（刘圳展）"
+        },
+        {
+          "pID": "970657164",
+          "name": "全场回放（王晓晨）"
+        },
+        {
+          "pID": "970657160",
+          "name": "全场回放（英文原声）"
         },
         {
           "pID": "970652694",
@@ -516,7 +532,7 @@
       "title": "女足 U18/1-8排位赛 重庆vs山东",
       "keyword": "12月22日10:00",
       "sportItemId": "4",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -560,8 +576,8 @@
     },
     {
       "mgdbId": "120000604286",
-      "pID": "970432774",
-      "title": "蒯曼冲8强 林高远连扳四局晋级",
+      "pID": "970432813",
+      "title": "蒯曼锁定8强 林高远连扳四局晋级",
       "keyword": "12月22日10:00",
       "sportItemId": "7",
       "matchStatus": "1",
@@ -569,7 +585,7 @@
       "competitionName": "全国乒乓球锦标赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/22/780C42781FAV.png",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png",
-      "pkInfoTitle": "蒯曼冲8强 林高远连扳四局晋级",
+      "pkInfoTitle": "蒯曼锁定8强 林高远连扳四局晋级",
       "modifyTitle": "全国乒乓球锦标赛男女单1/8决赛",
       "presenters": "张靖松",
       "matchInfo": {
@@ -585,16 +601,16 @@
           "name": "3号桌"
         },
         {
-          "pID": "970432784",
-          "name": "4号桌"
-        },
-        {
           "pID": "970432737",
           "name": "1号桌"
         },
         {
           "pID": "970432761",
           "name": "2号桌"
+        },
+        {
+          "pID": "970432784",
+          "name": "4号桌"
         }
       ]
     },
