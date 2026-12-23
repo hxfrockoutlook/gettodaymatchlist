@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-23 14:03:06",
+  "updateTime": "2026-12-23 14:31:47",
   "data": [
     {
       "mgdbId": "120000604507",
@@ -224,14 +224,14 @@
     },
     {
       "mgdbId": "120000588594",
-      "pID": "970520279",
+      "pID": "970689920",
       "title": "NBA常规赛",
       "keyword": "12月23日11:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "大通中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780D0K0BJIUA.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780CUBN54G2H.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "独行侠VS勇士",
       "modifyTitle": "NBA常规赛",
@@ -241,24 +241,24 @@
       },
       "nodes": [
         {
-          "pID": "970520279",
-          "name": "孙博 霍楠 曾令旭"
+          "pID": "970689920",
+          "name": "全场集锦"
         },
         {
-          "pID": "970520396",
-          "name": "莫俊祺"
+          "pID": "970687181",
+          "name": "第一节"
         },
         {
-          "pID": "970520437",
-          "name": "洪荒"
+          "pID": "970687934",
+          "name": "第二节"
         },
         {
-          "pID": "970520316",
-          "name": "英文原声"
+          "pID": "970688668",
+          "name": "第三节"
         },
         {
-          "pID": "970520371",
-          "name": "智能字幕"
+          "pID": "970689536",
+          "name": "第四节"
         }
       ]
     },
@@ -364,7 +364,7 @@
       "title": "男篮 5-8名排位赛 吉林vs北京",
       "keyword": "12月23日14:30",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -388,7 +388,7 @@
       "title": "女篮 1/4淘汰赛 福建vs广东",
       "keyword": "12月23日14:30",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -447,7 +447,12 @@
       "matchInfo": {
         "time": "12月23日15:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970285829",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000604490",
