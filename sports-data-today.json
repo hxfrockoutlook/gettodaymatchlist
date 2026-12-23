@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-23 16:02:04",
+  "updateTime": "2026-12-23 16:31:56",
   "data": [
     {
       "mgdbId": "120000604507",
@@ -380,7 +380,7 @@
       "title": "男篮 5-8名排位赛 吉林vs北京",
       "keyword": "12月23日14:30",
       "sportItemId": "4",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -404,7 +404,7 @@
       "title": "女篮 1/4淘汰赛 福建vs广东",
       "keyword": "12月23日14:30",
       "sportItemId": "4",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -623,6 +623,30 @@
         {
           "pID": "970443062",
           "name": "伪直播"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604529",
+      "pID": "970627069",
+      "title": "NBA精彩重播：独行侠vs勇士",
+      "keyword": "12月23日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：独行侠vs勇士",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "孙博 霍楠 曾令旭",
+      "matchInfo": {
+        "time": "12月23日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970627069",
+          "name": "孙博 霍楠 曾令旭"
         }
       ]
     },
@@ -1183,6 +1207,27 @@
         {
           "pID": "970544474",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002748",
+      "pID": "970654683",
+      "title": "《球你别说了》聊NBA扩军",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780CV30VLSFE.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png",
+      "pkInfoTitle": "《球你别说了》聊NBA扩军",
+      "modifyTitle": "《球你别说了》聊NBA扩军",
+      "presenters": "邵化谦 郭维盛 贾磊",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "970654683",
+          "name": "邵化谦 郭维盛 贾磊"
         }
       ]
     }
