@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-23 10:32:13",
+  "updateTime": "2026-12-23 11:01:57",
   "data": [
     {
       "mgdbId": "120000604507",
@@ -72,11 +72,11 @@
     },
     {
       "mgdbId": "120000588592",
-      "pID": "970520104",
+      "pID": "970679925",
       "title": "NBA常规赛",
       "keyword": "12月23日08:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "第一资本体育馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780D0R9KINKA.jpg",
@@ -89,12 +89,20 @@
       },
       "nodes": [
         {
-          "pID": "970520104",
-          "name": "罗森"
+          "pID": "970677321",
+          "name": "第一节"
         },
         {
-          "pID": "970520145",
-          "name": "英文原声"
+          "pID": "970677974",
+          "name": "第二节"
+        },
+        {
+          "pID": "970679276",
+          "name": "第三节"
+        },
+        {
+          "pID": "970680248",
+          "name": "第四节"
         }
       ]
     },
@@ -141,10 +149,6 @@
           "name": "邵化谦 闫宇峰"
         },
         {
-          "pID": "970520104",
-          "name": "猛龙vs奇才"
-        },
-        {
           "pID": "970520236",
           "name": "英文原声"
         }
@@ -183,36 +187,12 @@
       ]
     },
     {
-      "mgdbId": "120000604393",
-      "pID": "970443011",
-      "title": "羽毛球经典回顾-总决赛小组赛",
-      "keyword": "12月23日10:00",
-      "sportItemId": "6",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/22/780C1MIG9UK2.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "羽毛球经典回顾-总决赛小组赛",
-      "modifyTitle": "BWF：羽毛球经典回顾-总决赛小组赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月23日10:00"
-      },
-      "nodes": [
-        {
-          "pID": "970443011",
-          "name": "伪直播"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000588594",
       "pID": "970520279",
       "title": "NBA常规赛",
       "keyword": "12月23日11:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "大通中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780D0K0BJIUA.jpg",
