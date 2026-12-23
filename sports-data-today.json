@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-23 11:01:57",
+  "updateTime": "2026-12-23 11:32:21",
   "data": [
     {
       "mgdbId": "120000604507",
@@ -72,7 +72,7 @@
     },
     {
       "mgdbId": "120000588592",
-      "pID": "970679925",
+      "pID": "970681121",
       "title": "NBA常规赛",
       "keyword": "12月23日08:00",
       "sportItemId": "2",
@@ -88,6 +88,14 @@
         "time": "12月23日08:00"
       },
       "nodes": [
+        {
+          "pID": "970681121",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970680834",
+          "name": "全场回放（罗森）"
+        },
         {
           "pID": "970677321",
           "name": "第一节"
@@ -427,7 +435,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "CBA经典赛事",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780D14C62JDT.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png",
       "pkInfoTitle": "23-24赛季第43轮 辽粤大战",
       "modifyTitle": "CBA经典赛事",
