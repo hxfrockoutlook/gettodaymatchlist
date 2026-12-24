@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-24 15:01:58",
+  "updateTime": "2026-12-24 15:32:22",
   "data": [
     {
       "mgdbId": "120000588595",
@@ -724,7 +724,7 @@
     },
     {
       "mgdbId": "120000588607",
-      "pID": "970722394",
+      "pID": "970725019",
       "title": "NBA常规赛",
       "keyword": "12月24日11:00",
       "sportItemId": "2",
@@ -740,6 +740,14 @@
         "time": "12月24日11:00"
       },
       "nodes": [
+        {
+          "pID": "970725019",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970727664",
+          "name": "全场回放（李汶翰）"
+        },
         {
           "pID": "970726754",
           "name": "全场回放（英文原声）"
@@ -783,6 +791,10 @@
         {
           "pID": "970725181",
           "name": "全场回放（盛哲）"
+        },
+        {
+          "pID": "970727709",
+          "name": "全场回放（英文原声）"
         },
         {
           "pID": "970720470",
@@ -843,6 +855,10 @@
         {
           "pID": "970725509",
           "name": "第四节"
+        },
+        {
+          "pID": "970727168",
+          "name": "全场回放"
         }
       ]
     },
@@ -889,6 +905,10 @@
       },
       "nodes": [
         {
+          "pID": "945800755",
+          "name": "全场回放（王冠证、陈正昊、张兆旭、王羽希）"
+        },
+        {
           "pID": "970544507",
           "name": "解说"
         }
@@ -900,7 +920,7 @@
       "title": "羽毛球经典回顾-总决赛小组赛",
       "keyword": "12月24日14:00",
       "sportItemId": "6",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780D0LS6OG3V.png",
@@ -996,7 +1016,7 @@
       "title": "中国上海站 1",
       "keyword": "12月24日15:03",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "短道速滑世界巡回赛",
       "padImg": "",
@@ -1020,7 +1040,7 @@
       "title": "2024-2025赛季第36轮 辽粤大战",
       "keyword": "12月24日15:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780CV5MU7OPV.png",
