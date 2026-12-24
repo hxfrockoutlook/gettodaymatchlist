@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-24 11:31:59",
+  "updateTime": "2026-12-24 12:02:08",
   "data": [
     {
       "mgdbId": "120000588595",
@@ -71,6 +71,10 @@
         {
           "pID": "970715285",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970715374",
+          "name": "全场回放（李嘉伟）"
         },
         {
           "pID": "970715281",
@@ -164,7 +168,7 @@
     },
     {
       "mgdbId": "120000588598",
-      "pID": "970714574",
+      "pID": "970719883",
       "title": "NBA常规赛",
       "keyword": "12月24日08:30",
       "sportItemId": "2",
@@ -180,6 +184,10 @@
         "time": "12月24日08:30"
       },
       "nodes": [
+        {
+          "pID": "970719883",
+          "name": "全场集锦"
+        },
         {
           "pID": "970717534",
           "name": "全场回放（吴博文）"
@@ -208,7 +216,7 @@
     },
     {
       "mgdbId": "120000588599",
-      "pID": "970715406",
+      "pID": "970719665",
       "title": "NBA常规赛",
       "keyword": "12月24日08:30",
       "sportItemId": "2",
@@ -225,6 +233,18 @@
       },
       "nodes": [
         {
+          "pID": "970719665",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970719728",
+          "name": "全场回放（连睿）"
+        },
+        {
+          "pID": "970719739",
+          "name": "全场回放（王晓晨）"
+        },
+        {
           "pID": "970711635",
           "name": "第一节"
         },
@@ -235,12 +255,16 @@
         {
           "pID": "970715056",
           "name": "第三节"
+        },
+        {
+          "pID": "970720376",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588600",
-      "pID": "970714658",
+      "pID": "970720233",
       "title": "NBA常规赛",
       "keyword": "12月24日08:30",
       "sportItemId": "2",
@@ -256,6 +280,10 @@
         "time": "12月24日08:30"
       },
       "nodes": [
+        {
+          "pID": "970720233",
+          "name": "全场集锦"
+        },
         {
           "pID": "970717390",
           "name": "全场回放（宋俊潼）"
@@ -284,7 +312,7 @@
     },
     {
       "mgdbId": "120000588601",
-      "pID": "970717506",
+      "pID": "970720622",
       "title": "NBA常规赛",
       "keyword": "12月24日08:30",
       "sportItemId": "2",
@@ -300,6 +328,14 @@
         "time": "12月24日08:30"
       },
       "nodes": [
+        {
+          "pID": "970720622",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970719775",
+          "name": "全场回放（邢晨）"
+        },
         {
           "pID": "970711362",
           "name": "第一节"
@@ -324,7 +360,7 @@
     },
     {
       "mgdbId": "120000588602",
-      "pID": "970521073",
+      "pID": "970720556",
       "title": "NBA常规赛",
       "keyword": "12月24日08:30",
       "sportItemId": "2",
@@ -340,6 +376,22 @@
         "time": "12月24日08:30"
       },
       "nodes": [
+        {
+          "pID": "970720556",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970720250",
+          "name": "全场回放（洪荒）"
+        },
+        {
+          "pID": "970720596",
+          "name": "全场回放（朱立宇）"
+        },
+        {
+          "pID": "970720331",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970711610",
           "name": "第一节"
@@ -408,7 +460,7 @@
     },
     {
       "mgdbId": "120000588603",
-      "pID": "970716863",
+      "pID": "970720313",
       "title": "NBA常规赛",
       "keyword": "12月24日09:00",
       "sportItemId": "2",
@@ -425,6 +477,10 @@
       },
       "nodes": [
         {
+          "pID": "970720313",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970712507",
           "name": "第一节"
         },
@@ -435,19 +491,23 @@
         {
           "pID": "970715514",
           "name": "第三节"
+        },
+        {
+          "pID": "970720172",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588604",
-      "pID": "970520867",
+      "pID": "970715313",
       "title": "NBA常规赛",
       "keyword": "12月24日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "费哲论坛球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780CUK12EJIF.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DU9MLKV3T.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "森林狼VS雄鹿",
       "modifyTitle": "NBA常规赛",
@@ -457,29 +517,33 @@
       },
       "nodes": [
         {
-          "pID": "970520867",
-          "name": "王凯"
+          "pID": "970712539",
+          "name": "第一节"
         },
         {
-          "pID": "970521054",
-          "name": "雷霆vs鹈鹕"
+          "pID": "970713936",
+          "name": "第二节"
         },
         {
-          "pID": "970520819",
-          "name": "英文原声"
+          "pID": "970715625",
+          "name": "第三节"
+        },
+        {
+          "pID": "970720177",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588605",
-      "pID": "970520708",
+      "pID": "970720683",
       "title": "NBA常规赛",
       "keyword": "12月24日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "联邦快递球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780CUK72R2HM.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DU9MBQ4U9.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "猛龙VS灰熊",
       "modifyTitle": "NBA常规赛",
@@ -489,16 +553,24 @@
       },
       "nodes": [
         {
-          "pID": "970520708",
-          "name": "贾磊"
+          "pID": "970720683",
+          "name": "全场集锦"
         },
         {
-          "pID": "970520867",
-          "name": "森林狼vs雄鹿"
+          "pID": "970713116",
+          "name": "第一节"
         },
         {
-          "pID": "970520660",
-          "name": "英文原声"
+          "pID": "970714760",
+          "name": "第二节"
+        },
+        {
+          "pID": "970717810",
+          "name": "第三节"
+        },
+        {
+          "pID": "970720244",
+          "name": "第四节"
         }
       ]
     },
@@ -603,6 +675,10 @@
         {
           "pID": "970680005",
           "name": "李汶翰"
+        },
+        {
+          "pID": "970520116",
+          "name": "勇士vs快船"
         },
         {
           "pID": "970662169",
