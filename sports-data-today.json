@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-24 14:31:52",
+  "updateTime": "2026-12-24 15:01:58",
   "data": [
     {
       "mgdbId": "120000588595",
@@ -741,6 +741,10 @@
       },
       "nodes": [
         {
+          "pID": "970726754",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970721259",
           "name": "第二节"
         },
@@ -800,14 +804,14 @@
     },
     {
       "mgdbId": "120000588609",
-      "pID": "970720696",
+      "pID": "970726312",
       "title": "NBA常规赛",
       "keyword": "12月24日11:30",
       "sportItemId": "2",
       "matchStatus": "2",
       "matchField": "因图特圆顶球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DRKBL311O.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DRM6RNI9H.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "勇士VS快船",
       "modifyTitle": "NBA常规赛",
@@ -816,6 +820,14 @@
         "time": "12月24日11:30"
       },
       "nodes": [
+        {
+          "pID": "970726312",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970726436",
+          "name": "全场回放（王冠证、刘炜、陈正昊、魏欣怡）"
+        },
         {
           "pID": "970721215",
           "name": "第一节"
@@ -853,8 +865,8 @@
       },
       "nodes": [
         {
-          "pID": "970286219",
-          "name": "赛场原声"
+          "pID": "970726250",
+          "name": "2026全国青少年三大球运动会女排前8 1/4交叉赛全场回放：辽宁0-3江苏（赛场原声）"
         }
       ]
     },
@@ -912,7 +924,7 @@
       "title": "女排前8 1/4交叉赛 河南vs四川",
       "keyword": "12月24日15:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -936,7 +948,7 @@
       "title": "女足 U18/1-4名排位赛 山东vs上海",
       "keyword": "12月24日15:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -960,7 +972,7 @@
       "title": "女足 U18/5-8名排位赛 湖北vs广东",
       "keyword": "12月24日15:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
