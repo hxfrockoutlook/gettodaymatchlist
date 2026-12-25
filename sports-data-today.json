@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-25 22:02:21",
+  "updateTime": "2026-12-25 22:32:11",
   "data": [
     {
       "mgdbId": "300000002713",
@@ -469,7 +469,7 @@
     {
       "mgdbId": "120000604122",
       "pID": "970284849",
-      "title": "女篮 1-4名排位赛 山东vs��东",
+      "title": "女篮 1-4名排位赛 山东vs广东",
       "keyword": "12月25日17:00",
       "sportItemId": "4",
       "matchStatus": "2",
@@ -604,7 +604,7 @@
       "title": "2026年总决赛G5：尼克斯vs马刺",
       "keyword": "12月25日18:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "NBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DS1CIE87K.jpg",
@@ -618,11 +618,7 @@
       "nodes": [
         {
           "pID": "965361353",
-          "name": "25/26赛季NBA总决赛G5全场回放：尼克斯94:90马刺（杨健、周琦、陈正昊）（50帧原画）（20260614）"
-        },
-        {
-          "pID": "970635619",
-          "name": "杨健 周琦 陈正昊"
+          "name": "全场回放（杨健、周琦、陈正昊）"
         }
       ]
     },
@@ -656,7 +652,7 @@
     },
     {
       "mgdbId": "300000002757",
-      "pID": "970744841",
+      "pID": "970733228",
       "title": "篮球公园丨篮谈2026中国男篮",
       "sportItemId": "2",
       "matchStatus": "2",
@@ -669,6 +665,10 @@
       "presenters": "",
       "matchInfo": {},
       "nodes": [
+        {
+          "pID": "970733228",
+          "name": "5载+1座总冠军！温情MV致哈德森球衣退役传奇谢幕"
+        },
         {
           "pID": "970744841",
           "name": "篮球公园"
@@ -787,6 +787,10 @@
       },
       "nodes": [
         {
+          "pID": "970772113",
+          "name": "全场回放"
+        },
+        {
           "pID": "970771015",
           "name": "全场集锦"
         }
@@ -838,6 +842,10 @@
         "time": "12月25日19:30"
       },
       "nodes": [
+        {
+          "pID": "970771985",
+          "name": "全场回放"
+        },
         {
           "pID": "970770937",
           "name": "全场集锦"
@@ -922,7 +930,7 @@
     },
     {
       "mgdbId": "120000594146",
-      "pID": "970770941",
+      "pID": "970771115",
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日19:35",
       "sportItemId": "2",
@@ -939,6 +947,30 @@
       },
       "nodes": [
         {
+          "pID": "970771115",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970771345",
+          "name": "全场回放（姜帆）"
+        },
+        {
+          "pID": "970771451",
+          "name": "全场回放（王港）"
+        },
+        {
+          "pID": "970771406",
+          "name": "全场回放（金哲豪）"
+        },
+        {
+          "pID": "970771540",
+          "name": "全场回放（赛场原声）"
+        },
+        {
+          "pID": "970771246",
+          "name": "全场精华"
+        },
+        {
           "pID": "970768360",
           "name": "第一节"
         },
@@ -953,35 +985,19 @@
         {
           "pID": "970771119",
           "name": "第四节"
-        },
-        {
-          "pID": "970771345",
-          "name": "全场回放（姜帆）"
-        },
-        {
-          "pID": "970771406",
-          "name": "全场回放（金哲豪）"
-        },
-        {
-          "pID": "970771451",
-          "name": "全场回放（王港）"
-        },
-        {
-          "pID": "970771540",
-          "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000594147",
-      "pID": "970689254",
+      "pID": "970770822",
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日19:35",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "宁波市体育发展中心体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DS8VCG067.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780ER0PM368P.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "宁波町渥vs江苏肯帝亚",
       "modifyTitle": "CBA常规赛第18轮",
@@ -991,20 +1007,24 @@
       },
       "nodes": [
         {
-          "pID": "970689254",
-          "name": "石楷文 霍楠 曾令旭"
+          "pID": "970768552",
+          "name": "第一节"
         },
         {
-          "pID": "970689267",
-          "name": "赛场原声"
+          "pID": "970769303",
+          "name": "第二节"
         },
         {
-          "pID": "970689285",
-          "name": "林国雄"
+          "pID": "970771262",
+          "name": "第三节"
         },
         {
-          "pID": "970689305",
-          "name": "洪超"
+          "pID": "970771380",
+          "name": "第四节"
+        },
+        {
+          "pID": "970771864",
+          "name": "加时"
         }
       ]
     },
@@ -1031,6 +1051,18 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970771592",
+          "name": "全场回放（王冠证、于德豪、陈正昊）"
+        },
+        {
+          "pID": "970771602",
+          "name": "全场回放（张俊卿）"
+        },
+        {
+          "pID": "970771629",
+          "name": "全场回放（罗森）"
+        },
+        {
           "pID": "970768436",
           "name": "第一节"
         },
@@ -1045,24 +1077,12 @@
         {
           "pID": "970771158",
           "name": "第四节"
-        },
-        {
-          "pID": "970771592",
-          "name": "全场回放（王冠证、于德豪、陈正昊）"
-        },
-        {
-          "pID": "970771602",
-          "name": "全场回放（张俊卿）"
-        },
-        {
-          "pID": "970771629",
-          "name": "全场回放（罗森）"
         }
       ]
     },
     {
       "mgdbId": "120000594149",
-      "pID": "970769688",
+      "pID": "970770286",
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日19:35",
       "sportItemId": "2",
@@ -1078,6 +1098,26 @@
         "time": "12月25日19:35"
       },
       "nodes": [
+        {
+          "pID": "970770286",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970771737",
+          "name": "全场回放（孙博、刘维伟）"
+        },
+        {
+          "pID": "970771778",
+          "name": "全场回放（李嘉伟）"
+        },
+        {
+          "pID": "970771855",
+          "name": "全场回放（郭知昊）"
+        },
+        {
+          "pID": "970771901",
+          "name": "全场精华"
+        },
         {
           "pID": "970768521",
           "name": "第一节"
@@ -1098,14 +1138,14 @@
     },
     {
       "mgdbId": "120000594150",
-      "pID": "970768587",
+      "pID": "970771513",
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日19:35",
       "sportItemId": "2",
       "matchStatus": "2",
       "matchField": "温江区体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DTKR7LTD7.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780ER0VBOA0P.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "四川锦城vs广州智都集团",
       "modifyTitle": "CBA常规赛第18轮",
@@ -1114,6 +1154,30 @@
         "time": "12月25日19:35"
       },
       "nodes": [
+        {
+          "pID": "970771513",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970771492",
+          "name": "全场回放（寇逸豪）"
+        },
+        {
+          "pID": "970771499",
+          "name": "全场回放（字诚）"
+        },
+        {
+          "pID": "970771646",
+          "name": "全场回放（张泽欣）"
+        },
+        {
+          "pID": "970771501",
+          "name": "全场回放（赛场原声）"
+        },
+        {
+          "pID": "970771351",
+          "name": "全场精华"
+        },
         {
           "pID": "970768587",
           "name": "第一节"
@@ -1129,31 +1193,19 @@
         {
           "pID": "970771173",
           "name": "第四节"
-        },
-        {
-          "pID": "970771492",
-          "name": "全场回放（寇逸豪）"
-        },
-        {
-          "pID": "970771499",
-          "name": "全场回放（字诚）"
-        },
-        {
-          "pID": "970771501",
-          "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000594145",
-      "pID": "970689005",
+      "pID": "970770062",
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日20:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "三生制药体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DSA90F8UU.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780ER1CJ070S.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "辽宁本钢vs天津先行者",
       "modifyTitle": "CBA常规赛第18轮",
@@ -1163,28 +1215,24 @@
       },
       "nodes": [
         {
-          "pID": "970689005",
-          "name": "连睿 周鹏"
+          "pID": "970770062",
+          "name": "全场集锦"
         },
         {
-          "pID": "970689047",
-          "name": "徐秦威 刘炜"
+          "pID": "970769132",
+          "name": "第一节"
         },
         {
-          "pID": "970690981",
-          "name": "同看上海vs山东"
+          "pID": "970770117",
+          "name": "第二节"
         },
         {
-          "pID": "970689068",
-          "name": "赛场原声"
+          "pID": "970771245",
+          "name": "第三节"
         },
         {
-          "pID": "970689092",
-          "name": "哈秋"
-        },
-        {
-          "pID": "970689104",
-          "name": "荣浩达"
+          "pID": "970771811",
+          "name": "第四节"
         }
       ]
     },
@@ -1194,10 +1242,10 @@
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日20:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "乌鲁木齐奥体中心体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DTL0FF0R2.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780ER1EVUNHH.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "新疆广汇能源vs福建晋江文旅",
       "modifyTitle": "CBA常规赛第18轮",
@@ -1207,24 +1255,28 @@
       },
       "nodes": [
         {
+          "pID": "970772011",
+          "name": "全场精华"
+        },
+        {
           "pID": "970769086",
-          "name": "26/27赛季CBA常规赛第18轮回放：新疆vs福建（第1节）"
+          "name": "第一节"
         },
         {
-          "pID": "970689119",
-          "name": "季孟年"
+          "pID": "970769703",
+          "name": "第二节"
         },
         {
-          "pID": "970689066",
-          "name": "盛哲"
+          "pID": "970770948",
+          "name": "第三节"
         },
         {
-          "pID": "970689045",
-          "name": "刘时"
+          "pID": "970771660",
+          "name": "第四节"
         },
         {
-          "pID": "970689030",
-          "name": "赛场原声"
+          "pID": "970772107",
+          "name": "全场回放"
         }
       ]
     },
