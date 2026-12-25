@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-25 10:31:56",
+  "updateTime": "2026-12-25 11:02:04",
   "data": [
     {
       "mgdbId": "300000002713",
@@ -52,7 +52,7 @@
       "title": "圣诞大战经典重播-1994尼克斯vs公牛",
       "keyword": "12月25日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "NBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DS0KSAMA7.jpg",
@@ -119,36 +119,12 @@
       ]
     },
     {
-      "mgdbId": "120000604399",
-      "pID": "970443190",
-      "title": "羽毛球经典回顾-年终总决赛半决赛",
-      "keyword": "12月25日10:00",
-      "sportItemId": "6",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DTD3OC0J4.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "羽毛球经典回顾-年终总决赛半决赛",
-      "modifyTitle": "BWF：羽毛球经典回顾-年终总决赛半决赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月25日10:00"
-      },
-      "nodes": [
-        {
-          "pID": "970443190",
-          "name": "伪直播"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000604467",
       "pID": "970521168",
       "title": "圣诞大战经典重播-2004热火vs湖人",
       "keyword": "12月25日11:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "NBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DS0TLFSLT.jpg",
@@ -172,10 +148,10 @@
       "title": "冲决赛！陈幸同、蒯曼率山东鲁能vs黄石东楚",
       "keyword": "12月25日11:00",
       "sportItemId": "7",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "乒超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DTO4T27E9.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780ER5UE303C.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780CVVKHOP2M.png",
       "pkInfoTitle": "冲决赛！陈幸同、蒯曼率山东鲁能vs黄石东楚",
       "modifyTitle": "乒超女团半决赛：山东鲁能vs黄石东楚",
@@ -559,6 +535,38 @@
       ]
     },
     {
+      "mgdbId": "120000604515",
+      "pID": "970664188",
+      "title": "王艺迪领衔山东魏桥女队亮相 陈熠率队冲决赛",
+      "keyword": "12月25日17:00",
+      "sportItemId": "7",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "乒超",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DTMO94KTG.png",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780CVVKHOP2M.png",
+      "pkInfoTitle": "王艺迪领衔山东魏桥女队亮相 陈熠率队冲决赛",
+      "modifyTitle": "乒超女团半决赛：山东魏桥·向尚运动vs上海中心",
+      "presenters": "小马哥 侯伯远",
+      "matchInfo": {
+        "time": "12月25日17:00"
+      },
+      "nodes": [
+        {
+          "pID": "970664188",
+          "name": "小马哥"
+        },
+        {
+          "pID": "970664204",
+          "name": "侯伯远"
+        },
+        {
+          "pID": "970664173",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000604110",
       "pID": "970285009",
       "title": "女排 1-4名排位赛",
@@ -726,38 +734,6 @@
       "nodes": [
         {
           "pID": "970284708",
-          "name": "赛场原声"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604515",
-      "pID": "970664188",
-      "title": "王艺迪领衔山东魏桥女队亮相 陈熠率队冲决赛",
-      "keyword": "12月25日19:00",
-      "sportItemId": "7",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "乒超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DTMO94KTG.png",
-      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780CVVKHOP2M.png",
-      "pkInfoTitle": "王艺迪领衔山东魏桥女队亮相 陈熠率队冲决赛",
-      "modifyTitle": "乒超女团半决赛：山东魏桥·向尚运动vs上海中心",
-      "presenters": "小马哥 侯伯远",
-      "matchInfo": {
-        "time": "12月25日19:00"
-      },
-      "nodes": [
-        {
-          "pID": "970664188",
-          "name": "小马哥"
-        },
-        {
-          "pID": "970664204",
-          "name": "侯伯远"
-        },
-        {
-          "pID": "970664173",
           "name": "赛场原声"
         }
       ]
