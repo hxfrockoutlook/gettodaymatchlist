@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-25 15:02:29",
+  "updateTime": "2026-12-25 15:31:56",
   "data": [
     {
       "mgdbId": "300000002713",
@@ -217,8 +217,8 @@
       },
       "nodes": [
         {
-          "pID": "970284928",
-          "name": "赛场原声"
+          "pID": "970759722",
+          "name": "2026全国青少年三大球运动会女排5-8名排位赛全场回放：辽宁3-1河南（赛场原声）"
         }
       ]
     },
@@ -271,30 +271,6 @@
       ]
     },
     {
-      "mgdbId": "120000604400",
-      "pID": "970443202",
-      "title": "羽毛球经典回顾-年终总决赛半决赛",
-      "keyword": "12月25日14:00",
-      "sportItemId": "6",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DTD62VBAD.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "羽毛球经典回顾-年终总决赛半决赛",
-      "modifyTitle": "BWF：羽毛球经典回顾-年终总决赛半决赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月25日14:00"
-      },
-      "nodes": [
-        {
-          "pID": "970443202",
-          "name": "伪直播"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000604121",
       "pID": "970284806",
       "title": "女篮 5-8名排位赛 浙江vs四川",
@@ -339,30 +315,6 @@
         {
           "pID": "970635598",
           "name": "邵化谦 盛哲"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604652",
-      "pID": "970731735",
-      "title": "中国上海站 2",
-      "keyword": "12月25日14:32",
-      "sportItemId": "8",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "短道速滑世界巡回赛",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
-      "pkInfoTitle": "中国上海站 2",
-      "modifyTitle": "短道速滑世界巡回赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月25日14:32"
-      },
-      "nodes": [
-        {
-          "pID": "970731735",
-          "name": "解说"
         }
       ]
     },
@@ -463,36 +415,12 @@
       ]
     },
     {
-      "mgdbId": "120000604638",
-      "pID": "970729684",
-      "title": "广西县超",
-      "keyword": "12月25日15:00",
-      "sportItemId": "1",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "广西县超",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604638/202612241605_461314_H169_1080.webp",
-      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DSK4KDL5O.png",
-      "pkInfoTitle": "靖西市VS钦南区",
-      "modifyTitle": "广西县超",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月25日15:00"
-      },
-      "nodes": [
-        {
-          "pID": "970729684",
-          "name": "赛场原声"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000604496",
       "pID": "970544629",
       "title": "中国篮球放映室：2023-2024赛季半决赛G2 辽粤大战",
       "keyword": "12月25日15:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DS65KM52V.jpg",
@@ -505,12 +433,32 @@
       },
       "nodes": [
         {
-          "pID": "910457007",
-          "name": "23/24赛季CBA季后赛半决赛G2全场回放：辽宁vs广东（杨健、李根、孙铭徽、金佳悦）（50帧原画）"
-        },
-        {
           "pID": "970544629",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604638",
+      "pID": "970729684",
+      "title": "广西县超",
+      "keyword": "12月25日15:30",
+      "sportItemId": "1",
+      "matchStatus": "1",
+      "matchField": "",
+      "competitionName": "广西县超",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604638/202612241605_461314_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DSK4KDL5O.png",
+      "pkInfoTitle": "靖西市VS钦南区",
+      "modifyTitle": "广西县超",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月25日15:30"
+      },
+      "nodes": [
+        {
+          "pID": "970729684",
+          "name": "赛场原声"
         }
       ]
     },
