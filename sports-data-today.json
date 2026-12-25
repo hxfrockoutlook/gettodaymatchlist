@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-25 18:31:51",
+  "updateTime": "2026-12-25 19:02:07",
   "data": [
     {
       "mgdbId": "300000002713",
@@ -420,7 +420,7 @@
       "title": "中国篮球放映室：2023-2024赛季半决赛G2 辽粤大战",
       "keyword": "12月25日15:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DS65KM52V.jpg",
@@ -444,7 +444,7 @@
       "title": "广西县超",
       "keyword": "12月25日15:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "广西县超",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604638/202612241605_461314_H169_1080.webp",
@@ -468,7 +468,7 @@
       "title": "女篮 1-4名排位赛 山东vs广东",
       "keyword": "12月25日17:00",
       "sportItemId": "4",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -488,14 +488,14 @@
     },
     {
       "mgdbId": "120000604515",
-      "pID": "970664173",
+      "pID": "970664188",
       "title": "王艺迪领衔山东魏桥女队亮相 陈熠率队冲决赛",
       "keyword": "12月25日17:00",
       "sportItemId": "7",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "乒超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DTMO94KTG.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EQ0RJ6FV0.png",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780CVVKHOP2M.png",
       "pkInfoTitle": "王艺迪领衔山东魏桥女队亮相 陈熠率队冲决赛",
       "modifyTitle": "乒超女团半决赛：山东魏桥·向尚运动vs上海中心",
@@ -505,16 +505,16 @@
       },
       "nodes": [
         {
-          "pID": "970664173",
-          "name": "赛场原声"
-        },
-        {
           "pID": "970664188",
           "name": "小马哥"
         },
         {
           "pID": "970664204",
           "name": "侯伯远"
+        },
+        {
+          "pID": "970664173",
+          "name": "赛场原声"
         }
       ]
     },
@@ -548,7 +548,7 @@
       "title": "男排前8 1/4交叉赛 浙江vs北京",
       "keyword": "12月25日17:30",
       "sportItemId": "4",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -619,30 +619,6 @@
       ]
     },
     {
-      "mgdbId": "120000604658",
-      "pID": "970755831",
-      "title": "韩国首尔站",
-      "keyword": "12月25日18:04",
-      "sportItemId": "11",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "短道速滑世界巡回赛",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
-      "pkInfoTitle": "韩国首尔站",
-      "modifyTitle": "短道速滑世界巡回赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月25日18:04"
-      },
-      "nodes": [
-        {
-          "pID": "970755831",
-          "name": "解说"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000604602",
       "pID": "970660512",
       "title": "王欣瑜出战！王曦雨vs赫瓦林斯卡",
@@ -675,7 +651,7 @@
       "pID": "970744841",
       "title": "篮球公园丨篮谈2026中国男篮",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EOOHI1C4Q.jpg",
@@ -697,7 +673,7 @@
       "title": "男足 U18 5-8名排位赛 重庆vs吉林",
       "keyword": "12月25日19:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -721,7 +697,7 @@
       "title": "男足 U18 1-4名排位赛 上海vs江苏",
       "keyword": "12月25日19:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -745,7 +721,7 @@
       "title": "斯诺克经典重映：2024大师赛奥沙利文VS丁俊晖",
       "keyword": "12月25日19:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EOQKR5SSK.png",
@@ -768,7 +744,7 @@
       "pID": "967502799",
       "title": "畅聊曼联处境与英超竞争格局",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "绿茵狂想：联赛季",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780ER2G1CHGP.jpg",
@@ -978,7 +954,7 @@
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "宁波市体育发展中心体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DS8VCG067.png",
@@ -1050,7 +1026,7 @@
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "龙华文体中心综合馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DSFTC0QM9.png",
@@ -1122,7 +1098,7 @@
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日20:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "三生制药体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DSA90F8UU.png",
