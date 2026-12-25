@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-25 19:02:07",
+  "updateTime": "2026-12-25 19:32:09",
   "data": [
     {
       "mgdbId": "300000002713",
@@ -433,8 +433,8 @@
       },
       "nodes": [
         {
-          "pID": "970544629",
-          "name": "解说"
+          "pID": "910457007",
+          "name": "全场回放（杨健、李根、孙铭徽、金佳悦）"
         }
       ]
     },
@@ -481,8 +481,8 @@
       },
       "nodes": [
         {
-          "pID": "970284849",
-          "name": "赛场原声"
+          "pID": "970767324",
+          "name": "2026全国青少年三大球运动会女篮1-4排位赛全场回放：山东77:66广东（赛场原声）"
         }
       ]
     },
@@ -572,7 +572,7 @@
       "title": "羽毛球经典回顾-年终总决赛半决赛",
       "keyword": "12月25日18:00",
       "sportItemId": "6",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DTD6OSCD9.png",
@@ -651,7 +651,7 @@
       "pID": "970744841",
       "title": "篮球公园丨篮谈2026中国男篮",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EOOHI1C4Q.jpg",
@@ -766,7 +766,7 @@
       "title": "WCBA常规赛B组",
       "keyword": "12月25日19:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600492/202611091826_247327_H169_1080.webp",
@@ -790,7 +790,7 @@
       "title": "WCBA常规赛A组",
       "keyword": "12月25日19:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DS5MQLTEL.jpg",
@@ -818,7 +818,7 @@
       "title": "WCBA常规赛B组",
       "keyword": "12月25日19:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600572/202611091851_722512_H169_1080.webp",
@@ -842,7 +842,7 @@
       "title": "WCBA常规赛A组",
       "keyword": "12月25日19:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DS5RDMBEC.jpg",
@@ -870,7 +870,7 @@
       "title": "女篮 1-4名排位赛 湖南vs江苏",
       "keyword": "12月25日19:30",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -918,10 +918,10 @@
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "江宁乐动力电竞体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DSGORP5HB.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EQ75C59KQ.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "南京同曦宙光vs浙江稠州金租",
       "modifyTitle": "CBA常规赛第18轮",
@@ -990,7 +990,7 @@
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "上海体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DSG13QVN7.png",
@@ -1005,6 +1005,14 @@
         {
           "pID": "970690981",
           "name": "王冠证 于德豪 陈正昊"
+        },
+        {
+          "pID": "970689005",
+          "name": "同看辽宁vs天津"
+        },
+        {
+          "pID": "970689425",
+          "name": "同看深圳vs浙证"
         },
         {
           "pID": "970689394",
@@ -1043,6 +1051,10 @@
           "name": "孙博 刘维伟"
         },
         {
+          "pID": "970689005",
+          "name": "同看辽宁vs天津"
+        },
+        {
           "pID": "970689432",
           "name": "赛场原声"
         },
@@ -1062,7 +1074,7 @@
       "title": "CBA常规赛第18轮",
       "keyword": "12月25日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "温江区体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DTKR7LTD7.png",
@@ -1117,6 +1129,10 @@
         {
           "pID": "970689047",
           "name": "徐秦威 刘炜"
+        },
+        {
+          "pID": "970690981",
+          "name": "同看上海vs山东"
         },
         {
           "pID": "970689068",
@@ -1193,6 +1209,27 @@
         {
           "pID": "970544636",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002758",
+      "pID": "970654736",
+      "title": "《球你别说了》哈德森球衣退役！谁是CBA第一外援？",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EQ5T54UL3.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png",
+      "pkInfoTitle": "《球你别说了》哈德森球衣退役！谁是CBA第一外援？",
+      "modifyTitle": "《球你别说了》哈德森球衣退役！谁是CBA第一外援？",
+      "presenters": "邵化谦 贾磊 邢晨",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "970654736",
+          "name": "邵化谦 贾磊 邢晨"
         }
       ]
     }
