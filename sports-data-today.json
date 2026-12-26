@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-26 18:32:32",
+  "updateTime": "2026-12-26 19:02:27",
   "data": [
     {
       "mgdbId": "120000590122",
@@ -725,16 +725,16 @@
     {
       "mgdbId": "120000604603",
       "pID": "970660923",
-      "title": "小布搭档王欣瑜混双再登场！",
+      "title": "林高远网球首秀！王曦雨横扫利斯",
       "keyword": "12月26日14:30",
       "sportItemId": "9",
       "matchStatus": "1",
       "matchField": "",
       "competitionName": "WTCC",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FMGJBTSDD.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FN49P7MIP.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/22/100000001616106905e4.png",
-      "pkInfoTitle": "小布搭档王欣瑜混双再登场！",
-      "modifyTitle": "WTCC26网球超级杯：小布搭档王欣瑜混双再登场！",
+      "pkInfoTitle": "林高远网球首秀！王曦雨横扫利斯",
+      "modifyTitle": "WTCC26网球超级杯：林高远网球首秀！王曦雨横扫利斯",
       "presenters": "",
       "matchInfo": {
         "time": "12月26日14:30"
@@ -900,11 +900,11 @@
     },
     {
       "mgdbId": "120000604499",
-      "pID": "970544810",
+      "pID": "911079491",
       "title": "23-24赛季半决赛G4 辽粤大战",
       "keyword": "12月26日15:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EPBKLBKBJ.png",
@@ -916,6 +916,10 @@
         "time": "12月26日15:30"
       },
       "nodes": [
+        {
+          "pID": "911079491",
+          "name": "23/24赛季CBA季后赛半决赛G4全场回放：广东vs辽宁（连睿、周鹏、杨健、陈正昊）（50帧原画）"
+        },
         {
           "pID": "970544810",
           "name": "解说"
@@ -1020,7 +1024,7 @@
     },
     {
       "mgdbId": "120000595587",
-      "pID": "970778325",
+      "pID": "970792364",
       "title": "东亚超级联赛C组常规赛",
       "keyword": "12月26日16:00",
       "sportItemId": "2",
@@ -1037,14 +1041,22 @@
       },
       "nodes": [
         {
+          "pID": "970792364",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970792244",
           "name": "全场回放（邢晨）"
+        },
+        {
+          "pID": "970793178",
+          "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000601841",
-      "pID": "969587461",
+      "pID": "970792333",
       "title": "亚洲大学生篮球联赛东区小组赛",
       "keyword": "12月26日16:00",
       "sportItemId": "2",
@@ -1061,16 +1073,12 @@
       },
       "nodes": [
         {
-          "pID": "969587461",
-          "name": "解说"
+          "pID": "970792333",
+          "name": "全场集锦"
         },
         {
-          "pID": "969587417",
-          "name": "英文解说"
-        },
-        {
-          "pID": "969587369",
-          "name": "赛场原声"
+          "pID": "970793076",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -1100,7 +1108,7 @@
     },
     {
       "mgdbId": "120000604517",
-      "pID": "970664238",
+      "pID": "970664261",
       "title": "王楚钦领衔魏桥男队冲决赛 向鹏率队迎战",
       "keyword": "12月26日17:00",
       "sportItemId": "7",
@@ -1117,12 +1125,12 @@
       },
       "nodes": [
         {
-          "pID": "970664238",
-          "name": "赛场原声"
-        },
-        {
           "pID": "970664261",
           "name": "小马哥"
+        },
+        {
+          "pID": "970664238",
+          "name": "赛场原声"
         }
       ]
     },
@@ -1171,30 +1179,6 @@
         {
           "pID": "970278319",
           "name": "解说"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604404",
-      "pID": "970443268",
-      "title": "羽毛球经典回顾-年终总决赛决赛",
-      "keyword": "12月26日18:00",
-      "sportItemId": "6",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EOFUKQPH3.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "羽毛球经典回顾-年终总决赛决赛",
-      "modifyTitle": "BWF：羽毛球经典回顾-年终总决赛决赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月26日18:00"
-      },
-      "nodes": [
-        {
-          "pID": "970443268",
-          "name": "伪直播"
         }
       ]
     },
@@ -1276,7 +1260,7 @@
       "title": "川超",
       "keyword": "12月26日18:35",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "川超",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604018/202612091619_443144_H169_1080.webp",
@@ -1300,7 +1284,7 @@
       "title": "川超",
       "keyword": "12月26日18:35",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "川超",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604019/202612091620_959574_H169_1080.webp",
@@ -1348,7 +1332,7 @@
       "title": "川超",
       "keyword": "12月26日18:35",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "川超",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604030/202612091620_973755_H169_1080.webp",
@@ -1372,7 +1356,7 @@
       "title": "川超",
       "keyword": "12月26日18:35",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "川超",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604031/202612091620_967612_H169_1080.webp",
@@ -1396,7 +1380,7 @@
       "title": "中国移动校园电竞狂欢夜",
       "keyword": "12月26日18:50",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "动感地带电竞联赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780D0V3GTBB2.jpg",
@@ -1420,7 +1404,7 @@
       "title": "女足 铜牌赛 山东vs浙江",
       "keyword": "12月26日19:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -1444,7 +1428,7 @@
       "title": "拳疆一对一 1on1：别克巴尼VS吾布力",
       "keyword": "12月26日19:00",
       "sportItemId": "5",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "拳疆一对一",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FN05VEGBD.jpg",
@@ -1612,7 +1596,7 @@
       "title": "CBA常规赛第18轮",
       "keyword": "12月26日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "长春市体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FLS6LKHAK.png",
@@ -1652,7 +1636,7 @@
       "title": "CBA常规赛第18轮",
       "keyword": "12月26日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "山西体育中心汾酒体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EPDI9SFSJ.png",
@@ -1692,7 +1676,7 @@
       "title": "CBA常规赛第18轮",
       "keyword": "12月26日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "首钢园冰球馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EPIDB9C0M.png",
