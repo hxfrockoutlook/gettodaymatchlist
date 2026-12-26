@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-26 22:33:18",
+  "updateTime": "2026-12-26 23:03:53",
   "data": [
     {
       "mgdbId": "120000590122",
@@ -1483,6 +1483,10 @@
         {
           "pID": "970798493",
           "name": "全场回放"
+        },
+        {
+          "pID": "970798580",
+          "name": "全场回放"
         }
       ]
     },
@@ -2017,8 +2021,12 @@
       },
       "nodes": [
         {
-          "pID": "970798303",
+          "pID": "970798754",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970798870",
+          "name": "全场回放（刘焕）"
         }
       ]
     },
@@ -2055,7 +2063,7 @@
       "pID": "970654746",
       "title": "《球你别说了》四川男篮结束15连败",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FM70NQDP6.jpg",
@@ -2117,7 +2125,7 @@
       "title": "英超联赛",
       "keyword": "12月26日23:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "波特曼球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584116/999821_H169_sc.jpg",
@@ -2149,7 +2157,7 @@
       "title": "英超联赛",
       "keyword": "12月26日23:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "克拉文农场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584118/852203_H169_sc.jpg",
@@ -2181,7 +2189,7 @@
       "title": "英超联赛",
       "keyword": "12月26日23:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "Hill Dickinson Stadium",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584119/253601_H169_sc.jpg",
