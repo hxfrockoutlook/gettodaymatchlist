@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-26 09:02:21",
+  "updateTime": "2026-12-26 09:32:29",
   "data": [
     {
       "mgdbId": "120000590122",
@@ -108,11 +108,11 @@
     },
     {
       "mgdbId": "120000590124",
-      "pID": "970520756",
+      "pID": "970778255",
       "title": "NBA常规赛",
       "keyword": "12月26日06:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "加密中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FNKL276JJ.png",
@@ -125,24 +125,36 @@
       },
       "nodes": [
         {
-          "pID": "970520756",
-          "name": "杨健 霍楠 曾令旭"
+          "pID": "970778255",
+          "name": "全场集锦"
         },
         {
-          "pID": "970520775",
-          "name": "莫俊祺"
+          "pID": "970778470",
+          "name": "全场回放（莫俊祺）"
         },
         {
-          "pID": "970520786",
-          "name": "洪荒"
+          "pID": "970778469",
+          "name": "全场回放（洪荒）"
         },
         {
-          "pID": "970520802",
-          "name": "英文原声"
+          "pID": "970778475",
+          "name": "全场回放（英文原声）"
         },
         {
-          "pID": "970677427",
-          "name": "智能字幕"
+          "pID": "970776876",
+          "name": "第一节"
+        },
+        {
+          "pID": "970777177",
+          "name": "第二节"
+        },
+        {
+          "pID": "970777604",
+          "name": "第三节"
+        },
+        {
+          "pID": "970778022",
+          "name": "第四节"
         }
       ]
     },
@@ -278,7 +290,7 @@
       "sportItemId": "4",
       "matchStatus": "0",
       "matchField": "",
-      "competitionName": "��国青少年三大球运动会",
+      "competitionName": "全国青少年三大球运动会",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png",
       "pkInfoTitle": "男排 5-8 排位赛 湖北vs山东",
@@ -927,7 +939,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/1/100000001347106fed66.png",
       "pkInfoTitle": "香港东方vs桃园璞园领航猿",
       "modifyTitle": "东亚超级联赛C组常规赛",
-      "presenters": "",
+      "presenters": "邢晨",
       "matchInfo": {
         "time": "12月26日16:00"
       },
@@ -939,6 +951,10 @@
         {
           "pID": "968074653",
           "name": "赛场原声"
+        },
+        {
+          "pID": "970778325",
+          "name": "邢晨"
         }
       ]
     },
