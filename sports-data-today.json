@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-26 22:02:55",
+  "updateTime": "2026-12-26 22:33:18",
   "data": [
     {
       "mgdbId": "120000590122",
@@ -566,7 +566,7 @@
       "nodes": [
         {
           "pID": "970791449",
-          "name": "26/27赛季日本B联赛常规赛全场回放：滋贺湖星vs广岛蜻蜓（赛场原声）"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -590,7 +590,7 @@
       "nodes": [
         {
           "pID": "970789572",
-          "name": "26/27赛季日本B联赛常规赛全场回放：名古屋钻石海豚vs大阪埃维萨（赛场原声）"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -614,7 +614,7 @@
       "nodes": [
         {
           "pID": "970790817",
-          "name": "26/27赛季日本B联赛常规赛全场回放：秋田北部喜悦vs富山松鸡（赛场原声）"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -638,7 +638,7 @@
       "nodes": [
         {
           "pID": "970788923",
-          "name": "26/27赛季日本B联赛常规赛全场回放：千叶阿尔提里vs东京电击（赛场原声）"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -718,7 +718,7 @@
       "nodes": [
         {
           "pID": "970791406",
-          "name": "26/27赛季日本B联赛常规赛全场回放：横滨海盗vs仙台89人（赛场原声）"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -947,6 +947,30 @@
       ]
     },
     {
+      "mgdbId": "120000604352",
+      "pID": "970429742",
+      "title": "日本B联赛常规赛",
+      "keyword": "12月26日15:05",
+      "sportItemId": "2",
+      "matchStatus": "2",
+      "matchField": "",
+      "competitionName": "日本B联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604352/202612160957_136002_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg",
+      "pkInfoTitle": "京都汉纳利兹vs琉球黄金帝王",
+      "modifyTitle": "日本B联赛常规赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月26日15:05"
+      },
+      "nodes": [
+        {
+          "pID": "970792841",
+          "name": "全场回放（赛场原声）"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000604499",
       "pID": "911079491",
       "title": "23-24赛季半决赛G4 辽粤大战",
@@ -1129,16 +1153,88 @@
           "name": "全场集锦"
         },
         {
-          "pID": "970793076",
-          "name": "全场回放（赛场原声）"
-        },
-        {
           "pID": "970793417",
-          "name": "全场回放"
+          "name": "全场回放（官方解说）"
         },
         {
           "pID": "970793429",
-          "name": "全场回放"
+          "name": "全场回放（英文解说）"
+        },
+        {
+          "pID": "970793076",
+          "name": "全场回放（赛场原声）"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604347",
+      "pID": "970429862",
+      "title": "日本B联赛常规赛",
+      "keyword": "12月26日16:05",
+      "sportItemId": "2",
+      "matchStatus": "2",
+      "matchField": "",
+      "competitionName": "日本B联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604347/202612160956_373057_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg",
+      "pkInfoTitle": "三河海马vs三远新凤凰",
+      "modifyTitle": "日本B联赛常规赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月26日16:05"
+      },
+      "nodes": [
+        {
+          "pID": "970429862",
+          "name": "清流播出"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604349",
+      "pID": "970429840",
+      "title": "日本B联赛常规赛",
+      "keyword": "12月26日16:05",
+      "sportItemId": "2",
+      "matchStatus": "2",
+      "matchField": "",
+      "competitionName": "日本B联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604349/202612160956_803951_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg",
+      "pkInfoTitle": "川崎雷霆勇者vs千叶喷射机",
+      "modifyTitle": "日本B联赛常规赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月26日16:05"
+      },
+      "nodes": [
+        {
+          "pID": "970429840",
+          "name": "清流播出"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604351",
+      "pID": "970429772",
+      "title": "日本B联赛常规赛",
+      "keyword": "12月26日16:05",
+      "sportItemId": "2",
+      "matchStatus": "2",
+      "matchField": "",
+      "competitionName": "日本B联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604351/202612160957_141518_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg",
+      "pkInfoTitle": "东京太阳摇滚vs茨城机器人",
+      "modifyTitle": "日本B联赛常规赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月26日16:05"
+      },
+      "nodes": [
+        {
+          "pID": "970429772",
+          "name": "清流播出"
         }
       ]
     },
@@ -1313,8 +1409,8 @@
       },
       "nodes": [
         {
-          "pID": "970288927",
-          "name": "赛场原声"
+          "pID": "970798394",
+          "name": "2026全国青少年三大球运动会女排女排决赛全场回放：山东0-3上海（赛场原声）"
         }
       ]
     },
@@ -1385,8 +1481,8 @@
       },
       "nodes": [
         {
-          "pID": "970232574",
-          "name": "赛场原声"
+          "pID": "970798493",
+          "name": "全场回放"
         }
       ]
     },
@@ -1481,8 +1577,8 @@
       },
       "nodes": [
         {
-          "pID": "970285387",
-          "name": "赛场原声"
+          "pID": "970797657",
+          "name": "2026全国青少年三大球运动会女足U18/铜牌赛全场回放：山东1:2浙江（赛场原声）"
         }
       ]
     },
@@ -1604,7 +1700,7 @@
       "title": "女足 决赛 上海vs江苏",
       "keyword": "12月26日19:30",
       "sportItemId": "4",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -1696,14 +1792,14 @@
     },
     {
       "mgdbId": "120000594152",
-      "pID": "970689232",
+      "pID": "970795330",
       "title": "CBA常规赛第18轮",
       "keyword": "12月26日19:35",
       "sportItemId": "2",
       "matchStatus": "2",
       "matchField": "长春市体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FNSR52ORF.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FO51P9DNV.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "长白山恩都里vs北京控股",
       "modifyTitle": "CBA常规赛第18轮",
@@ -1713,8 +1809,12 @@
       },
       "nodes": [
         {
-          "pID": "970797116",
-          "name": "全场精华"
+          "pID": "970795330",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970797553",
+          "name": "全场回放（姜帆、刘铁、曾令旭）"
         },
         {
           "pID": "970797002",
@@ -1723,6 +1823,10 @@
         {
           "pID": "970796919",
           "name": "全场回放（房峰浩）"
+        },
+        {
+          "pID": "970797116",
+          "name": "全场精华"
         },
         {
           "pID": "970794220",
@@ -1738,7 +1842,7 @@
         },
         {
           "pID": "970797413",
-          "name": "第三节"
+          "name": "第四节"
         }
       ]
     },
@@ -1763,6 +1867,10 @@
         {
           "pID": "970797008",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970797896",
+          "name": "全场回放（吕程、刘维伟、周鹏）"
         },
         {
           "pID": "970797277",
@@ -1809,6 +1917,18 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970797710",
+          "name": "全场回放（连睿、李汶翰、杨鸣、秋童）"
+        },
+        {
+          "pID": "970798283",
+          "name": "全场回放（贾磊）"
+        },
+        {
+          "pID": "970797998",
+          "name": "全场回放（翻译小余）"
+        },
+        {
           "pID": "970797064",
           "name": "全场精华"
         },
@@ -1822,7 +1942,7 @@
         },
         {
           "pID": "970796287",
-          "name": "全场回放（连睿、李汶翰、杨鸣、秋童）"
+          "name": "第三节"
         },
         {
           "pID": "970796873",
@@ -1884,10 +2004,10 @@
       "title": "英超联赛",
       "keyword": "12月26日20:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "维拉公园球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584122/199873_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584122/291410_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "阿斯顿维拉 vs 利兹联",
       "modifyTitle": "英超联赛",
@@ -1897,20 +2017,8 @@
       },
       "nodes": [
         {
-          "pID": "970691845",
-          "name": "刘焕"
-        },
-        {
-          "pID": "970691837",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970691788",
-          "name": "赛场原声"
-        },
-        {
-          "pID": "970691911",
-          "name": "智能字幕"
+          "pID": "970798303",
+          "name": "全场集锦"
         }
       ]
     },
@@ -1969,7 +2077,7 @@
       "title": "英超联赛",
       "keyword": "12月26日23:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "托特纳姆热刺球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584113/225174_H169_sc.jpg",
