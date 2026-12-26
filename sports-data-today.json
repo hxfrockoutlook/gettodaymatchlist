@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-27 04:32:05",
+  "updateTime": "2026-12-27 05:02:17",
   "data": [
     {
       "mgdbId": "120000584117",
@@ -32,11 +32,11 @@
     },
     {
       "mgdbId": "120000588610",
-      "pID": "970520226",
+      "pID": "970808211",
       "title": "NBA常规赛",
       "keyword": "12月27日02:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "第一资本体育馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GJG9LFLPK.jpg",
@@ -49,12 +49,28 @@
       },
       "nodes": [
         {
-          "pID": "970520226",
-          "name": "邢晨"
+          "pID": "970807183",
+          "name": "第一节"
         },
         {
-          "pID": "970520253",
-          "name": "英文原声"
+          "pID": "970808221",
+          "name": "第二节"
+        },
+        {
+          "pID": "970808633",
+          "name": "第三节"
+        },
+        {
+          "pID": "970809560",
+          "name": "第四节"
+        },
+        {
+          "pID": "970809591",
+          "name": "全场回放"
+        },
+        {
+          "pID": "970809682",
+          "name": "全场回放（邢晨）"
         }
       ]
     },
@@ -337,7 +353,7 @@
     {
       "mgdbId": "120000604687",
       "title": "奥地利欣岑巴赫站 女子个人标准台 第二场",
-      "keyword": "12月27��08:03",
+      "keyword": "12月27日08:03",
       "sportItemId": "11",
       "matchStatus": "0",
       "matchField": "",
@@ -348,7 +364,7 @@
       "modifyTitle": "跳台滑雪世界杯",
       "presenters": "",
       "matchInfo": {
-        "time": "12月27��08:03"
+        "time": "12月27日08:03"
       },
       "nodes": []
     },
