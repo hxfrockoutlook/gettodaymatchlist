@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-26 14:32:47",
+  "updateTime": "2026-12-26 15:02:30",
   "data": [
     {
       "mgdbId": "120000590122",
@@ -392,7 +392,7 @@
     },
     {
       "mgdbId": "120000590126",
-      "pID": "970785786",
+      "pID": "970786558",
       "title": "NBA常规赛",
       "keyword": "12月26日11:30",
       "sportItemId": "2",
@@ -408,6 +408,18 @@
         "time": "12月26日11:30"
       },
       "nodes": [
+        {
+          "pID": "970786558",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970786732",
+          "name": "全场回放（徐秦威、于德豪、陈正昊、刘潇涵）"
+        },
+        {
+          "pID": "970786057",
+          "name": "全场回放（董倡硕）"
+        },
         {
           "pID": "970783297",
           "name": "第一节"
@@ -425,8 +437,16 @@
           "name": "第四节"
         },
         {
-          "pID": "970786057",
-          "name": "全场回放（董倡硕）"
+          "pID": "970786559",
+          "name": "全场回放"
+        },
+        {
+          "pID": "970786721",
+          "name": "全场回放"
+        },
+        {
+          "pID": "970786859",
+          "name": "全场回放"
         }
       ]
     },
@@ -449,8 +469,32 @@
       },
       "nodes": [
         {
-          "pID": "970288642",
-          "name": "赛场原声"
+          "pID": "970786392",
+          "name": "2026全国青少年三大球运动会女篮7-8排位赛全场回放：重庆83:62四川（赛场原声）"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604362",
+      "pID": "970429518",
+      "title": "日本B联赛常规赛",
+      "keyword": "12月26日12:10",
+      "sportItemId": "2",
+      "matchStatus": "1",
+      "matchField": "",
+      "competitionName": "日本B联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604362/202612161010_201261_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg",
+      "pkInfoTitle": "岛根须佐之男魔术vs佐贺气球人",
+      "modifyTitle": "日本B联赛常规赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月26日12:10"
+      },
+      "nodes": [
+        {
+          "pID": "970429518",
+          "name": "清流播出"
         }
       ]
     },
@@ -460,7 +504,7 @@
       "title": "男排 5-8名排位赛 陕西vs河南",
       "keyword": "12月26日12:30",
       "sportItemId": "4",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -473,8 +517,8 @@
       },
       "nodes": [
         {
-          "pID": "970288780",
-          "name": "赛场原声"
+          "pID": "970786857",
+          "name": "2026全国青少年三大球运动会男排5-8排位赛全场回放：陕西3-0河南"
         }
       ]
     },
@@ -484,7 +528,7 @@
       "title": "女排 5-6名排位赛 辽宁vs四川",
       "keyword": "12月26日12:30",
       "sportItemId": "4",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -497,8 +541,8 @@
       },
       "nodes": [
         {
-          "pID": "970288889",
-          "name": "赛场原声"
+          "pID": "970786902",
+          "name": "2026全国青少年三大球运动会女排5-6名全场回放：辽宁0-3四川（赛场原声）"
         }
       ]
     },
@@ -614,7 +658,7 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FLGOCRVD8.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/22/100000001616106905e4.png",
       "pkInfoTitle": "林高远搭档王欣瑜出战混双表演赛",
-      "modifyTitle": "WTCC26网球超级杯：单打及双打、混双表演赛",
+      "modifyTitle": "WTCC26网球超级杯：林高远搭档王欣瑜出战混双表演赛",
       "presenters": "",
       "matchInfo": {
         "time": "12月26日14:30"
@@ -636,7 +680,7 @@
       "title": "韩国首尔站1",
       "keyword": "12月26日14:32",
       "sportItemId": "11",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "短道速滑世界巡回赛",
       "padImg": "",
@@ -660,7 +704,7 @@
       "title": "咪咕3x3全国总决赛day1下午",
       "keyword": "12月26日15:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "咪咕3X3篮球联赛",
       "padImg": "",
@@ -684,7 +728,7 @@
       "title": "男排 1-4半决赛 江苏vs浙江",
       "keyword": "12月26日15:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -708,7 +752,7 @@
       "title": "女排 铜牌赛 江苏vs天津",
       "keyword": "12月26日15:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -732,7 +776,7 @@
       "title": "女足 7-8名排位赛 重庆vs湖北",
       "keyword": "12月26日15:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -756,7 +800,7 @@
       "title": "女足 5-6名排位赛 陕西vs广东",
       "keyword": "12月26日15:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -780,7 +824,7 @@
       "title": "聊城队VS济南联合女足",
       "keyword": "12月26日15:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "齐鲁女超",
       "padImg": "",
@@ -804,7 +848,7 @@
       "title": "青岛队VS日照女足",
       "keyword": "12月26日15:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "齐鲁女超",
       "padImg": "",
