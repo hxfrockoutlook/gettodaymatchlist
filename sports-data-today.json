@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-27 09:34:56",
+  "updateTime": "2026-12-27 10:02:18",
   "data": [
     {
       "mgdbId": "120000584117",
@@ -176,7 +176,7 @@
     },
     {
       "mgdbId": "120000588612",
-      "pID": "970812749",
+      "pID": "970814758",
       "title": "NBA常规赛",
       "keyword": "12月27日06:00",
       "sportItemId": "2",
@@ -192,6 +192,10 @@
         "time": "12月27日06:00"
       },
       "nodes": [
+        {
+          "pID": "970814758",
+          "name": "全场集锦"
+        },
         {
           "pID": "970813732",
           "name": "全场回放（罗森）"
@@ -220,14 +224,14 @@
     },
     {
       "mgdbId": "120000588613",
-      "pID": "970521065",
+      "pID": "970814192",
       "title": "NBA常规赛",
       "keyword": "12月27日07:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "巴克莱中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FMD3D3NSM.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GL1GI6IQP.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "鹈鹕VS篮网",
       "modifyTitle": "NBA常规赛",
@@ -237,12 +241,20 @@
       },
       "nodes": [
         {
-          "pID": "970521065",
-          "name": "王凯"
+          "pID": "970812388",
+          "name": "第一节"
         },
         {
-          "pID": "970521121",
-          "name": "英文原声"
+          "pID": "970812765",
+          "name": "第二节"
+        },
+        {
+          "pID": "970813403",
+          "name": "第三节"
+        },
+        {
+          "pID": "970814751",
+          "name": "第四节"
         }
       ]
     },
@@ -554,7 +566,7 @@
       "title": "男足 7-8名 安徽vs吉林",
       "keyword": "12月27日10:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -578,7 +590,7 @@
       "title": "男足 铜牌赛 广东vs江苏",
       "keyword": "12月27日10:00",
       "sportItemId": "4",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
@@ -602,7 +614,7 @@
       "title": "经典回顾-圣坛组合年终总决赛冲冠",
       "keyword": "12月27日10:00",
       "sportItemId": "6",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FM70G3OV4.png",
@@ -1427,7 +1439,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "江苏肯帝亚vs广州智都集团",
       "modifyTitle": "CBA常规赛第19轮",
-      "presenters": "孙博 闫宇峰 田宏强 张泽欣",
+      "presenters": "孙博 闫宇峰",
       "matchInfo": {
         "time": "12月27日19:35"
       },
@@ -1438,11 +1450,11 @@
         },
         {
           "pID": "970688533",
-          "name": "田宏强"
+          "name": "江苏主队"
         },
         {
           "pID": "970688552",
-          "name": "张泽欣"
+          "name": "广州主队"
         },
         {
           "pID": "970688564",
@@ -1463,7 +1475,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "深圳马可波罗vs南京同曦宙光",
       "modifyTitle": "CBA常规赛第19轮",
-      "presenters": "吕程 霍楠 李嘉伟 王港",
+      "presenters": "吕程 霍楠",
       "matchInfo": {
         "time": "12月27日19:35"
       },
@@ -1474,11 +1486,11 @@
         },
         {
           "pID": "970688585",
-          "name": "李嘉伟"
+          "name": "深圳主队"
         },
         {
           "pID": "970688595",
-          "name": "王港"
+          "name": "南京主队"
         },
         {
           "pID": "970688604",
@@ -1538,7 +1550,7 @@
         },
         {
           "pID": "970688675",
-          "name": "张俊卿"
+          "name": "上海主队"
         },
         {
           "pID": "970688695",
