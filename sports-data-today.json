@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-27 08:32:03",
+  "updateTime": "2026-12-27 09:02:18",
   "data": [
     {
       "mgdbId": "120000584117",
@@ -176,14 +176,14 @@
     },
     {
       "mgdbId": "120000588612",
-      "pID": "970520704",
+      "pID": "970812749",
       "title": "NBA常规赛",
       "keyword": "12月27日06:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "达美中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FMCTOCAI8.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GKGEI3TMM.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "步行者VS爵士",
       "modifyTitle": "NBA常规赛",
@@ -193,12 +193,20 @@
       },
       "nodes": [
         {
-          "pID": "970520704",
-          "name": "罗森"
+          "pID": "970811693",
+          "name": "第一节"
         },
         {
-          "pID": "970520730",
-          "name": "英文原声"
+          "pID": "970812003",
+          "name": "第二节"
+        },
+        {
+          "pID": "970812509",
+          "name": "第三节"
+        },
+        {
+          "pID": "970813204",
+          "name": "第四节"
         }
       ]
     },
@@ -359,7 +367,7 @@
       "pID": "969921117",
       "title": "咪咕体育日报 第284期",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "咪咕体育日报",
       "padImg": "",
@@ -430,7 +438,7 @@
       "title": "NBA常规赛",
       "keyword": "12月27日09:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "联合中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FNMMIPH4I.jpg",
@@ -458,7 +466,7 @@
       "title": "2026雅安雨城半程马拉松",
       "keyword": "12月27日09:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "马拉松系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EP1QCV3D4.jpg",
@@ -482,7 +490,7 @@
       "title": "宗申动力·2026重庆半程马拉松",
       "keyword": "12月27日09:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "马拉松系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EP1RHAP3J.png",
@@ -597,34 +605,6 @@
       ]
     },
     {
-      "mgdbId": "120000604604",
-      "pID": "970661165",
-      "title": "王欣瑜vs赫瓦林斯卡！张之臻出战",
-      "keyword": "12月27日10:00",
-      "sportItemId": "9",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "WTCC",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FN8TQ5FAC.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/22/100000001616106905e4.png",
-      "pkInfoTitle": "王欣瑜vs赫瓦林斯卡！张之臻出战",
-      "modifyTitle": "WTCC26网球超级杯：单打及双打、趣味抢七表演赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月27日10:00"
-      },
-      "nodes": [
-        {
-          "pID": "970661165",
-          "name": "中文解说"
-        },
-        {
-          "pID": "970661134",
-          "name": "赛场原声"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000596459",
       "pID": "968369790",
       "title": "咪咕3x3全国总决赛day2上午",
@@ -700,6 +680,34 @@
       "nodes": [
         {
           "pID": "970289039",
+          "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604604",
+      "pID": "970661165",
+      "title": "王欣瑜vs赫瓦��斯卡！张之臻出战",
+      "keyword": "12月27日11:30",
+      "sportItemId": "9",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "WTCC",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GKPNTGGFH.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/22/100000001616106905e4.png",
+      "pkInfoTitle": "王欣瑜vs赫瓦林斯卡！张之臻出战",
+      "modifyTitle": "WTCC26网球超级杯：单打及双打、趣味抢七表演赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月27日11:30"
+      },
+      "nodes": [
+        {
+          "pID": "970661165",
+          "name": "中文解说"
+        },
+        {
+          "pID": "970661134",
           "name": "赛场原声"
         }
       ]
@@ -1141,6 +1149,30 @@
         "time": "12月27日17:00"
       },
       "nodes": []
+    },
+    {
+      "mgdbId": "120000604532",
+      "pID": "970627038",
+      "title": "NBA精彩重播：掘金vs勇士",
+      "keyword": "12月27日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GKOUE4JKQ.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：掘金vs勇士",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "徐秦威 于德豪 陈正昊",
+      "matchInfo": {
+        "time": "12月27日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970627038",
+          "name": "徐秦威 于德豪 陈正昊"
+        }
+      ]
     },
     {
       "mgdbId": "120000600475",
