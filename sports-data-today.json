@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-28 03:02:02",
+  "updateTime": "2026-12-28 03:31:53",
   "data": [
     {
       "mgdbId": "120000590436",
@@ -90,11 +90,15 @@
         },
         {
           "pID": "970836873",
-          "name": "全场回放"
+          "name": "全场回放（AI智慧观赛）"
         },
         {
           "pID": "970836877",
-          "name": "全场回放"
+          "name": "全场回放（智能解说）"
+        },
+        {
+          "pID": "970837179",
+          "name": "全场回放（陈凯冬、何辉）"
         }
       ]
     },
@@ -189,8 +193,8 @@
       },
       "nodes": [
         {
-          "pID": "970657350",
-          "name": "清流播出"
+          "pID": "970836902",
+          "name": "全场回放"
         }
       ]
     },
@@ -200,7 +204,7 @@
       "title": "皇家贝蒂斯vs拉斯帕尔马斯",
       "keyword": "12月28日02:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "西甲希望之星",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604583/202612221112_241282_H169_1080.webp",
@@ -242,7 +246,7 @@
         },
         {
           "pID": "970731912",
-          "name": "4K赛场原声"
+          "name": "4K���场原声"
         },
         {
           "pID": "970692473",
@@ -251,6 +255,10 @@
         {
           "pID": "970691543",
           "name": "智能字幕"
+        },
+        {
+          "pID": "970731912",
+          "name": "4K赛场原声"
         }
       ]
     },
@@ -260,7 +268,7 @@
       "title": "巴塞罗那vs勒沃库森",
       "keyword": "12月28日03:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "西甲希望之星",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604585/202612221112_564469_H169_1080.webp",
