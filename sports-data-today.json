@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-27 10:02:18",
+  "updateTime": "2026-12-27 10:32:16",
   "data": [
     {
       "mgdbId": "120000584117",
@@ -224,7 +224,7 @@
     },
     {
       "mgdbId": "120000588613",
-      "pID": "970814192",
+      "pID": "970815582",
       "title": "NBA常规赛",
       "keyword": "12月27日07:00",
       "sportItemId": "2",
@@ -240,6 +240,18 @@
         "time": "12月27日07:00"
       },
       "nodes": [
+        {
+          "pID": "970815582",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970815065",
+          "name": "全场回放（王凯）"
+        },
+        {
+          "pID": "970815077",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970812388",
           "name": "第一节"
@@ -264,7 +276,7 @@
       "title": "2026玉林马拉松",
       "keyword": "12月27日07:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "马拉松系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780EP1F2G1JF.png",
@@ -638,7 +650,7 @@
       "title": "咪咕3x3全国总决赛day2上午",
       "keyword": "12月27日11:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "咪咕3X3篮球联赛",
       "padImg": "",
