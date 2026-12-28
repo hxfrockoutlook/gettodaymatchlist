@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-28 15:02:56",
+  "updateTime": "2026-12-28 15:32:39",
   "data": [
     {
       "mgdbId": "120000590436",
@@ -1016,7 +1016,7 @@
       "title": "20-21赛季总决赛G2 辽粤大战",
       "keyword": "12月28日15:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GJ8FTQRH0.png",
@@ -1028,6 +1028,10 @@
         "time": "12月28日15:30"
       },
       "nodes": [
+        {
+          "pID": "709993597",
+          "name": "20/21赛季CBA总决赛G2全场回放：辽宁102:98广东（杨毅、霍楠、姜帆、拜月宁）"
+        },
         {
           "pID": "970815698",
           "name": "解说"
@@ -1471,7 +1475,24 @@
       "matchInfo": {
         "time": "12月28日19:35"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970689064",
+          "name": "吴博文"
+        },
+        {
+          "pID": "970689108",
+          "name": "山西主队"
+        },
+        {
+          "pID": "970689141",
+          "name": "福建主队"
+        },
+        {
+          "pID": "970689153",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000593913",
