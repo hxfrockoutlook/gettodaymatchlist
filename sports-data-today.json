@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-28 10:02:01",
+  "updateTime": "2026-12-28 10:33:41",
   "data": [
     {
       "mgdbId": "120000590436",
@@ -397,6 +397,10 @@
           "name": "全场回放（王凯）"
         },
         {
+          "pID": "970842575",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970839933",
           "name": "第一节"
         },
@@ -411,10 +415,6 @@
         {
           "pID": "970841891",
           "name": "第四节"
-        },
-        {
-          "pID": "970842575",
-          "name": "全场回放"
         }
       ]
     },
@@ -468,7 +468,7 @@
     },
     {
       "mgdbId": "120000588622",
-      "pID": "970841865",
+      "pID": "970842806",
       "title": "NBA常规赛",
       "keyword": "12月28日07:00",
       "sportItemId": "2",
@@ -485,8 +485,16 @@
       },
       "nodes": [
         {
+          "pID": "970842806",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970842622",
           "name": "全场回放（李嘉伟）"
+        },
+        {
+          "pID": "970843089",
+          "name": "全场回放（英文原声）"
         },
         {
           "pID": "970839966",
@@ -508,7 +516,7 @@
     },
     {
       "mgdbId": "120000588623",
-      "pID": "970841426",
+      "pID": "970842816",
       "title": "NBA常规赛",
       "keyword": "12月28日07:00",
       "sportItemId": "2",
@@ -525,6 +533,18 @@
       },
       "nodes": [
         {
+          "pID": "970842816",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970843145",
+          "name": "全场回放（张泽欣）"
+        },
+        {
+          "pID": "970842979",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970839991",
           "name": "第一节"
         },
@@ -540,14 +560,14 @@
     },
     {
       "mgdbId": "120000588624",
-      "pID": "970758264",
+      "pID": "970843627",
       "title": "NBA常规赛",
       "keyword": "12月28日08:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "冰霜银行中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GLGV1O7MS.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HIBSLJM5B.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "老鹰VS马刺",
       "modifyTitle": "NBA常规赛",
@@ -557,20 +577,20 @@
       },
       "nodes": [
         {
-          "pID": "970758264",
-          "name": "邵化谦"
+          "pID": "970840792",
+          "name": "第一节"
         },
         {
-          "pID": "970758110",
-          "name": "开拓者vs活塞"
+          "pID": "970841168",
+          "name": "第二节"
         },
         {
-          "pID": "970758280",
-          "name": "王晓晨"
+          "pID": "970842437",
+          "name": "第三节"
         },
         {
-          "pID": "970758290",
-          "name": "英文原声"
+          "pID": "970843540",
+          "name": "第四节"
         }
       ]
     },
@@ -775,24 +795,7 @@
       "matchInfo": {
         "time": "12月28日10:00"
       },
-      "nodes": [
-        {
-          "pID": "970755879",
-          "name": "连睿 苏群 霍楠"
-        },
-        {
-          "pID": "970755975",
-          "name": "灰熊vs湖人"
-        },
-        {
-          "pID": "970755916",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970755957",
-          "name": "智能字幕"
-        }
-      ]
+      "nodes": []
     },
     {
       "mgdbId": "120000604677",
@@ -934,7 +937,7 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HHG80FV2J.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg",
       "pkInfoTitle": "精彩回顾：郑钦文 vs 普里丹金娜",
-      "modifyTitle": "2026美网女单资格赛精彩回顾���郑钦文 vs 普里丹金娜",
+      "modifyTitle": "2026美网女单资格赛精彩回顾：郑钦文 vs 普里丹金娜",
       "presenters": "",
       "matchInfo": {
         "time": "12月28日16:00"
@@ -1147,6 +1150,30 @@
         {
           "pID": "970657534",
           "name": "清流播出"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604712",
+      "pID": "970841830",
+      "title": "永康VS富阳",
+      "keyword": "12月28日19:30",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "浙BA",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/02/77N92ACGBBVQ.png",
+      "pkInfoTitle": "永康VS富阳",
+      "modifyTitle": "浙BA8进4",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月28日19:30"
+      },
+      "nodes": [
+        {
+          "pID": "970841830",
+          "name": "赛场原声"
         }
       ]
     },
