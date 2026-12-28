@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-28 14:31:58",
+  "updateTime": "2026-12-28 15:02:56",
   "data": [
     {
       "mgdbId": "120000590436",
@@ -676,7 +676,7 @@
       "title": "分站赛·黑龙江双鸭山站Day2",
       "keyword": "12月28日08:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "江湖狂想·咪咕自制垂钓IP",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GJROPH1SF.jpg",
@@ -785,6 +785,18 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970849601",
+          "name": "全场回放（刘圳展、于德豪、徐咏、魏欣怡）"
+        },
+        {
+          "pID": "970849498",
+          "name": "全场回放（拜月宁）"
+        },
+        {
+          "pID": "970849340",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970844003",
           "name": "第一节"
         },
@@ -799,10 +811,6 @@
         {
           "pID": "970847816",
           "name": "第四节"
-        },
-        {
-          "pID": "970849601",
-          "name": "全场回放（刘圳展、于德豪、徐咏、魏欣怡）"
         }
       ]
     },
@@ -1099,6 +1107,30 @@
         {
           "pID": "970657473",
           "name": "清流播出"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604718",
+      "pID": "970848962",
+      "title": "NBA精彩重播：雷霆vs火箭",
+      "keyword": "12月28日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：雷霆vs火箭",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "周鹏",
+      "matchInfo": {
+        "time": "12月28日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970848962",
+          "name": "周鹏"
         }
       ]
     },
@@ -1439,24 +1471,7 @@
       "matchInfo": {
         "time": "12月28日19:35"
       },
-      "nodes": [
-        {
-          "pID": "970689064",
-          "name": "吴博文"
-        },
-        {
-          "pID": "970689108",
-          "name": "山西主队"
-        },
-        {
-          "pID": "970689141",
-          "name": "福建主队"
-        },
-        {
-          "pID": "970689153",
-          "name": "赛场原声"
-        }
-      ]
+      "nodes": []
     },
     {
       "mgdbId": "120000593913",
