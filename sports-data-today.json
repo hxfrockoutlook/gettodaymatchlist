@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-28 15:32:39",
+  "updateTime": "2026-12-28 16:04:12",
   "data": [
     {
       "mgdbId": "120000590436",
@@ -988,7 +988,7 @@
       "title": "精彩回顾：郑钦文 vs 布蕾尔",
       "keyword": "12月28日14:00",
       "sportItemId": "9",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "美网",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HHG46MRFC.png",
@@ -1001,12 +1001,8 @@
       },
       "nodes": [
         {
-          "pID": "970765098",
-          "name": "中文解说"
-        },
-        {
-          "pID": "970765110",
-          "name": "赛场原声"
+          "pID": "967014315",
+          "name": "【回放】郑钦文2-0布蕾尔（李宁）"
         }
       ]
     },
@@ -1044,7 +1040,7 @@
       "title": "精彩回顾：郑钦文 vs 普里丹金娜",
       "keyword": "12月28日16:00",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "美网",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HHG80FV2J.png",
@@ -1131,12 +1127,7 @@
       "matchInfo": {
         "time": "12月28日18:00"
       },
-      "nodes": [
-        {
-          "pID": "970848962",
-          "name": "周鹏"
-        }
-      ]
+      "nodes": []
     },
     {
       "mgdbId": "120000604588",
@@ -1631,6 +1622,27 @@
         {
           "pID": "970815701",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002764",
+      "pID": "970654809",
+      "title": "《球你别说了》盘点CBA球场冲突",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HGE4EPSE1.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png",
+      "pkInfoTitle": "《球你别说了》盘点CBA球场冲突",
+      "modifyTitle": "《球你别说了》盘点CBA球场冲突",
+      "presenters": "连睿 霍楠 马健",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "970654809",
+          "name": "连睿 霍楠 马健"
         }
       ]
     }
