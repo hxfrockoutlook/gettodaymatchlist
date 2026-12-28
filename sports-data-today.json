@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-28 09:31:59",
+  "updateTime": "2026-12-28 10:02:01",
   "data": [
     {
       "mgdbId": "120000590436",
@@ -328,11 +328,11 @@
     },
     {
       "mgdbId": "120000588619",
-      "pID": "970757884",
+      "pID": "970842180",
       "title": "NBA常规赛",
       "keyword": "12月28日07:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "金色一号中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HI386C73K.jpg",
@@ -345,16 +345,32 @@
       },
       "nodes": [
         {
-          "pID": "970756955",
-          "name": "同看篮网vs尼克斯"
+          "pID": "970842180",
+          "name": "全场集锦"
         },
         {
-          "pID": "970757884",
-          "name": "王琰博"
+          "pID": "970842369",
+          "name": "全场回放（王琰博）"
         },
         {
-          "pID": "970757929",
-          "name": "英文原声"
+          "pID": "970842576",
+          "name": "全场回放（英文原声）"
+        },
+        {
+          "pID": "970839999",
+          "name": "第一节"
+        },
+        {
+          "pID": "970840393",
+          "name": "第二节"
+        },
+        {
+          "pID": "970841016",
+          "name": "第三节"
+        },
+        {
+          "pID": "970841938",
+          "name": "第四节"
         }
       ]
     },
@@ -377,6 +393,10 @@
       },
       "nodes": [
         {
+          "pID": "970842397",
+          "name": "全场回放（王凯）"
+        },
+        {
           "pID": "970839933",
           "name": "第一节"
         },
@@ -387,12 +407,20 @@
         {
           "pID": "970841060",
           "name": "第三节"
+        },
+        {
+          "pID": "970841891",
+          "name": "第四节"
+        },
+        {
+          "pID": "970842575",
+          "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000588621",
-      "pID": "970841392",
+      "pID": "970842283",
       "title": "NBA常规赛",
       "keyword": "12月28日07:00",
       "sportItemId": "2",
@@ -409,6 +437,18 @@
       },
       "nodes": [
         {
+          "pID": "970842283",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970842334",
+          "name": "全场回放（董倡硕）"
+        },
+        {
+          "pID": "970842521",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970839944",
           "name": "第一节"
         },
@@ -419,19 +459,23 @@
         {
           "pID": "970841096",
           "name": "第三节"
+        },
+        {
+          "pID": "970841883",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588622",
-      "pID": "970756955",
+      "pID": "970841865",
       "title": "NBA常规赛",
       "keyword": "12月28日07:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "麦迪逊广场花园",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GLR2VA9M6.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HI50DKKRP.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "篮网VS尼克斯",
       "modifyTitle": "NBA常规赛",
@@ -441,29 +485,37 @@
       },
       "nodes": [
         {
-          "pID": "970756955",
-          "name": "李嘉伟"
+          "pID": "970842622",
+          "name": "全场回放（李嘉伟）"
         },
         {
-          "pID": "970757118",
-          "name": "同看雄鹿vs魔术"
+          "pID": "970839966",
+          "name": "第一节"
         },
         {
-          "pID": "970756970",
-          "name": "英文原声"
+          "pID": "970840513",
+          "name": "第二节"
+        },
+        {
+          "pID": "970841165",
+          "name": "第三节"
+        },
+        {
+          "pID": "970842267",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588623",
-      "pID": "970756590",
+      "pID": "970841426",
       "title": "NBA常规赛",
       "keyword": "12月28日07:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "卡西亚中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GLR6FKJR8.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HI58T99R6.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "黄蜂VS热火",
       "modifyTitle": "NBA常规赛",
@@ -473,20 +525,16 @@
       },
       "nodes": [
         {
-          "pID": "970756590",
-          "name": "张泽欣"
+          "pID": "970839991",
+          "name": "第一节"
         },
         {
-          "pID": "970756072",
-          "name": "同看奇才vs骑士"
+          "pID": "970840492",
+          "name": "第二节"
         },
         {
-          "pID": "970756955",
-          "name": "同看篮网vs尼克斯"
-        },
-        {
-          "pID": "970756709",
-          "name": "英文原声"
+          "pID": "970841080",
+          "name": "第三节"
         }
       ]
     },
@@ -701,6 +749,10 @@
           "name": "孙博 马健 周赫"
         },
         {
+          "pID": "970755879",
+          "name": "76人vs快船"
+        },
+        {
           "pID": "970756643",
           "name": "英文原声"
         }
@@ -729,6 +781,10 @@
           "name": "连睿 苏群 霍楠"
         },
         {
+          "pID": "970755975",
+          "name": "灰熊vs湖人"
+        },
+        {
           "pID": "970755916",
           "name": "英文原声"
         },
@@ -741,16 +797,16 @@
     {
       "mgdbId": "120000604677",
       "pID": "970778785",
-      "title": "羽毛球经典回顾-2026汤姆斯杯小组赛 中国VS澳大利亚",
+      "title": "2026汤姆斯杯 中国VS澳大利亚",
       "keyword": "12月28日10:00",
       "sportItemId": "6",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GJTTDDNGI.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "羽毛球经典回顾-2026汤姆斯杯小组赛 中国VS澳大利亚",
-      "modifyTitle": "羽毛球经典回顾-2026汤姆斯杯小组赛 中国VS澳大利亚",
+      "pkInfoTitle": "2026汤姆斯杯 中国VS澳大利亚",
+      "modifyTitle": "羽毛球经典回顾-2026汤姆斯杯 中国VS澳大利亚",
       "presenters": "",
       "matchInfo": {
         "time": "12月28日10:00"
@@ -793,7 +849,7 @@
     {
       "mgdbId": "120000604697",
       "pID": "970815695",
-      "title": "中国篮球放映室：2020-2021赛季总决赛G1 辽粤大战",
+      "title": "20-21赛季总决赛G1 辽粤大战",
       "keyword": "12月28日13:00",
       "sportItemId": "2",
       "matchStatus": "0",
@@ -801,7 +857,7 @@
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GJA079HGM.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png",
-      "pkInfoTitle": "中国篮球放映室：2020-2021赛季总决赛G1 辽粤大战",
+      "pkInfoTitle": "20-21赛季总决赛G1 辽粤大战",
       "modifyTitle": "CBA经典赛事",
       "presenters": "",
       "matchInfo": {
@@ -810,7 +866,7 @@
       "nodes": [
         {
           "pID": "970815695",
-          "name": "伪直播"
+          "name": "解说"
         }
       ]
     },
@@ -878,7 +934,7 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HHG80FV2J.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg",
       "pkInfoTitle": "精彩回顾：郑钦文 vs 普里丹金娜",
-      "modifyTitle": "2026美网女单资格赛精彩回顾：郑钦文 vs 普里丹金娜",
+      "modifyTitle": "2026美网女单资格赛精彩回顾���郑钦文 vs 普里丹金娜",
       "presenters": "",
       "matchInfo": {
         "time": "12月28日16:00"
