@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-28 16:04:12",
+  "updateTime": "2026-12-28 16:32:07",
   "data": [
     {
       "mgdbId": "120000590436",
@@ -960,11 +960,11 @@
     },
     {
       "mgdbId": "120000604697",
-      "pID": "970815695",
+      "pID": "709751935",
       "title": "20-21赛季总决赛G1 辽粤大战",
       "keyword": "12月28日13:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/27/780GJA079HGM.png",
@@ -977,8 +977,8 @@
       },
       "nodes": [
         {
-          "pID": "970815695",
-          "name": "解说"
+          "pID": "709751935",
+          "name": "全场回放：（苏群、刘子秋、姜帆、拜月宁）"
         }
       ]
     },
@@ -1119,7 +1119,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "NBA经典赛事",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HGJO4HTI3.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
       "pkInfoTitle": "NBA精彩重播：雷霆vs火箭",
       "modifyTitle": "NBA经典赛事",
@@ -1127,7 +1127,12 @@
       "matchInfo": {
         "time": "12月28日18:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970848962",
+          "name": "周鹏"
+        }
+      ]
     },
     {
       "mgdbId": "120000604588",
@@ -1326,6 +1331,10 @@
         {
           "pID": "970688719",
           "name": "杨健 巩晓彬 杨鸣"
+        },
+        {
+          "pID": "970688843",
+          "name": "同看北控vs广东"
         },
         {
           "pID": "970688726",
