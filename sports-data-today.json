@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-29 14:01:32",
+  "updateTime": "2026-12-29 14:31:26",
   "data": [
     {
       "mgdbId": "120000604594",
@@ -240,11 +240,11 @@
     },
     {
       "mgdbId": "120000588633",
-      "pID": "970756106",
+      "pID": "970879802",
       "title": "NBA常规赛",
       "keyword": "12月29日11:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "波尔体育馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780ICUL36JV5.jpg",
@@ -257,16 +257,20 @@
       },
       "nodes": [
         {
-          "pID": "970756106",
-          "name": "连睿 邢晨 周鹏"
+          "pID": "970877245",
+          "name": "第一节"
         },
         {
-          "pID": "970756997",
-          "name": "同看勇士vs太阳"
+          "pID": "970878107",
+          "name": "第二节"
         },
         {
-          "pID": "970757699",
-          "name": "英文原声"
+          "pID": "970879283",
+          "name": "第三节"
+        },
+        {
+          "pID": "970880037",
+          "name": "第四节"
         }
       ]
     },
@@ -419,6 +423,30 @@
         {
           "pID": "970814966",
           "name": "清流播出"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604719",
+      "pID": "970848969",
+      "title": "NBA精彩重播：骑士vs凯尔特人",
+      "keyword": "12月29日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：骑士vs凯尔特人",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "蔡凯臣 王润陶 闫宇峰",
+      "matchInfo": {
+        "time": "12月29日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970848969",
+          "name": "蔡凯臣 王润陶 闫宇峰"
         }
       ]
     },
