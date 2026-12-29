@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-29 09:01:32",
+  "updateTime": "2026-12-29 09:31:21",
   "data": [
     {
       "mgdbId": "120000604594",
@@ -95,30 +95,6 @@
       ]
     },
     {
-      "mgdbId": "120000604725",
-      "pID": "970853660",
-      "title": "韩国首尔站 2",
-      "keyword": "12月29日08:03",
-      "sportItemId": "11",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "短道速滑世界巡回赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HGVEKJF1B.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
-      "pkInfoTitle": "韩国首尔站 2",
-      "modifyTitle": "短道速滑世界巡回赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月29日08:03"
-      },
-      "nodes": [
-        {
-          "pID": "970853660",
-          "name": "解说"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000588630",
       "pID": "970756774",
       "title": "NBA常规赛",
@@ -141,6 +117,10 @@
           "name": "贾磊"
         },
         {
+          "pID": "970756047",
+          "name": "同看骑士vs凯尔特人"
+        },
+        {
           "pID": "970756840",
           "name": "英文原声"
         }
@@ -159,14 +139,18 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "骑士VS凯尔特人",
       "modifyTitle": "NBA常规赛",
-      "presenters": "蔡凯臣 王润陶 闫宇峰",
+      "presenters": "蔡凯臣 闫宇峰 李雨桐",
       "matchInfo": {
         "time": "12月29日09:00"
       },
       "nodes": [
         {
           "pID": "970756047",
-          "name": "蔡凯臣 王润陶 闫宇峰"
+          "name": "蔡凯臣 闫宇峰 李雨桐"
+        },
+        {
+          "pID": "970756774",
+          "name": "同看鹈鹕vs猛龙"
         },
         {
           "pID": "970756936",
@@ -184,7 +168,7 @@
       "title": "NBA常规赛",
       "keyword": "12月29日10:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "凤凰城竞技场",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HGDCGG39S.jpg",
@@ -199,6 +183,10 @@
         {
           "pID": "970756997",
           "name": "王冠证 殷文玉 陈正昊"
+        },
+        {
+          "pID": "970756106",
+          "name": "同看森林狼vs掘金"
         },
         {
           "pID": "970757021",
@@ -259,6 +247,10 @@
         {
           "pID": "970756106",
           "name": "连睿 邢晨 周鹏"
+        },
+        {
+          "pID": "970756997",
+          "name": "同看勇士vs太阳"
         },
         {
           "pID": "970757699",
