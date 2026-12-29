@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-29 14:31:26",
+  "updateTime": "2026-12-29 15:01:28",
   "data": [
     {
       "mgdbId": "120000604594",
@@ -240,7 +240,7 @@
     },
     {
       "mgdbId": "120000588633",
-      "pID": "970879802",
+      "pID": "970880478",
       "title": "NBA常规赛",
       "keyword": "12月29日11:30",
       "sportItemId": "2",
@@ -256,6 +256,14 @@
         "time": "12月29日11:30"
       },
       "nodes": [
+        {
+          "pID": "970880478",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970880537",
+          "name": "全场回放（连睿、邢晨、周鹏、拜月宁）"
+        },
         {
           "pID": "970877245",
           "name": "第一节"
@@ -435,7 +443,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "NBA经典赛事",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780ID8E5PUTT.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
       "pkInfoTitle": "NBA精彩重播：骑士vs凯尔特人",
       "modifyTitle": "NBA经典赛事",
