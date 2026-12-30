@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-30 18:01:48",
+  "updateTime": "2026-12-30 18:31:42",
   "data": [
     {
       "mgdbId": "120000604600",
@@ -677,6 +677,10 @@
       },
       "nodes": [
         {
+          "pID": "911079491",
+          "name": "全场回放：广东vs辽宁（连睿、周鹏、杨健、陈正昊）"
+        },
+        {
           "pID": "970815803",
           "name": "解说"
         }
@@ -761,10 +765,10 @@
     {
       "mgdbId": "120000604830",
       "pID": "970886683",
-      "title": "经典回顾-世界泳联短池游泳锦标���",
+      "title": "经典回顾-世界泳联短池游泳锦标赛",
       "keyword": "12月30日18:30",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "游泳世锦赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780IEDATDUIK.png",
@@ -853,6 +857,10 @@
           "name": "解说"
         },
         {
+          "pID": "970205578",
+          "name": "同看广东vs四川"
+        },
+        {
           "pID": "970205608",
           "name": "赛场原声"
         }
@@ -939,7 +947,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "CUBAL",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604826/202612291812_479137_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JBCDVS5SJ.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2022/11/25/1000000005451062b50f.jpg",
       "pkInfoTitle": "广东工业大学vs广州商学院",
       "modifyTitle": "CUBAL揭幕赛",
@@ -1245,6 +1253,10 @@
           "name": "解说"
         },
         {
+          "pID": "970205578",
+          "name": "同看广东vs四川"
+        },
+        {
           "pID": "970205651",
           "name": "赛场原声"
         }
@@ -1271,6 +1283,27 @@
         {
           "pID": "970815806",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002770",
+      "pID": "970851126",
+      "title": "《球你别说了》勇士重磅交易！追梦&浓眉互换东家！",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JBEIVGJBV.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png",
+      "pkInfoTitle": "《球你别说了》勇士重磅交易！追梦&浓眉互换东家！",
+      "modifyTitle": "《球你别说了》勇士重磅交易！追梦&浓眉互换东家！",
+      "presenters": "邵化谦 季孟年 邢晨",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "970851126",
+          "name": "邵化谦 季孟年 邢晨 拜月宁"
         }
       ]
     },
