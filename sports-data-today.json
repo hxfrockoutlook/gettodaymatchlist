@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-30 11:31:41",
+  "updateTime": "2026-12-30 12:02:56",
   "data": [
     {
       "mgdbId": "120000604600",
@@ -29,7 +29,7 @@
     {
       "mgdbId": "120000584103",
       "pID": "970691659",
-      "title": "英超联���",
+      "title": "英超联赛",
       "keyword": "12月30日03:30",
       "sportItemId": "1",
       "matchStatus": "2",
@@ -296,14 +296,14 @@
     },
     {
       "mgdbId": "120000588637",
-      "pID": "970755883",
+      "pID": "970911698",
       "title": "NBA常规赛",
       "keyword": "12月30日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "美国航线中心体育馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780IF5G1S07C.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JCR8JJ0LE.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "热火VS独行侠",
       "modifyTitle": "NBA常规赛",
@@ -313,33 +313,33 @@
       },
       "nodes": [
         {
-          "pID": "970755883",
-          "name": "邵化谦 马健 季孟年"
+          "pID": "970906330",
+          "name": "第一节"
         },
         {
-          "pID": "970755972",
-          "name": "同看马刺vs灰熊"
+          "pID": "970907861",
+          "name": "第二节"
         },
         {
-          "pID": "970756131",
-          "name": "同看雄鹿vs雷霆"
+          "pID": "970910210",
+          "name": "第三节"
         },
         {
-          "pID": "970755870",
-          "name": "英文原声"
+          "pID": "970912051",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588638",
-      "pID": "970755972",
+      "pID": "970908733",
       "title": "NBA常规赛",
       "keyword": "12月30日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "联邦快递球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780IF5HP2GGB.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JCTAH3G8E.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "马刺VS灰熊",
       "modifyTitle": "NBA常规赛",
@@ -349,24 +349,20 @@
       },
       "nodes": [
         {
-          "pID": "970755972",
-          "name": "周赫"
+          "pID": "970906318",
+          "name": "第一节"
         },
         {
-          "pID": "970755946",
-          "name": "王晓晨"
+          "pID": "970907681",
+          "name": "第二节"
         },
         {
-          "pID": "970755883",
-          "name": "同看热火vs独行侠"
+          "pID": "970909818",
+          "name": "第三节"
         },
         {
-          "pID": "970756131",
-          "name": "同看雄鹿vs雷霆"
-        },
-        {
-          "pID": "970755933",
-          "name": "英文原声"
+          "pID": "970911200",
+          "name": "第四节"
         }
       ]
     },
@@ -399,6 +395,10 @@
         {
           "pID": "970909599",
           "name": "第三节"
+        },
+        {
+          "pID": "970911091",
+          "name": "第四节"
         }
       ]
     },
@@ -544,7 +544,7 @@
       "title": "精彩回顾：郑钦文 vs 斯瓦泰克",
       "keyword": "12月30日12:00",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "美网",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HHI0AR1O0.png",
@@ -753,16 +753,7 @@
       "matchInfo": {
         "time": "12月30日19:30"
       },
-      "nodes": [
-        {
-          "pID": "970205596",
-          "name": "解说"
-        },
-        {
-          "pID": "970205608",
-          "name": "赛场原声"
-        }
-      ]
+      "nodes": []
     },
     {
       "mgdbId": "120000600570",
@@ -901,6 +892,10 @@
         {
           "pID": "970852433",
           "name": "北京主队"
+        },
+        {
+          "pID": "970852444",
+          "name": "赛场原���"
         },
         {
           "pID": "970852444",
