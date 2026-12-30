@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-30 16:01:46",
+  "updateTime": "2026-12-30 16:31:49",
   "data": [
     {
       "mgdbId": "120000604600",
@@ -30,7 +30,7 @@
       "mgdbId": "120000584103",
       "pID": "970691659",
       "title": "英超联赛",
-      "keyword": "12���30日03:30",
+      "keyword": "12月30日03:30",
       "sportItemId": "1",
       "matchStatus": "2",
       "matchField": "托特纳姆热刺球场",
@@ -41,7 +41,7 @@
       "modifyTitle": "英超联赛",
       "presenters": "石庆圣 李彦 姚安妮",
       "matchInfo": {
-        "time": "12���30日03:30"
+        "time": "12月30日03:30"
       },
       "nodes": [
         {
@@ -126,7 +126,7 @@
         },
         {
           "pID": "970903179",
-          "name": "全场回放（AI智能观��）"
+          "name": "全场回放（AI智能观赛）"
         },
         {
           "pID": "970903149",
@@ -451,30 +451,6 @@
       ]
     },
     {
-      "mgdbId": "120000604679",
-      "pID": "970778804",
-      "title": "经典回顾-2026汤杯小组赛 中国VS印度",
-      "keyword": "12月30日10:00",
-      "sportItemId": "6",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780ID6R75RU5.jpg",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "经典回顾-2026汤杯小组赛 中国VS印度",
-      "modifyTitle": "羽毛球经典回顾-2026汤姆斯杯小组赛 中国VS印度",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月30日10:00"
-      },
-      "nodes": [
-        {
-          "pID": "970778804",
-          "name": "伪直播"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000588640",
       "pID": "970915758",
       "title": "NBA常规赛",
@@ -613,6 +589,10 @@
           "name": "全场回放（英文原声）"
         },
         {
+          "pID": "970918293",
+          "name": "全场回放（AI字幕）"
+        },
+        {
           "pID": "970913008",
           "name": "第一节"
         },
@@ -656,11 +636,11 @@
     },
     {
       "mgdbId": "120000604703",
-      "pID": "970815798",
+      "pID": "910805202",
       "title": "23-24赛季半决赛G3 辽粤大战",
       "keyword": "12月30日13:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780IDQLR4ETH.jpg",
@@ -674,11 +654,7 @@
       "nodes": [
         {
           "pID": "910805202",
-          "name": "23/24赛季CBA季后赛半决赛G3全场回放：广东vs辽宁（连睿、周鹏、杨健、陈正昊）（50帧原画）"
-        },
-        {
-          "pID": "970815798",
-          "name": "解说"
+          "name": "全场回放（连睿、周鹏、杨健、陈正昊）"
         }
       ]
     },
@@ -1247,6 +1223,25 @@
           "name": "解说"
         }
       ]
+    },
+    {
+      "mgdbId": "120000604679",
+      "pID": "120000604679",
+      "title": "经典回顾-2026汤杯小组赛 中国VS印度",
+      "keyword": "12月30日10:00",
+      "sportItemId": "",
+      "matchStatus": "2",
+      "matchField": "",
+      "competitionName": "BWF",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780ID6R75RU5.jpg",
+      "competitionLogo": "",
+      "pkInfoTitle": "经典回顾-2026汤杯小组赛 中国VS印度",
+      "modifyTitle": "经典回顾-2026汤杯小组赛 中国VS印度",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月30日10:00"
+      },
+      "nodes": []
     }
   ]
 }
