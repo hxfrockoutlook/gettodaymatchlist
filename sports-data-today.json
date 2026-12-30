@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-30 13:31:45",
+  "updateTime": "2026-12-30 14:02:35",
   "data": [
     {
       "mgdbId": "120000604600",
@@ -29,7 +29,7 @@
     {
       "mgdbId": "120000584103",
       "pID": "970691659",
-      "title": "英超联���",
+      "title": "英超联赛",
       "keyword": "12月30日03:30",
       "sportItemId": "1",
       "matchStatus": "2",
@@ -476,11 +476,11 @@
     },
     {
       "mgdbId": "120000588640",
-      "pID": "970756942",
+      "pID": "970915758",
       "title": "NBA常规赛",
       "keyword": "12月30日11:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "金色一号中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JA06A8PSK.jpg",
@@ -493,26 +493,34 @@
       },
       "nodes": [
         {
-          "pID": "970756942",
-          "name": "王冠证 于德豪 郭维盛"
+          "pID": "970915758",
+          "name": "全场集锦"
         },
         {
-          "pID": "970756495",
-          "name": "篮网vs开拓者"
+          "pID": "970911875",
+          "name": "第一节"
         },
         {
-          "pID": "970756852",
-          "name": "英文原声"
+          "pID": "970913034",
+          "name": "第二节"
+        },
+        {
+          "pID": "970914120",
+          "name": "第三节"
+        },
+        {
+          "pID": "970915299",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000588641",
-      "pID": "970756495",
+      "pID": "970914969",
       "title": "NBA常规赛",
       "keyword": "12月30日11:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "摩达中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780J9VKLFFJ2.jpg",
@@ -525,20 +533,20 @@
       },
       "nodes": [
         {
-          "pID": "970756495",
-          "name": "姜帆 闫宇峰"
+          "pID": "970911692",
+          "name": "第一节"
         },
         {
-          "pID": "970756942",
-          "name": "76人vs国王"
+          "pID": "970913018",
+          "name": "第二节"
         },
         {
-          "pID": "970756358",
-          "name": "邢晨"
+          "pID": "970914024",
+          "name": "第三节"
         },
         {
-          "pID": "970756295",
-          "name": "英文原声"
+          "pID": "970915011",
+          "name": "第四节"
         }
       ]
     },
@@ -551,7 +559,7 @@
       "matchStatus": "1",
       "matchField": "加密中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JCRBLO7DA.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JA187R8MQ.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "火箭VS湖人",
       "modifyTitle": "NBA常规赛",
@@ -563,10 +571,6 @@
         {
           "pID": "970757392",
           "name": "杨健 巩晓彬 周鹏"
-        },
-        {
-          "pID": "970756942",
-          "name": "同看76人vs国王"
         },
         {
           "pID": "970757228",
@@ -901,7 +905,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "天津先行者vs南京同曦宙光",
       "modifyTitle": "CBA常规赛第20轮",
-      "presenters": "吴博文 荣浩达 王港",
+      "presenters": "吴博文",
       "matchInfo": {
         "time": "12月30日19:35"
       },
@@ -937,7 +941,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "广州智都集团vs北京首钢",
       "modifyTitle": "CBA常规赛第20轮",
-      "presenters": "孙博 孙悦 张泽欣 刘芳宇",
+      "presenters": "孙博 孙悦",
       "matchInfo": {
         "time": "12月30日19:35"
       },
@@ -973,7 +977,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "四川锦城vs山东高速",
       "modifyTitle": "CBA常规赛第20轮",
-      "presenters": "李天宇 于德豪 徐咏 字诚 罗森",
+      "presenters": "李天宇 于德豪 徐咏",
       "matchInfo": {
         "time": "12月30日19:35"
       },
@@ -1013,7 +1017,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "青岛崂山啤酒vs上海久事",
       "modifyTitle": "CBA常规赛第20轮",
-      "presenters": "连睿 霍楠 裴优 刘沛元 薛思佳",
+      "presenters": "连睿 霍楠 裴优",
       "matchInfo": {
         "time": "12月30日19:35"
       },
@@ -1049,7 +1053,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "山西汾酒vs北京控股",
       "modifyTitle": "CBA常规赛第20轮",
-      "presenters": "周鹏 杜锋 巩晓彬 侯向锋 周赫",
+      "presenters": "周鹏 杜锋 巩晓彬",
       "matchInfo": {
         "time": "12月30日19:35"
       },
@@ -1085,7 +1089,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "浙江浙商证券vs长白山恩都里",
       "modifyTitle": "CBA常规赛第20轮",
-      "presenters": "蔡凯臣 郭知昊 房峰浩",
+      "presenters": "蔡凯臣",
       "matchInfo": {
         "time": "12月30日19:35"
       },
