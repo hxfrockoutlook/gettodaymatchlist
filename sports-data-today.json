@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-30 17:32:39",
+  "updateTime": "2026-12-30 18:01:48",
   "data": [
     {
       "mgdbId": "120000604600",
@@ -712,7 +712,7 @@
       "title": "精彩回顾：郑钦文 vs 马内罗",
       "keyword": "12月30日18:00",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WTA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HHIQJEV4G.jpg",
@@ -740,7 +740,7 @@
       "title": "NBA精彩重播：火箭vs湖人",
       "keyword": "12月30日18:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "NBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JB4K2G17L.png",
@@ -760,7 +760,8 @@
     },
     {
       "mgdbId": "120000604830",
-      "title": "经典回顾-世界泳联短池游���锦标赛",
+      "pID": "970886683",
+      "title": "经典回顾-世界泳联短池游泳锦标���",
       "keyword": "12月30日18:30",
       "sportItemId": "8",
       "matchStatus": "0",
@@ -769,12 +770,17 @@
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780IEDATDUIK.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001603106fd024.png",
       "pkInfoTitle": "经典回顾-世界泳联短池游泳锦标赛",
-      "modifyTitle": "世界泳联短池游泳锦标赛2",
+      "modifyTitle": "经典回顾-世界泳联短池游泳锦标赛",
       "presenters": "",
       "matchInfo": {
         "time": "12月30日18:30"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970886683",
+          "name": "世界泳联短池游泳锦标赛"
+        }
+      ]
     },
     {
       "mgdbId": "120000604692",
@@ -925,6 +931,34 @@
       ]
     },
     {
+      "mgdbId": "120000604826",
+      "pID": "970885727",
+      "title": "CUBAL揭幕赛",
+      "keyword": "12月30日19:30",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CUBAL",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604826/202612291812_479137_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2022/11/25/1000000005451062b50f.jpg",
+      "pkInfoTitle": "广东工业大学vs广州商学院",
+      "modifyTitle": "CUBAL揭幕赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月30日19:30"
+      },
+      "nodes": [
+        {
+          "pID": "970885727",
+          "name": "解说"
+        },
+        {
+          "pID": "970885729",
+          "name": "清流播出"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000593916",
       "pID": "970852073",
       "title": "CBA常规赛第20轮",
@@ -945,6 +979,14 @@
         {
           "pID": "970852073",
           "name": "吴博文"
+        },
+        {
+          "pID": "970852378",
+          "name": "同看广州vs北京"
+        },
+        {
+          "pID": "970851989",
+          "name": "同看山西vs北控"
         },
         {
           "pID": "970852269",
@@ -983,6 +1025,14 @@
           "name": "孙博 孙悦"
         },
         {
+          "pID": "970851868",
+          "name": "同看青岛vs上海"
+        },
+        {
+          "pID": "970851989",
+          "name": "同看山西vs北控"
+        },
+        {
           "pID": "970852399",
           "name": "广州主队"
         },
@@ -1017,6 +1067,14 @@
         {
           "pID": "970852509",
           "name": "李天宇 于德豪 徐咏"
+        },
+        {
+          "pID": "970852378",
+          "name": "同看广州vs北京"
+        },
+        {
+          "pID": "970851868",
+          "name": "同看青岛vs上海"
         },
         {
           "pID": "970852587",
@@ -1059,6 +1117,14 @@
           "name": "连睿 霍楠 裴优"
         },
         {
+          "pID": "970851989",
+          "name": "同看山西vs北控"
+        },
+        {
+          "pID": "970852378",
+          "name": "同看广州vs北京"
+        },
+        {
           "pID": "970851904",
           "name": "青岛主队"
         },
@@ -1095,6 +1161,14 @@
           "name": "周鹏 杜锋 巩晓彬"
         },
         {
+          "pID": "970851868",
+          "name": "同看青岛vs上海"
+        },
+        {
+          "pID": "970852378",
+          "name": "同看广州vs北京"
+        },
+        {
           "pID": "970852019",
           "name": "山西主队"
         },
@@ -1129,6 +1203,10 @@
         {
           "pID": "970852260",
           "name": "蔡凯臣"
+        },
+        {
+          "pID": "970851868",
+          "name": "同看青岛vs上海"
         },
         {
           "pID": "970852295",
