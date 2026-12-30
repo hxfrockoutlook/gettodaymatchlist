@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-30 11:01:55",
+  "updateTime": "2026-12-30 11:31:41",
   "data": [
     {
       "mgdbId": "120000604600",
@@ -29,7 +29,7 @@
     {
       "mgdbId": "120000584103",
       "pID": "970691659",
-      "title": "英超联赛",
+      "title": "英超联���",
       "keyword": "12月30日03:30",
       "sportItemId": "1",
       "matchStatus": "2",
@@ -136,7 +136,7 @@
     },
     {
       "mgdbId": "120000588634",
-      "pID": "970908148",
+      "pID": "970910234",
       "title": "NBA常规赛",
       "keyword": "12月30日08:00",
       "sportItemId": "2",
@@ -152,6 +152,18 @@
         "time": "12月30日08:00"
       },
       "nodes": [
+        {
+          "pID": "970910234",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970910026",
+          "name": "全场回放（刘芳宇）"
+        },
+        {
+          "pID": "970909876",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970904584",
           "name": "第一节"
@@ -172,7 +184,7 @@
     },
     {
       "mgdbId": "120000588635",
-      "pID": "970908115",
+      "pID": "970910427",
       "title": "NBA常规赛",
       "keyword": "12月30日08:00",
       "sportItemId": "2",
@@ -188,6 +200,14 @@
         "time": "12月30日08:00"
       },
       "nodes": [
+        {
+          "pID": "970910427",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970909864",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970904528",
           "name": "第一节"
@@ -208,7 +228,7 @@
     },
     {
       "mgdbId": "120000588636",
-      "pID": "970908150",
+      "pID": "970910180",
       "title": "NBA常规赛",
       "keyword": "12月30日08:00",
       "sportItemId": "2",
@@ -224,6 +244,18 @@
         "time": "12月30日08:00"
       },
       "nodes": [
+        {
+          "pID": "970910180",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970909788",
+          "name": "全场回放（吴博文）"
+        },
+        {
+          "pID": "970909515",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970904489",
           "name": "第一节"
@@ -340,14 +372,14 @@
     },
     {
       "mgdbId": "120000588639",
-      "pID": "970756131",
+      "pID": "970910442",
       "title": "NBA常规赛",
       "keyword": "12月30日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Paycom中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780ID79C2U9K.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JCTBM3RE8.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "雄鹿VS雷霆",
       "modifyTitle": "NBA常规赛",
@@ -357,24 +389,16 @@
       },
       "nodes": [
         {
-          "pID": "970756131",
-          "name": "盛哲"
+          "pID": "970905911",
+          "name": "第一节"
         },
         {
-          "pID": "970755883",
-          "name": "同看热火vs独行侠"
+          "pID": "970907263",
+          "name": "第二节"
         },
         {
-          "pID": "970755972",
-          "name": "同看马刺vs灰熊"
-        },
-        {
-          "pID": "970756039",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970756064",
-          "name": "智能字幕"
+          "pID": "970909599",
+          "name": "第三节"
         }
       ]
     },
@@ -479,7 +503,7 @@
       "matchStatus": "1",
       "matchField": "加密中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/29/780ID7MKLSK2.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JCRBLO7DA.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "火箭VS湖人",
       "modifyTitle": "NBA常规赛",
@@ -491,6 +515,10 @@
         {
           "pID": "970757392",
           "name": "杨健 巩晓彬 周鹏"
+        },
+        {
+          "pID": "970756942",
+          "name": "同看76人vs国王"
         },
         {
           "pID": "970757228",
