@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 10:31:27",
+  "updateTime": "2026-12-31 11:01:36",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -276,14 +276,14 @@
     },
     {
       "mgdbId": "120000588643",
-      "pID": "970757925",
+      "pID": "970950329",
       "title": "NBA常规赛",
       "keyword": "12月31日08:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "小凯撒球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JAGUTCHQP.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K9NTNLC9H.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "鹈鹕VS活塞",
       "modifyTitle": "NBA常规赛",
@@ -293,16 +293,24 @@
       },
       "nodes": [
         {
-          "pID": "970757925",
-          "name": "宋俊潼"
+          "pID": "970950329",
+          "name": "全场集锦"
         },
         {
-          "pID": "970758114",
-          "name": "同看奇才vs猛龙"
+          "pID": "970944824",
+          "name": "第一节"
         },
         {
-          "pID": "970757886",
-          "name": "英文原声"
+          "pID": "970946265",
+          "name": "第二节"
+        },
+        {
+          "pID": "970948453",
+          "name": "第三节"
+        },
+        {
+          "pID": "970950073",
+          "name": "第四节"
         }
       ]
     },
@@ -726,6 +734,27 @@
         {
           "pID": "970815005",
           "name": "第四阶段"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002771",
+      "pID": "967502703",
+      "title": "2026足坛年终盘点",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "绿茵狂想：联赛季",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K9OFAB5TE.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/08/21/77KVD4MV77K9.png",
+      "pkInfoTitle": "2026足坛年终盘点",
+      "modifyTitle": "《绿茵狂想：联赛季》第20期",
+      "presenters": "",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "967502703",
+          "name": "詹俊 张路 徐云龙 杨茗茗"
         }
       ]
     },
