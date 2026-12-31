@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 13:01:52",
+  "updateTime": "2026-12-31 13:31:29",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -457,20 +457,20 @@
       },
       "nodes": [
         {
-          "pID": "970954346",
-          "name": "顶级视野！唐斯禁区头后妙传OG飙中三分"
+          "pID": "970950254",
+          "name": "第一节"
         },
         {
-          "pID": "970757057",
-          "name": "刘芳宇"
+          "pID": "970951697",
+          "name": "第二节"
         },
         {
-          "pID": "970756153",
-          "name": "同看76人vs太阳"
+          "pID": "970953933",
+          "name": "第三节"
         },
         {
-          "pID": "970756979",
-          "name": "英文原声"
+          "pID": "970954917",
+          "name": "第四节"
         }
       ]
     },
@@ -497,8 +497,16 @@
           "name": "全场集锦"
         },
         {
+          "pID": "970954902",
+          "name": "全场回放（李天宇、殷文玉、徐咏、王羽希）"
+        },
+        {
           "pID": "970954807",
           "name": "全场回放（英文原声）"
+        },
+        {
+          "pID": "970954945",
+          "name": "全场回放（智能字幕）"
         },
         {
           "pID": "970950029",
@@ -524,7 +532,7 @@
       "title": "经典回顾-2026汤杯1/4决赛 中国VS马来西亚",
       "keyword": "12月31日10:00",
       "sportItemId": "6",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JA7C36H6L.jpg",
@@ -609,24 +617,6 @@
           "name": "赛场原声"
         }
       ]
-    },
-    {
-      "mgdbId": "120000604853",
-      "title": "荷兰海伦芬站 25分钟版",
-      "keyword": "12月31日12:32",
-      "sportItemId": "11",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "速度滑冰世界杯",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png",
-      "pkInfoTitle": "荷兰海伦芬站 25分钟版",
-      "modifyTitle": "速度滑冰世界杯",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月31日12:32"
-      },
-      "nodes": []
     },
     {
       "mgdbId": "120000604706",
@@ -750,6 +740,30 @@
         {
           "pID": "970765466",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604721",
+      "pID": "970849011",
+      "title": "NBA精彩重播：76人vs太阳",
+      "keyword": "12月31日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K73G9J8QF.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：76人vs太阳",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "李天宇 殷文玉 徐咏",
+      "matchInfo": {
+        "time": "12月31日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970849011",
+          "name": "李天宇 殷文玉 徐咏"
         }
       ]
     },
@@ -960,6 +974,7 @@
     },
     {
       "mgdbId": "120000604855",
+      "pID": "970922499",
       "title": "CMG首届无人机竞演大会-2",
       "keyword": "12月31日21:00",
       "sportItemId": "11",
@@ -974,7 +989,12 @@
       "matchInfo": {
         "time": "12月31日21:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970922499",
+          "name": "解说"
+        }
+      ]
     },
     {
       "mgdbId": "120000604708",
