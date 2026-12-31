@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 16:32:12",
+  "updateTime": "2026-12-31 17:01:43",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -724,7 +724,7 @@
       "title": "首届CMG广场舞大赛-总决赛2 广场舞",
       "keyword": "12月31日17:00",
       "sportItemId": "11",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "中国体育舞蹈联合会系列赛",
       "padImg": "",
@@ -735,14 +735,19 @@
       "matchInfo": {
         "time": "12月31日17:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970955811",
+          "name": "解说"
+        }
+      ]
     },
     {
       "mgdbId": "300000002768",
       "pID": "970852537",
       "title": "《篮色狂想》年终特辑",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JABFB43R7.png",
@@ -977,21 +982,21 @@
       "title": "CBA常规赛第20轮",
       "keyword": "12月31日20:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "东莞银行篮球中心",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JAR6A4GTV.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "广东东阳光vs辽宁本钢",
       "modifyTitle": "CBA常规赛第20轮",
-      "presenters": "杨健 杜锋 杨鸣",
+      "presenters": "杨健 杜锋 杨鸣 杨毅",
       "matchInfo": {
         "time": "12月31日20:00"
       },
       "nodes": [
         {
           "pID": "970852577",
-          "name": "杨健 杜锋 杨鸣"
+          "name": "杨健 杜锋 杨鸣 杨毅"
         },
         {
           "pID": "970852600",
