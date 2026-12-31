@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 14:02:10",
+  "updateTime": "2026-12-31 14:31:29",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -230,7 +230,7 @@
         },
         {
           "pID": "970947016",
-          "name": "全场回放"
+          "name": "全场回放（英文原声）"
         }
       ]
     },
@@ -270,7 +270,7 @@
         },
         {
           "pID": "970946423",
-          "name": "全场回放"
+          "name": "全场回放（英文原声）"
         }
       ]
     },
@@ -440,7 +440,7 @@
     },
     {
       "mgdbId": "120000588646",
-      "pID": "970954346",
+      "pID": "970955442",
       "title": "NBA常规赛",
       "keyword": "12月31日10:00",
       "sportItemId": "2",
@@ -456,6 +456,18 @@
         "time": "12月31日10:00"
       },
       "nodes": [
+        {
+          "pID": "970955442",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970955210",
+          "name": "全场回放（刘芳宇）"
+        },
+        {
+          "pID": "970955345",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "970950254",
           "name": "第一节"
@@ -583,6 +595,14 @@
         {
           "pID": "970955702",
           "name": "第四节"
+        },
+        {
+          "pID": "970956626",
+          "name": "全场回放"
+        },
+        {
+          "pID": "970956948",
+          "name": "全场回放"
         }
       ]
     },
@@ -592,7 +612,7 @@
       "title": "精彩回顾：郑钦文 vs 肯宁",
       "keyword": "12月31日12:00",
       "sportItemId": "9",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "WTA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HHJ0IBVI2.jpg",
@@ -605,12 +625,8 @@
       },
       "nodes": [
         {
-          "pID": "970765387",
-          "name": "中文解说"
-        },
-        {
-          "pID": "970765405",
-          "name": "赛场原声"
+          "pID": "964383367",
+          "name": "【回放】郑钦文2-1肯宁（单文强）"
         }
       ]
     },
@@ -644,7 +660,7 @@
       "title": "精彩回顾：郑钦文 vs 凯斯",
       "keyword": "12月31日14:30",
       "sportItemId": "9",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "WTA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HHJ62L7FO.jpg",
