@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 16:01:45",
+  "updateTime": "2026-12-31 16:32:12",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -735,12 +735,7 @@
       "matchInfo": {
         "time": "12月31日17:00"
       },
-      "nodes": [
-        {
-          "pID": "970955811",
-          "name": "解说"
-        }
-      ]
+      "nodes": []
     },
     {
       "mgdbId": "300000002768",
@@ -999,12 +994,12 @@
           "name": "杨健 杜锋 杨鸣"
         },
         {
-          "pID": "970852561",
-          "name": "锋鸣专属视角"
-        },
-        {
           "pID": "970852600",
           "name": "邵化谦 于德豪 季孟年"
+        },
+        {
+          "pID": "970852561",
+          "name": "锋鸣专属视角"
         },
         {
           "pID": "970852611",
@@ -1029,7 +1024,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "无人机竞演大会",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K7UPAT87S.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/29/1000000016191060bb1d.png",
       "pkInfoTitle": "CMG首届无人机竞演大会-2",
       "modifyTitle": "无人机竞演大会",
@@ -1065,6 +1060,27 @@
         {
           "pID": "970815825",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "300000002772",
+      "pID": "970851169",
+      "title": "《球你别说了》四川再赢球！CBA升降级再盘点！",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "CBA",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K7UPL4BI8.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png",
+      "pkInfoTitle": "《球你别说了》四川再赢球！CBA升降级再盘点！",
+      "modifyTitle": "《球你别说了》四川再赢球！CBA升降级再盘点！",
+      "presenters": "拜月宁 贾磊 郭维盛",
+      "matchInfo": {},
+      "nodes": [
+        {
+          "pID": "970851169",
+          "name": "拜月宁 贾磊 郭维盛"
         }
       ]
     }
