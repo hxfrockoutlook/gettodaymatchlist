@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 08:01:37",
+  "updateTime": "2026-12-31 08:31:29",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -115,6 +115,14 @@
         {
           "pID": "970941941",
           "name": "全场回放（颜强、徐阳、李子琪）"
+        },
+        {
+          "pID": "970943673",
+          "name": "全场回放"
+        },
+        {
+          "pID": "970944299",
+          "name": "全场回放"
         }
       ]
     },
@@ -175,6 +183,10 @@
         {
           "pID": "970942409",
           "name": "全场回放（刘焕）"
+        },
+        {
+          "pID": "970944092",
+          "name": "全场回放"
         }
       ]
     },
@@ -235,6 +247,14 @@
         {
           "pID": "970942745",
           "name": "全场回放（詹俊、张路、林梦鸽）"
+        },
+        {
+          "pID": "970944161",
+          "name": "全场回放"
+        },
+        {
+          "pID": "970944206",
+          "name": "全场回放"
         }
       ]
     },
@@ -292,10 +312,11 @@
     },
     {
       "mgdbId": "120000604854",
+      "pID": "970922436",
       "title": "中国上海站 2",
       "keyword": "12月31日08:03",
       "sportItemId": "11",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "短道速滑世界巡回赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JB5CH1M46.png",
@@ -306,7 +327,12 @@
       "matchInfo": {
         "time": "12月31日08:03"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970922436",
+          "name": "2026/2027赛季短道速滑世界巡回赛 中国上海站 2"
+        }
+      ]
     },
     {
       "mgdbId": "120000588644",
@@ -314,7 +340,7 @@
       "title": "NBA常规赛",
       "keyword": "12月31日08:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "丰业银行球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JAHQEHTLD.png",
