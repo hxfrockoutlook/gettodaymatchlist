@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 09:02:08",
+  "updateTime": "2026-12-31 09:31:35",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -263,6 +263,10 @@
         {
           "pID": "970944206",
           "name": "全场回放（智能解说）"
+        },
+        {
+          "pID": "970946423",
+          "name": "全场回放"
         }
       ]
     },
@@ -315,30 +319,6 @@
         {
           "pID": "969920976",
           "name": "咪咕体育日报 第288期"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604854",
-      "pID": "970922436",
-      "title": "中国上海站 2",
-      "keyword": "12月31日08:03",
-      "sportItemId": "11",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "短道速滑世界巡回赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JB5CH1M46.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
-      "pkInfoTitle": "中国上海站 2",
-      "modifyTitle": "短道速滑世界巡回赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月31日08:03"
-      },
-      "nodes": [
-        {
-          "pID": "970922436",
-          "name": "2026/2027赛季短道速滑世界巡回赛 中国上海站 2"
         }
       ]
     },
@@ -452,7 +432,7 @@
       "title": "NBA常规赛",
       "keyword": "12月31日10:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "凤凰城竞技场",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JAI343FHQ.png",
@@ -612,7 +592,7 @@
       "nodes": [
         {
           "pID": "970815808",
-          "name": "伪直播"
+          "name": "解说"
         }
       ]
     },
@@ -647,7 +627,7 @@
     {
       "mgdbId": "120000604707",
       "pID": "970815813",
-      "title": "中国篮球放映室：2021-2022赛季半决赛G2 辽粤大战",
+      "title": "2021-2022赛季半决赛G2 辽粤大战",
       "keyword": "12月31日15:30",
       "sportItemId": "2",
       "matchStatus": "0",
@@ -655,7 +635,7 @@
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JAKGSRNB1.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png",
-      "pkInfoTitle": "中国篮球放映室：2021-2022赛季半决赛G2 辽粤大战",
+      "pkInfoTitle": "2021-2022赛季半决赛G2 辽粤大战",
       "modifyTitle": "CBA经典赛事",
       "presenters": "",
       "matchInfo": {
@@ -664,7 +644,7 @@
       "nodes": [
         {
           "pID": "970815813",
-          "name": "伪直播"
+          "name": "解说"
         }
       ]
     },
@@ -922,7 +902,7 @@
     {
       "mgdbId": "120000604708",
       "pID": "970815825",
-      "title": "中国篮球放映室：2021-2022赛季半决赛G3 辽粤大战",
+      "title": "2021-2022赛季半决赛G3 辽粤大战",
       "keyword": "12月31日21:30",
       "sportItemId": "2",
       "matchStatus": "0",
@@ -930,7 +910,7 @@
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JAHH40I1L.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png",
-      "pkInfoTitle": "中国篮球放映室：2021-2022赛季半决赛G3 辽粤大战",
+      "pkInfoTitle": "2021-2022赛季半决赛G3 辽粤大战",
       "modifyTitle": "CBA经典赛事",
       "presenters": "",
       "matchInfo": {
@@ -939,9 +919,28 @@
       "nodes": [
         {
           "pID": "970815825",
-          "name": "伪直播"
+          "name": "解说"
         }
       ]
+    },
+    {
+      "mgdbId": "120000604854",
+      "pID": "120000604854",
+      "title": "中国上海站 2",
+      "keyword": "12月31日08:03",
+      "sportItemId": "",
+      "matchStatus": "1",
+      "matchField": "",
+      "competitionName": "短道速滑世界巡回赛",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JB5CH1M46.png",
+      "competitionLogo": "",
+      "pkInfoTitle": "中国上海站 2",
+      "modifyTitle": "中国上海站 2",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月31日08:03"
+      },
+      "nodes": []
     }
   ]
 }
