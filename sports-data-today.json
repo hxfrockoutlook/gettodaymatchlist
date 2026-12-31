@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 17:01:43",
+  "updateTime": "2026-12-31 17:31:45",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -672,7 +672,7 @@
       "title": "精彩回顾：郑钦文 vs 凯斯",
       "keyword": "12月31日14:30",
       "sportItemId": "9",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "WTA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HHJ62L7FO.jpg",
@@ -685,12 +685,8 @@
       },
       "nodes": [
         {
-          "pID": "970765435",
-          "name": "中文解说"
-        },
-        {
-          "pID": "970765442",
-          "name": "赛场原声"
+          "pID": "963774608",
+          "name": "【回放】郑钦文2-1凯斯（刘钟鸣）"
         }
       ]
     },
@@ -1003,10 +999,6 @@
           "name": "邵化谦 于德豪 季孟年"
         },
         {
-          "pID": "970852561",
-          "name": "锋鸣专属视角"
-        },
-        {
           "pID": "970852611",
           "name": "广东主队"
         },
@@ -1086,6 +1078,30 @@
         {
           "pID": "970851169",
           "name": "拜月宁 贾磊 郭维盛"
+        }
+      ]
+    },
+    {
+      "mgdbId": "WY900018749",
+      "pID": "WY900018749",
+      "title": "19:00播足球之夜 回首全年中国足坛",
+      "keyword": "12月31日19:00",
+      "sportItemId": "",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "足球之夜",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/05/07/77C1PNVU5L46.jpg",
+      "competitionLogo": "",
+      "pkInfoTitle": "19:00播足球之夜 回首全年中国足坛",
+      "modifyTitle": "19:00播足球之夜 回首全年中国足坛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月31日19:00"
+      },
+      "nodes": [
+        {
+          "pID": "970922463",
+          "name": "CCTV5"
         }
       ]
     }
