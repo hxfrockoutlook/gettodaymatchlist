@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 09:31:35",
+  "updateTime": "2026-12-31 10:01:36",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -227,6 +227,10 @@
         {
           "pID": "970941630",
           "name": "全场回放（AI智慧观赛）"
+        },
+        {
+          "pID": "970947016",
+          "name": "全场回放"
         }
       ]
     },
@@ -400,7 +404,7 @@
       "title": "NBA常规赛",
       "keyword": "12月31日10:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "达美中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JAIAUT29V.png",
@@ -435,7 +439,7 @@
       "matchStatus": "1",
       "matchField": "凤凰城竞技场",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JAI343FHQ.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K9F490VGC.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "76人VS太阳",
       "modifyTitle": "NBA常规赛",
@@ -468,7 +472,7 @@
       "title": "经典回顾-2026汤杯1/4决赛 中国VS马来西亚",
       "keyword": "12月31日10:00",
       "sportItemId": "6",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JA7C36H6L.jpg",
@@ -922,25 +926,6 @@
           "name": "解说"
         }
       ]
-    },
-    {
-      "mgdbId": "120000604854",
-      "pID": "120000604854",
-      "title": "中国上海站 2",
-      "keyword": "12月31日08:03",
-      "sportItemId": "",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "短道速滑世界巡回赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JB5CH1M46.png",
-      "competitionLogo": "",
-      "pkInfoTitle": "中国上海站 2",
-      "modifyTitle": "中国上海站 2",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月31日08:03"
-      },
-      "nodes": []
     }
   ]
 }
