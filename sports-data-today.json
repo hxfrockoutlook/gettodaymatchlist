@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 13:31:29",
+  "updateTime": "2026-12-31 14:02:10",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -552,14 +552,14 @@
     },
     {
       "mgdbId": "120000588648",
-      "pID": "970758323",
+      "pID": "970951540",
       "title": "NBA常规赛",
       "keyword": "12月31日11:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "大通中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K9MN27EQR.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K743IVKLB.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "火箭VS勇士",
       "modifyTitle": "NBA常规赛",
@@ -569,24 +569,20 @@
       },
       "nodes": [
         {
-          "pID": "970758323",
-          "name": "周鹏 杜锋 巩晓彬"
+          "pID": "970954455",
+          "name": "第一节"
         },
         {
-          "pID": "970758278",
-          "name": "莫俊祺"
+          "pID": "970955199",
+          "name": "第二节"
         },
         {
-          "pID": "970757927",
-          "name": "洪荒"
+          "pID": "970954921",
+          "name": "第三节"
         },
         {
-          "pID": "970757859",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970758025",
-          "name": "智能字幕"
+          "pID": "970955702",
+          "name": "第四节"
         }
       ]
     },
@@ -690,6 +686,30 @@
       "nodes": [
         {
           "pID": "970815813",
+          "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604862",
+      "pID": "970955811",
+      "title": "首届CMG广场舞大赛-总决赛2 广场舞",
+      "keyword": "12月31日17:00",
+      "sportItemId": "11",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "中国体育舞蹈联合会系列赛",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/7/14/1000000014681066d65b.png",
+      "pkInfoTitle": "首届CMG广场舞大赛-总决赛2 广场舞",
+      "modifyTitle": "中国体育舞蹈联合会系列赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月31日17:00"
+      },
+      "nodes": [
+        {
+          "pID": "970955811",
           "name": "解说"
         }
       ]
