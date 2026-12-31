@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-31 08:31:29",
+  "updateTime": "2026-12-31 09:02:08",
   "data": [
     {
       "mgdbId": "120000584104",
@@ -118,11 +118,15 @@
         },
         {
           "pID": "970943673",
-          "name": "全场回放"
+          "name": "全场回放（智能解说）"
         },
         {
           "pID": "970944299",
-          "name": "全场回放"
+          "name": "全场回放（AI智慧观赛）"
+        },
+        {
+          "pID": "970944523",
+          "name": "全场回放（英文原声）"
         }
       ]
     },
@@ -187,6 +191,10 @@
         {
           "pID": "970944092",
           "name": "全场回放"
+        },
+        {
+          "pID": "970944587",
+          "name": "全场回放"
         }
       ]
     },
@@ -250,11 +258,11 @@
         },
         {
           "pID": "970944161",
-          "name": "全场回放"
+          "name": "全场回放（AI智慧观赛）"
         },
         {
           "pID": "970944206",
-          "name": "全场回放"
+          "name": "全场回放（智能解说）"
         }
       ]
     },
@@ -295,7 +303,7 @@
       "pID": "969920976",
       "title": "咪咕体育日报 第288期",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "咪咕体育日报",
       "padImg": "",
@@ -376,7 +384,7 @@
       "title": "NBA常规赛",
       "keyword": "12月31日09:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "联合中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JAHVQGLUF.png",
