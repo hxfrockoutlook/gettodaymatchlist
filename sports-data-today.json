@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-01 09:31:55",
+  "updateTime": "2027-01-01 10:01:51",
   "data": [
     {
       "mgdbId": "120000588649",
@@ -252,7 +252,7 @@
     },
     {
       "mgdbId": "120000588654",
-      "pID": "970982379",
+      "pID": "970983108",
       "title": "NBA常规赛",
       "keyword": "01月01日07:00",
       "sportItemId": "2",
@@ -269,6 +269,18 @@
       },
       "nodes": [
         {
+          "pID": "970983108",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970983142",
+          "name": "全场回放（贾磊）"
+        },
+        {
+          "pID": "970983102",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970980617",
           "name": "第一节"
         },
@@ -279,6 +291,10 @@
         {
           "pID": "970981974",
           "name": "第三节"
+        },
+        {
+          "pID": "970982797",
+          "name": "第四节"
         }
       ]
     },
@@ -399,36 +415,12 @@
       ]
     },
     {
-      "mgdbId": "120000604867",
-      "pID": "970962490",
-      "title": "奥地利因斯布鲁克站 大跳台",
-      "keyword": "01月01日09:00",
-      "sportItemId": "11",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "单板滑雪世界杯",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/3/7/100000000329106af27d.png",
-      "pkInfoTitle": "奥地利因斯布鲁克站 大跳台",
-      "modifyTitle": "单板滑雪世界杯",
-      "presenters": "",
-      "matchInfo": {
-        "time": "01月01日09:00"
-      },
-      "nodes": [
-        {
-          "pID": "970962490",
-          "name": "解说"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000588657",
       "pID": "970757746",
       "title": "NBA常规赛",
       "keyword": "01月01日10:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "凤凰城竞技场",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K7C2AR94K.jpg",
@@ -456,7 +448,7 @@
       "title": "经典回顾-2026汤杯半决赛 中国VS丹麦",
       "keyword": "01月01日10:00",
       "sportItemId": "6",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "BWF",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K7AS02GSI.png",
@@ -480,7 +472,7 @@
       "title": "全国新年登高健身大会",
       "keyword": "01月01日10:00",
       "sportItemId": "11",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "全国新年登高健身大会",
       "padImg": "",
