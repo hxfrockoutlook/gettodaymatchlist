@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-01 18:31:32",
+  "updateTime": "2027-01-01 19:01:39",
   "data": [
     {
       "mgdbId": "120000588649",
@@ -328,7 +328,7 @@
       "title": "第一次循环赛",
       "keyword": "01月01日08:00",
       "sportItemId": "7",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "新崑杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K7ME57KPC.png",
@@ -341,8 +341,12 @@
       },
       "nodes": [
         {
-          "pID": "970923228",
-          "name": "赛场原声"
+          "pID": "970993475",
+          "name": "全场回放（一）"
+        },
+        {
+          "pID": "970995832",
+          "name": "全场回放（二）"
         }
       ]
     },
@@ -491,6 +495,30 @@
       ]
     },
     {
+      "mgdbId": "120000604742",
+      "pID": "970882400",
+      "title": "日本B联赛常规赛",
+      "keyword": "01月01日13:00",
+      "sportItemId": "2",
+      "matchStatus": "2",
+      "matchField": "",
+      "competitionName": "日本B联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604742/202612291310_263264_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg",
+      "pkInfoTitle": "神户鹳鸟vs信州勇士",
+      "modifyTitle": "日本B联赛常规赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "01月01日13:00"
+      },
+      "nodes": [
+        {
+          "pID": "970882400",
+          "name": "清流播出"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000604552",
       "pID": "970636760",
       "title": "川超",
@@ -509,8 +537,8 @@
       },
       "nodes": [
         {
-          "pID": "970636760",
-          "name": "赛场原声"
+          "pID": "970995605",
+          "name": "全场回放"
         }
       ]
     },
@@ -587,6 +615,30 @@
       ]
     },
     {
+      "mgdbId": "120000604743",
+      "pID": "970882423",
+      "title": "日本B联赛常规赛",
+      "keyword": "01月01日14:00",
+      "sportItemId": "2",
+      "matchStatus": "2",
+      "matchField": "",
+      "competitionName": "日本B联赛",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604743/202612291310_658452_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg",
+      "pkInfoTitle": "川崎雷霆勇者vs秋田北部喜悦",
+      "modifyTitle": "日本B联赛常规赛",
+      "presenters": "",
+      "matchInfo": {
+        "time": "01月01日14:00"
+      },
+      "nodes": [
+        {
+          "pID": "970882423",
+          "name": "清流播出"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000604850",
       "pID": "970916623",
       "title": "青岛队3-0济南联合女足",
@@ -616,7 +668,7 @@
       "title": "西双版纳勐海越野赛Day1",
       "keyword": "01月01日17:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "跑步系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNF0OPEECC.webp",
@@ -687,7 +739,7 @@
       "pID": "970992678",
       "title": "篮球公园丨篮谈2026",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNF0FN5PEI.jpg",
@@ -945,7 +997,7 @@
       "title": "CBA常规赛第21轮",
       "keyword": "01月01日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "青岛国信体育中心钻石体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K7VR9QBL7.jpg",
@@ -985,7 +1037,7 @@
       "title": "CBA常规赛第21轮",
       "keyword": "01月01日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "山东高速篮球馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K804ITATH.jpg",
@@ -1025,7 +1077,7 @@
       "title": "CBA常规赛第21轮",
       "keyword": "01月01日19:35",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "上海体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K803CPBDC.jpg",
