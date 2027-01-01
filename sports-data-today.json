@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-01 08:01:49",
+  "updateTime": "2027-01-01 08:31:44",
   "data": [
     {
       "mgdbId": "120000588649",
@@ -200,7 +200,7 @@
     },
     {
       "mgdbId": "120000588653",
-      "pID": "970980462",
+      "pID": "970980838",
       "title": "NBA常规赛",
       "keyword": "01月01日05:00",
       "sportItemId": "2",
@@ -217,6 +217,22 @@
       },
       "nodes": [
         {
+          "pID": "970980838",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970980778",
+          "name": "全场回放（邢晨）"
+        },
+        {
+          "pID": "970981007",
+          "name": "全场回放（英文原声）"
+        },
+        {
+          "pID": "970980978",
+          "name": "全场回放（智能字幕）"
+        },
+        {
           "pID": "970977798",
           "name": "第一节"
         },
@@ -231,10 +247,6 @@
         {
           "pID": "970980598",
           "name": "第四节"
-        },
-        {
-          "pID": "970980778",
-          "name": "全场回放（邢晨）"
         }
       ]
     },
@@ -320,7 +332,7 @@
       "title": "NBA常规赛",
       "keyword": "01月01日09:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "冰沙国王中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K7BPPHS4M.jpg",
