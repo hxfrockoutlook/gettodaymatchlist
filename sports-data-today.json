@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-01 14:01:38",
+  "updateTime": "2027-01-01 14:31:34",
   "data": [
     {
       "mgdbId": "120000588649",
@@ -592,7 +592,7 @@
       "title": "青岛队vs济南联合女足",
       "keyword": "01月01日14:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "齐鲁女超",
       "padImg": "",
@@ -655,6 +655,30 @@
         {
           "pID": "970689307",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604722",
+      "pID": "970849029",
+      "title": "NBA精彩重播：热火vs雷霆",
+      "keyword": "01月01日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNH83LCNJA.jpg",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：热火vs雷霆",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "盛哲",
+      "matchInfo": {
+        "time": "01月01日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970849029",
+          "name": "盛哲"
         }
       ]
     },
