@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-02 04:32:05",
+  "updateTime": "2027-01-02 05:01:47",
   "data": [
     {
       "mgdbId": "120000584097",
@@ -44,7 +44,7 @@
       "title": "西双版纳勐海越野赛Day2",
       "keyword": "01月02日05:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "跑步系列赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNGLOK8E2T.png",
@@ -407,7 +407,12 @@
       "matchInfo": {
         "time": "01月02日15:30"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970906592",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000604756",
