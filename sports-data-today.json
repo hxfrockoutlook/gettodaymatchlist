@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-01 09:01:47",
+  "updateTime": "2027-01-01 09:31:55",
   "data": [
     {
       "mgdbId": "120000588649",
@@ -252,11 +252,11 @@
     },
     {
       "mgdbId": "120000588654",
-      "pID": "970759657",
+      "pID": "970982379",
       "title": "NBA常规赛",
       "keyword": "01月01日07:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "金色一号中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K7BNDAE7H.jpg",
@@ -269,12 +269,16 @@
       },
       "nodes": [
         {
-          "pID": "970759657",
-          "name": "贾磊"
+          "pID": "970980617",
+          "name": "第一节"
         },
         {
-          "pID": "970759580",
-          "name": "英文原声"
+          "pID": "970981130",
+          "name": "第二节"
+        },
+        {
+          "pID": "970981974",
+          "name": "第三节"
         }
       ]
     },
