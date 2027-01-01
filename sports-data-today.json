@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-01 13:31:34",
+  "updateTime": "2027-01-01 14:01:38",
   "data": [
     {
       "mgdbId": "120000588649",
@@ -444,7 +444,7 @@
     },
     {
       "mgdbId": "120000588657",
-      "pID": "970987339",
+      "pID": "970989077",
       "title": "NBA常规赛",
       "keyword": "01月01日10:00",
       "sportItemId": "2",
@@ -461,6 +461,18 @@
       },
       "nodes": [
         {
+          "pID": "970989077",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "970989156",
+          "name": "全场回放（邵化谦、季孟年）"
+        },
+        {
+          "pID": "970989096",
+          "name": "全场回放（英文原声）"
+        },
+        {
           "pID": "970984811",
           "name": "第一节"
         },
@@ -475,30 +487,6 @@
         {
           "pID": "970988719",
           "name": "第四节"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604551",
-      "pID": "970636756",
-      "title": "川超",
-      "keyword": "01月01日13:30",
-      "sportItemId": "1",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "川超",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604551/202612211655_288131_H169_1080.webp",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001331106965f8.png",
-      "pkInfoTitle": "自贡灯城燊龙队VS达州川汉子队",
-      "modifyTitle": "川超",
-      "presenters": "",
-      "matchInfo": {
-        "time": "01月01日13:30"
-      },
-      "nodes": [
-        {
-          "pID": "970636756",
-          "name": "赛场原声"
         }
       ]
     },
@@ -667,6 +655,30 @@
         {
           "pID": "970689307",
           "name": "解说"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604551",
+      "pID": "970636756",
+      "title": "川超",
+      "keyword": "01月01日18:30",
+      "sportItemId": "1",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "川超",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604551/202612211655_288131_H169_1080.webp",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001331106965f8.png",
+      "pkInfoTitle": "自贡灯城燊龙队VS达州川汉子队",
+      "modifyTitle": "川超",
+      "presenters": "",
+      "matchInfo": {
+        "time": "01月01日18:30"
+      },
+      "nodes": [
+        {
+          "pID": "970636756",
+          "name": "赛场原声"
         }
       ]
     },
@@ -911,7 +923,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "青岛崂山啤酒vs山西汾酒",
       "modifyTitle": "CBA常规赛第21轮",
-      "presenters": "石楷文 刘铁 曾令旭 宋程博 卢奇利",
+      "presenters": "石楷文 刘铁 曾令旭",
       "matchInfo": {
         "time": "01月01日19:35"
       },
@@ -921,16 +933,16 @@
           "name": "石楷文 刘铁 曾令旭"
         },
         {
-          "pID": "970955795",
-          "name": "赛场原声"
-        },
-        {
           "pID": "970955815",
-          "name": "宋程博"
+          "name": "青岛主队"
         },
         {
           "pID": "970955821",
-          "name": "卢奇利"
+          "name": "山西主队"
+        },
+        {
+          "pID": "970955795",
+          "name": "赛场原声"
         }
       ]
     },
@@ -1050,7 +1062,7 @@
       "sportItemId": "11",
       "matchStatus": "0",
       "matchField": "",
-      "competitionName": "跳��滑雪世界杯",
+      "competitionName": "跳台滑雪世界杯",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/25/100000001618106aa931.png",
       "pkInfoTitle": "奥地利欣岑巴赫站 女子个人标准台 第一场",
