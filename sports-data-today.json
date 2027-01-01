@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-01 21:31:56",
+  "updateTime": "2027-01-01 22:02:24",
   "data": [
     {
       "mgdbId": "120000588649",
@@ -768,7 +768,7 @@
       "matchStatus": "2",
       "matchField": "",
       "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600489/202611091836_792181_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600489/202701012130_370987_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
       "pkInfoTitle": "厦门银行 VS 贵州三力",
       "modifyTitle": "WCBA常规赛B组",
@@ -792,7 +792,7 @@
       "matchStatus": "2",
       "matchField": "",
       "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600498/202611091837_751358_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600498/202701012130_100207_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
       "pkInfoTitle": "晋江众腾 VS 陕西榆林天泽",
       "modifyTitle": "WCBA常规赛B组",
@@ -850,12 +850,8 @@
       },
       "nodes": [
         {
-          "pID": "970851572",
-          "name": "解说"
-        },
-        {
-          "pID": "970851606",
-          "name": "赛场原声"
+          "pID": "970999327",
+          "name": "全场集锦"
         }
       ]
     },
@@ -868,7 +864,7 @@
       "matchStatus": "2",
       "matchField": "",
       "competitionName": "WCBA",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600685/202611091911_537003_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600685/202701012130_922788_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
       "pkInfoTitle": "浙江稠州银行 VS 广西中桂金海",
       "modifyTitle": "WCBA常规赛B组",
@@ -910,16 +906,16 @@
     {
       "mgdbId": "120000604838",
       "pID": "970906118",
-      "title": "苍南VS富阳",
+      "title": "苍南86-81富阳",
       "keyword": "01月01日19:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "浙BA",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/02/77N92ACGBBVQ.png",
-      "pkInfoTitle": "苍南VS富阳",
-      "modifyTitle": "苍南VS富阳",
+      "pkInfoTitle": "苍南86-81富阳",
+      "modifyTitle": "苍南86-81富阳",
       "presenters": "",
       "matchInfo": {
         "time": "01月01日19:30"
@@ -933,14 +929,14 @@
     },
     {
       "mgdbId": "120000593924",
-      "pID": "970955750",
+      "pID": "970999358",
       "title": "CBA常规赛第21轮",
       "keyword": "01月01日19:35",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "天河体育馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K8015VBL3.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNGEKRS9JN.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "广州智都集团vs江苏肯帝亚",
       "modifyTitle": "CBA常规赛第21轮",
@@ -950,26 +946,30 @@
       },
       "nodes": [
         {
-          "pID": "970955750",
-          "name": "刘圳展"
+          "pID": "970997107",
+          "name": "第一节"
         },
         {
-          "pID": "970955809",
-          "name": "同看青岛vs山西"
+          "pID": "970997769",
+          "name": "第二节"
         },
         {
-          "pID": "970955741",
-          "name": "赛场原声"
+          "pID": "970998924",
+          "name": "第三节"
+        },
+        {
+          "pID": "970999747",
+          "name": "第四节"
         }
       ]
     },
     {
       "mgdbId": "120000593925",
-      "pID": "970955785",
+      "pID": "970999416",
       "title": "CBA常规赛第21轮",
       "keyword": "01月01日19:35",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "宁波市体育发展中心体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNGCNGP6U5.png",
@@ -982,16 +982,36 @@
       },
       "nodes": [
         {
-          "pID": "970955785",
-          "name": "徐秦威"
+          "pID": "970999416",
+          "name": "全场集锦"
         },
         {
-          "pID": "970955902",
-          "name": "同看上海vs北京"
+          "pID": "970999679",
+          "name": "全场回放（徐秦威）"
         },
         {
-          "pID": "970955781",
-          "name": "赛场原声"
+          "pID": "970999748",
+          "name": "全场回放（赛场原声）"
+        },
+        {
+          "pID": "970999349",
+          "name": "全场精华"
+        },
+        {
+          "pID": "970996930",
+          "name": "第一节"
+        },
+        {
+          "pID": "970997572",
+          "name": "第二节"
+        },
+        {
+          "pID": "970998332",
+          "name": "第三节"
+        },
+        {
+          "pID": "970999129",
+          "name": "第四节"
         }
       ]
     },
@@ -1037,14 +1057,14 @@
     },
     {
       "mgdbId": "120000593927",
-      "pID": "970955843",
+      "pID": "970999839",
       "title": "CBA常规赛第21轮",
       "keyword": "01月01日19:35",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "山东高速篮球馆",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNFRNLNL4N.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNGDJTLP0L.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "山东高速vs浙江浙商证券",
       "modifyTitle": "CBA常规赛第21轮",
@@ -1054,34 +1074,46 @@
       },
       "nodes": [
         {
-          "pID": "970955843",
-          "name": "孙博 王仕鹏 周鹏"
+          "pID": "970998205",
+          "name": "全场集锦"
         },
         {
-          "pID": "970955902",
-          "name": "同看上海vs北京"
+          "pID": "970997103",
+          "name": "第一节"
         },
         {
-          "pID": "970955851",
-          "name": "山东主队"
+          "pID": "970997919",
+          "name": "第二节"
         },
         {
-          "pID": "970955861",
-          "name": "浙证主队"
+          "pID": "970998808",
+          "name": "第三节"
         },
         {
-          "pID": "970955830",
-          "name": "赛场原声"
+          "pID": "970999434",
+          "name": "第四节"
+        },
+        {
+          "pID": "970999704",
+          "name": "全场回放（赵天熠）"
+        },
+        {
+          "pID": "970999778",
+          "name": "全场回放（王新通）"
+        },
+        {
+          "pID": "970999839",
+          "name": "全场回放（孙博、王仕鹏、周鹏）"
         }
       ]
     },
     {
       "mgdbId": "120000593928",
-      "pID": "970955902",
+      "pID": "970998126",
       "title": "CBA常规赛第21轮",
       "keyword": "01月01日19:35",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "上海体育馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNGD8B32Q6.jpg",
@@ -1094,36 +1126,24 @@
       },
       "nodes": [
         {
-          "pID": "970955902",
-          "name": "杨健 杜锋 杨鸣"
+          "pID": "970998126",
+          "name": "全场集锦"
         },
         {
-          "pID": "970955923",
-          "name": "李天宇 刘维伟 陈正昊"
+          "pID": "970996997",
+          "name": "第一节"
         },
         {
-          "pID": "970955809",
-          "name": "同看青岛vs山西"
+          "pID": "970997917",
+          "name": "第二节"
         },
         {
-          "pID": "970955843",
-          "name": "同看山东vs浙证"
+          "pID": "970998458",
+          "name": "第三节"
         },
         {
-          "pID": "970955954",
-          "name": "锋鸣专属视角"
-        },
-        {
-          "pID": "970955959",
-          "name": "上海主队"
-        },
-        {
-          "pID": "970955967",
-          "name": "北京主队"
-        },
-        {
-          "pID": "970955886",
-          "name": "赛场原声"
+          "pID": "970999303",
+          "name": "第四节"
         }
       ]
     },
@@ -1133,10 +1153,10 @@
       "title": "CBA常规赛第21轮",
       "keyword": "01月01日19:35",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "东丽体育中心",
       "competitionName": "CBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K809JK74U.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNGDQDP5LJ.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
       "pkInfoTitle": "天津先行者vs四川锦城",
       "modifyTitle": "CBA常规赛第21轮",
@@ -1146,16 +1166,28 @@
       },
       "nodes": [
         {
-          "pID": "970956018",
-          "name": "寇逸豪"
+          "pID": "970997241",
+          "name": "第一节"
         },
         {
-          "pID": "970955843",
-          "name": "同看山东vs浙证"
+          "pID": "970997873",
+          "name": "第二节"
         },
         {
-          "pID": "970956013",
-          "name": "赛场原声"
+          "pID": "970998609",
+          "name": "第三节"
+        },
+        {
+          "pID": "970999405",
+          "name": "第四节"
+        },
+        {
+          "pID": "970999928",
+          "name": "全场回放"
+        },
+        {
+          "pID": "970999940",
+          "name": "全场回放（寇逸豪）"
         }
       ]
     },
@@ -1165,7 +1197,7 @@
       "title": "奥地利欣岑巴赫站 女子个人标准台 第一场",
       "keyword": "01月01日21:36",
       "sportItemId": "11",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "跳台滑雪世界杯",
       "padImg": "",
@@ -1176,12 +1208,7 @@
       "matchInfo": {
         "time": "01月01日21:36"
       },
-      "nodes": [
-        {
-          "pID": "970962627",
-          "name": "解说"
-        }
-      ]
+      "nodes": []
     },
     {
       "mgdbId": "120000604866",
