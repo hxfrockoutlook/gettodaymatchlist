@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-01 17:32:13",
+  "updateTime": "2027-01-01 18:01:44",
   "data": [
     {
       "mgdbId": "120000588649",
@@ -533,8 +533,8 @@
       },
       "nodes": [
         {
-          "pID": "970636769",
-          "name": "赛场原声"
+          "pID": "970994854",
+          "name": "全场回放"
         }
       ]
     },
@@ -581,8 +581,8 @@
       },
       "nodes": [
         {
-          "pID": "970636801",
-          "name": "赛场原声"
+          "pID": "970994882",
+          "name": "全场回放"
         }
       ]
     },
@@ -640,7 +640,7 @@
       "title": "NBA精彩重播：热火vs雷霆",
       "keyword": "01月01日18:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "NBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNH83LCNJA.jpg",
@@ -892,7 +892,20 @@
       "matchInfo": {
         "time": "01月01日19:35"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970955750",
+          "name": "刘圳展"
+        },
+        {
+          "pID": "970955809",
+          "name": "同看青岛vs山西"
+        },
+        {
+          "pID": "970955741",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000593925",
