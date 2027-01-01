@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-01 12:31:35",
+  "updateTime": "2027-01-01 13:01:40",
   "data": [
     {
       "mgdbId": "120000588649",
@@ -444,11 +444,11 @@
     },
     {
       "mgdbId": "120000588657",
-      "pID": "970757746",
+      "pID": "970987339",
       "title": "NBA常规赛",
       "keyword": "01月01日10:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "凤凰城竞技场",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNH7B74CQ7.jpg",
@@ -461,36 +461,16 @@
       },
       "nodes": [
         {
-          "pID": "970757746",
-          "name": "邵化谦 季孟年"
+          "pID": "970984811",
+          "name": "第一节"
         },
         {
-          "pID": "970757899",
-          "name": "英文原声"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604681",
-      "pID": "970778847",
-      "title": "经典回顾-2026汤杯半决赛 中国VS丹麦",
-      "keyword": "01月01日10:00",
-      "sportItemId": "6",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K7AS02GSI.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "经典回顾-2026汤杯半决赛 中国VS丹麦",
-      "modifyTitle": "羽毛球经典回顾-2026汤姆斯杯半决赛 中国VS丹麦",
-      "presenters": "",
-      "matchInfo": {
-        "time": "01月01日10:00"
-      },
-      "nodes": [
+          "pID": "970986019",
+          "name": "第二节"
+        },
         {
-          "pID": "970778847",
-          "name": "伪直播"
+          "pID": "970987505",
+          "name": "第三节"
         }
       ]
     },
@@ -1105,6 +1085,25 @@
           "name": "解说"
         }
       ]
+    },
+    {
+      "mgdbId": "120000604681",
+      "pID": "120000604681",
+      "title": "经典回顾-2026汤杯半决赛 中国VS丹麦",
+      "keyword": "01月01日10:00",
+      "sportItemId": "",
+      "matchStatus": "1",
+      "matchField": "",
+      "competitionName": "BWF",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K7AS02GSI.png",
+      "competitionLogo": "",
+      "pkInfoTitle": "经典回顾-2026汤杯半决赛 中国VS丹麦",
+      "modifyTitle": "经典回顾-2026汤杯半决赛 中国VS丹麦",
+      "presenters": "",
+      "matchInfo": {
+        "time": "01月01日10:00"
+      },
+      "nodes": []
     }
   ]
 }
