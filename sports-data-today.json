@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-02 08:32:02",
+  "updateTime": "2027-01-02 09:01:58",
   "data": [
     {
       "mgdbId": "120000584097",
@@ -59,7 +59,12 @@
       "matchInfo": {
         "time": "01月02日05:00"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970689318",
+          "name": "解说"
+        }
+      ]
     },
     {
       "mgdbId": "120000588658",
@@ -80,6 +85,10 @@
       },
       "nodes": [
         {
+          "pID": "971007355",
+          "name": "全场回放（徐秦威）"
+        },
+        {
           "pID": "971006008",
           "name": "第一节"
         },
@@ -90,6 +99,10 @@
         {
           "pID": "971006642",
           "name": "第三节"
+        },
+        {
+          "pID": "971007352",
+          "name": "第四节"
         }
       ]
     },
@@ -223,7 +236,7 @@
       "title": "NBA常规赛",
       "keyword": "01月02日09:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "丰田中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNE0Q9RU4B.jpg",
@@ -418,6 +431,30 @@
         {
           "pID": "970906592",
           "name": "赛场原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000604723",
+      "pID": "970849036",
+      "title": "NBA精彩重播：独行侠vs火箭",
+      "keyword": "01月02日18:00",
+      "sportItemId": "2",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "NBA经典赛事",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
+      "pkInfoTitle": "NBA精彩重播：独行侠vs火箭",
+      "modifyTitle": "NBA经典赛事",
+      "presenters": "连睿 刘铁 周鹏",
+      "matchInfo": {
+        "time": "01月02日18:00"
+      },
+      "nodes": [
+        {
+          "pID": "970849036",
+          "name": "连睿 刘铁 周鹏"
         }
       ]
     },
