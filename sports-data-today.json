@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-02 12:01:47",
+  "updateTime": "2027-01-02 12:32:38",
   "data": [
     {
       "mgdbId": "120000584097",
@@ -240,7 +240,7 @@
     },
     {
       "mgdbId": "120000588661",
-      "pID": "971008790",
+      "pID": "971011990",
       "title": "NBA常规赛",
       "keyword": "01月02日09:00",
       "sportItemId": "2",
@@ -256,6 +256,22 @@
         "time": "01月02日09:00"
       },
       "nodes": [
+        {
+          "pID": "971011990",
+          "name": "全场集锦"
+        },
+        {
+          "pID": "971011992",
+          "name": "全场回放（孙博、马健、曾令旭、佳依）"
+        },
+        {
+          "pID": "971011944",
+          "name": "全场回放（朱立宇）"
+        },
+        {
+          "pID": "971012020",
+          "name": "全场回放（英文原声）"
+        },
         {
           "pID": "971008636",
           "name": "第一节"
@@ -280,7 +296,7 @@
       "title": "NBA常规赛",
       "keyword": "01月02日09:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "丰田中心球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/02/7FSOE5KPLPH1.jpg",
@@ -293,16 +309,24 @@
       },
       "nodes": [
         {
-          "pID": "970759040",
-          "name": "连睿 刘铁 周鹏"
+          "pID": "971009422",
+          "name": "第一节"
         },
         {
-          "pID": "970759046",
-          "name": "英文原声"
+          "pID": "971010149",
+          "name": "第二节"
         },
         {
-          "pID": "970759087",
-          "name": "智能字幕"
+          "pID": "971011441",
+          "name": "第三节"
+        },
+        {
+          "pID": "971012413",
+          "name": "第四节"
+        },
+        {
+          "pID": "971013027",
+          "name": "全场集锦"
         }
       ]
     },
@@ -339,7 +363,7 @@
       "matchStatus": "1",
       "matchField": "达美中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNE10ME121.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/02/7FSOECJKNNF1.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "凯尔特人VS爵士",
       "modifyTitle": "NBA常规赛",
@@ -463,7 +487,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "NBA经典赛事",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/02/7FSOEBRQVFA6.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png",
       "pkInfoTitle": "NBA精彩重播：独行侠vs火箭",
       "modifyTitle": "NBA经典赛事",
