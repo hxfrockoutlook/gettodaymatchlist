@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-02 08:02:04",
+  "updateTime": "2027-01-02 08:32:02",
   "data": [
     {
       "mgdbId": "120000584097",
@@ -35,6 +35,10 @@
         {
           "pID": "971005831",
           "name": "全场回放（智能解说）"
+        },
+        {
+          "pID": "971006823",
+          "name": "全场回放"
         }
       ]
     },
@@ -55,23 +59,18 @@
       "matchInfo": {
         "time": "01月02日05:00"
       },
-      "nodes": [
-        {
-          "pID": "970689318",
-          "name": "解说"
-        }
-      ]
+      "nodes": []
     },
     {
       "mgdbId": "120000588658",
-      "pID": "970758334",
+      "pID": "971006795",
       "title": "NBA常规赛",
       "keyword": "01月02日06:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "第一资本体育馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNH9IJ6UO2.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/02/7FSOD72UPT14.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "马刺VS奇才",
       "modifyTitle": "NBA常规赛",
@@ -81,16 +80,16 @@
       },
       "nodes": [
         {
-          "pID": "970758334",
-          "name": "徐秦威"
+          "pID": "971006008",
+          "name": "第一节"
         },
         {
-          "pID": "970758423",
-          "name": "王晓晨"
+          "pID": "971006263",
+          "name": "第二节"
         },
         {
-          "pID": "970758441",
-          "name": "英文原声"
+          "pID": "971006642",
+          "name": "第三节"
         }
       ]
     },
@@ -124,7 +123,7 @@
       "title": "NBA常规赛",
       "keyword": "01月02日08:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "丰业银行球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNH9O1M1LR.jpg",
@@ -156,7 +155,7 @@
       "title": "NBA常规赛",
       "keyword": "01月02日08:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "小凯撒球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNE0JONBCR.jpg",
@@ -188,7 +187,7 @@
       "title": "NBA常规赛",
       "keyword": "01月02日09:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "费哲论坛球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNE0MSFHIL.jpg",
