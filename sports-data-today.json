@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-02 11:31:39",
+  "updateTime": "2027-01-02 12:01:47",
   "data": [
     {
       "mgdbId": "120000584097",
@@ -144,7 +144,7 @@
     },
     {
       "mgdbId": "120000588659",
-      "pID": "971007749",
+      "pID": "971011293",
       "title": "NBA常规赛",
       "keyword": "01月02日08:30",
       "sportItemId": "2",
@@ -161,8 +161,16 @@
       },
       "nodes": [
         {
+          "pID": "971011293",
+          "name": "全场集锦"
+        },
+        {
           "pID": "971011183",
           "name": "全场回放（刘沛元）"
+        },
+        {
+          "pID": "971011203",
+          "name": "全场回放（英文原声）"
         },
         {
           "pID": "971007922",
@@ -184,7 +192,7 @@
     },
     {
       "mgdbId": "120000588660",
-      "pID": "971007652",
+      "pID": "971011593",
       "title": "NBA常规赛",
       "keyword": "01月02日08:30",
       "sportItemId": "2",
@@ -200,6 +208,10 @@
         "time": "01月02日08:30"
       },
       "nodes": [
+        {
+          "pID": "971011593",
+          "name": "全场集锦"
+        },
         {
           "pID": "971011104",
           "name": "全场回放（李天宇）"
@@ -228,11 +240,11 @@
     },
     {
       "mgdbId": "120000588661",
-      "pID": "970758955",
+      "pID": "971008790",
       "title": "NBA常规赛",
       "keyword": "01月02日09:00",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "费哲论坛球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/02/7FSOE2UGDESC.jpg",
@@ -245,24 +257,20 @@
       },
       "nodes": [
         {
-          "pID": "970758955",
-          "name": "孙博 马健 曾令旭"
+          "pID": "971008636",
+          "name": "第一节"
         },
         {
-          "pID": "970759040",
-          "name": "独行侠vs火箭"
+          "pID": "971009359",
+          "name": "第二节"
         },
         {
-          "pID": "970758964",
-          "name": "朱立宇"
+          "pID": "971010364",
+          "name": "第三节"
         },
         {
-          "pID": "970758974",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970759031",
-          "name": "智能字幕"
+          "pID": "971011430",
+          "name": "第四节"
         }
       ]
     },
@@ -275,7 +283,7 @@
       "matchStatus": "1",
       "matchField": "丰田中心球馆",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNE0Q9RU4B.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/02/7FSOE5KPLPH1.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "独行侠VS火箭",
       "modifyTitle": "NBA常规赛",
@@ -287,10 +295,6 @@
         {
           "pID": "970759040",
           "name": "连睿 刘铁 周鹏"
-        },
-        {
-          "pID": "970758955",
-          "name": "76人vs雄鹿"
         },
         {
           "pID": "970759046",
@@ -351,30 +355,6 @@
         {
           "pID": "970759125",
           "name": "英文原声"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604903",
-      "pID": "970992884",
-      "title": "挪威斯塔万格站",
-      "keyword": "01月02日10:30",
-      "sportItemId": "11",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "速度滑冰世界杯",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png",
-      "pkInfoTitle": "挪威斯塔万格站",
-      "modifyTitle": "速度滑冰世界杯",
-      "presenters": "",
-      "matchInfo": {
-        "time": "01月02日10:30"
-      },
-      "nodes": [
-        {
-          "pID": "970992884",
-          "name": "解说"
         }
       ]
     },
