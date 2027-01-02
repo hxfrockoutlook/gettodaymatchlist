@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-02 15:31:39",
+  "updateTime": "2027-01-02 16:01:41",
   "data": [
     {
       "mgdbId": "120000584097",
@@ -339,30 +339,6 @@
       ]
     },
     {
-      "mgdbId": "120000604682",
-      "pID": "970778855",
-      "title": "经典回顾-2026汤杯决赛 中国VS法国",
-      "keyword": "01月02日10:00",
-      "sportItemId": "6",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "BWF",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNGBUT0ED7.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png",
-      "pkInfoTitle": "经典回顾-2026汤杯决赛 中国VS法国",
-      "modifyTitle": "羽毛球经典回顾-2026汤姆斯杯决赛 中国VS法国",
-      "presenters": "",
-      "matchInfo": {
-        "time": "01月02日10:00"
-      },
-      "nodes": [
-        {
-          "pID": "970778855",
-          "name": "伪直播"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000588663",
       "pID": "971014351",
       "title": "NBA常规赛",
@@ -416,7 +392,7 @@
       "title": "广西县超",
       "keyword": "01月02日14:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "广西县超",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604833/202612300940_470233_H169_1080.webp",
@@ -433,25 +409,6 @@
           "name": "赛场原声"
         }
       ]
-    },
-    {
-      "mgdbId": "120000604904",
-      "pID": "970992852",
-      "title": "首届CMG广场舞大赛-总决赛4 广场舞",
-      "keyword": "01月02日14:30",
-      "sportItemId": "11",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "中国体育舞蹈联合会系列赛",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/7/14/1000000014681066d65b.png",
-      "pkInfoTitle": "首届CMG广场舞大赛-总决赛4 广场舞",
-      "modifyTitle": "中国体育舞蹈联合会系列赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "01月02日14:30"
-      },
-      "nodes": []
     },
     {
       "mgdbId": "120000604834",
@@ -1208,6 +1165,25 @@
           "name": "赛场原声"
         }
       ]
+    },
+    {
+      "mgdbId": "120000604682",
+      "pID": "120000604682",
+      "title": "经典回顾-2026汤杯决赛 中国VS法国",
+      "keyword": "01月02日10:00",
+      "sportItemId": "",
+      "matchStatus": "2",
+      "matchField": "",
+      "competitionName": "BWF",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNGBUT0ED7.png",
+      "competitionLogo": "",
+      "pkInfoTitle": "经典回顾-2026汤杯决赛 中国VS法国",
+      "modifyTitle": "经典回顾-2026汤杯决赛 中国VS法国",
+      "presenters": "",
+      "matchInfo": {
+        "time": "01月02日10:00"
+      },
+      "nodes": []
     }
   ]
 }
