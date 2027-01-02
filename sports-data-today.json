@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-02 14:03:06",
+  "updateTime": "2027-01-02 14:32:05",
   "data": [
     {
       "mgdbId": "120000584097",
@@ -432,7 +432,7 @@
       "title": "首届CMG广场舞大赛-总决赛4 广场舞",
       "keyword": "01月02日14:30",
       "sportItemId": "11",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "中国体育舞蹈联合会系列赛",
       "padImg": "",
@@ -675,7 +675,12 @@
       "matchInfo": {
         "time": "01月02日19:30"
       },
-      "nodes": []
+      "nodes": [
+        {
+          "pID": "970906121",
+          "name": "赛场原声"
+        }
+      ]
     },
     {
       "mgdbId": "120000593930",
